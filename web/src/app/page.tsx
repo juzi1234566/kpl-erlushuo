@@ -1,5 +1,9 @@
 import Link from "next/link";
 import Ornament from "@/components/Ornament";
+import { getSupabase } from "@/lib/supabase";
+import { fetchMatchInsights } from "@/lib/insights";
+
+export const dynamic = "force-dynamic";
 
 const 卖点 = [
   { 题: "BP 点评", 文: "这手 BP 布置了什么思路，赛前预判有没有应验" },
@@ -8,36 +12,107 @@ const 卖点 = [
   { 题: "金句时刻", 文: "解说的精彩原声，点时间戳直跳原视频" },
 ];
 
-export default function HomePage() {
+type FeaturedMatch = {
+  id: string;
+  team1: string;
+  team2: string;
+  score1: number | null;
+  score2: number | null;
+  casterCount: number;
+  headline: string | null;
+};
+
+/** 首页大预览：找最近一场已经出观点的比赛 */
+async function loadFeaturedMatch(): Promise<FeaturedMatch | null> {
+  const sb = getSupabase();
+  if (!sb) return null;
+  try {
+    const { data: finished } = await sb
+      .from("matches")
+      .select("id,start_time")
+      .eq("status", 2)
+      .order("start_time", { ascending: false })
+      .limit(20);
+    if (!finished?.length) return null;
+
+    const ids = finished.map((m) => m.id);
+    const { data: insightRows } = await sb
+      .from("commentary_insights")
+      .select("match_id")
+      .eq("status", "approved")
+      .eq("game_no", 0)
+      .in("match_id", ids);
+    const withOpinions = new Set((insightRows || []).map((r) => r.match_id));
+    const matchId = finished.find((m) => withOpinions.has(m.id))?.id;
+    if (!matchId) return null;
+
+    const { match, teams, opinions, aggregate } = await fetchMatchInsights(matchId);
+    if (!match) return null;
+    return {
+      id: match.id,
+      team1: (match.team1_id && teams[match.team1_id]?.name) || "待定",
+      team2: (match.team2_id && teams[match.team2_id]?.name) || "待定",
+      score1: match.score1,
+      score2: match.score2,
+      casterCount: opinions.length,
+      headline: aggregate?.headline || null,
+    };
+  } catch {
+    return null;
+  }
+}
+
+export default async function HomePage() {
+  const featured = await loadFeaturedMatch();
+
   return (
-    <div className="space-y-20">
-      {/* ---------- 首屏 ---------- */}
-      <section className="plate enter px-6 py-16 text-center md:px-12 md:py-20">
-        <p className="tag tag--accent mb-8">KPL 二路解说观点聚合</p>
-        <h1 className="text-4xl leading-relaxed tracking-[0.1em] md:text-5xl">
-          比赛打得怎么样
-          <br />
-          听二路怎么说
+    <div className="space-y-16">
+      {/* ---------- 首屏标题 ---------- */}
+      <section className="enter text-center">
+        <p className="tag tag--accent mb-4">KPL 二路解说观点聚合</p>
+        <h1 className="text-3xl leading-relaxed tracking-[0.1em] md:text-4xl">
+          比赛打得怎么样，听二路怎么说
         </h1>
-        <div className="mt-8 flex justify-center">
+        <div className="mt-6 flex justify-center">
           <Ornament className="breathe" />
-        </div>
-        <p className="mx-auto mt-8 max-w-xl text-[15px] leading-loose text-muted">
-          二路解说视频看不完？AI 自动听完每一家，把观点整理成 3 分钟能看完的赛评：
-          谁打得好、锅是谁的、预测有没有应验——原话引用全部可跳转回原视频。
-        </p>
-        <div className="mt-12 flex flex-wrap justify-center gap-5">
-          <Link href="/matches" className="btn-plate btn-plate--primary">
-            看比赛观点
-          </Link>
-          <Link href="/about" className="btn-plate">
-            这是什么
-          </Link>
         </div>
       </section>
 
+      {/* ---------- 最新一场：大预览，全站唯一主 CTA ---------- */}
+      {featured ? (
+        <Link
+          href={`/matches/${featured.id}`}
+          className="plate enter-1 block px-8 py-14 text-center transition-colors duration-500 md:px-16 md:py-20"
+        >
+          <p className="tag tag--accent mb-6">最新出炉 · {featured.casterCount} 位解说都说了什么</p>
+          <div className="flex items-center justify-center gap-6 md:gap-10">
+            <span className="text-2xl tracking-wider md:text-4xl">{featured.team1}</span>
+            <span className="text-3xl tracking-[0.2em] text-accent md:text-5xl">
+              {featured.score1 ?? "-"} : {featured.score2 ?? "-"}
+            </span>
+            <span className="text-2xl tracking-wider md:text-4xl">{featured.team2}</span>
+          </div>
+          {featured.headline && (
+            <p className="mx-auto mt-8 max-w-2xl text-[15px] leading-loose text-muted">
+              {featured.headline}
+            </p>
+          )}
+          <p className="btn-plate btn-plate--primary mt-10 inline-block">点击看二路怎么说 →</p>
+        </Link>
+      ) : (
+        <div className="plate enter-1 px-8 py-14 text-center text-muted">
+          二路解说观点整理中，敬请期待第一场赛评。
+        </div>
+      )}
+
+      <div className="enter-2 text-center">
+        <Link href="/matches" className="btn-plate">
+          更多比赛 · 赛程与观点 →
+        </Link>
+      </div>
+
       {/* ---------- 能看到什么 ---------- */}
-      <section className="enter-2">
+      <section className="enter-3">
         <div className="mb-8 text-center">
           <p className="tag tag--accent mb-3">你能看到什么</p>
           <h2 className="text-2xl tracking-[0.15em]">每场比赛四个板块</h2>

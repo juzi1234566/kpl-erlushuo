@@ -9,9 +9,12 @@ type Row = {
   score2: number | null;
   status: number | null;
   start_time: string | null;
+  stage_desc: string | null;
 };
 
 export const dynamic = "force-dynamic";
+
+const ALL_KEY = "all";
 
 async function loadMatches(): Promise<Row[] | null> {
   const sb = getSupabase();
@@ -19,9 +22,9 @@ async function loadMatches(): Promise<Row[] | null> {
   try {
     const { data } = await sb
       .from("matches")
-      .select("id,team1_id,team2_id,score1,score2,status,start_time")
-      .order("start_time", { ascending: false })
-      .limit(60);
+      .select("id,team1_id,team2_id,score1,score2,status,start_time,stage_desc")
+      .order("start_time", { ascending: true })
+      .limit(500);
     return data || [];
   } catch {
     return null;
@@ -74,7 +77,21 @@ async function loadCasters(matchIds: string[]): Promise<Record<string, string[]>
   return byMatch;
 }
 
-export default async function MatchesPage() {
+/** 默认展示"当前轮次"：轮次按时间先后排列，取最后一个已经开打（有完赛场次）的轮次 */
+function pickDefaultRound(rounds: string[], byRound: Record<string, Row[]>): string {
+  let picked = rounds[0] ?? "";
+  for (const r of rounds) {
+    if ((byRound[r] || []).some((m) => m.status === 2)) picked = r;
+  }
+  return picked;
+}
+
+export default async function MatchesPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ round?: string }>;
+}) {
+  const { round: roundParam } = await searchParams;
   const rows = await loadMatches();
   const teamNames = rows?.length ? await loadTeamNames(rows) : {};
   const finishedIds = (rows || []).filter((r) => r.status === 2).map((r) => r.id);
@@ -82,6 +99,23 @@ export default async function MatchesPage() {
 
   const matchCount = rows?.length ?? 0;
   const finished = finishedIds.length;
+
+  // 按轮次分组（stage_desc），保留赛程时间上的先后顺序
+  const rounds: string[] = [];
+  const byRound: Record<string, Row[]> = {};
+  for (const m of rows || []) {
+    const r = m.stage_desc || "赛程";
+    if (!byRound[r]) {
+      byRound[r] = [];
+      rounds.push(r);
+    }
+    byRound[r].push(m);
+  }
+
+  const defaultRound = pickDefaultRound(rounds, byRound);
+  const activeRound =
+    roundParam === ALL_KEY || (roundParam && rounds.includes(roundParam)) ? roundParam! : defaultRound;
+  const visibleRows = activeRound === ALL_KEY ? rows || [] : byRound[activeRound] || [];
 
   return (
     <div className="space-y-12">
@@ -119,8 +153,36 @@ export default async function MatchesPage() {
             <div className="hairline mt-9" />
           </div>
 
+          {rounds.length > 1 && (
+            <div className="enter-1 flex flex-wrap justify-center gap-3">
+              {rounds.map((r) => (
+                <Link
+                  key={r}
+                  href={`/matches?round=${encodeURIComponent(r)}`}
+                  className={`tag border px-4 py-2 transition-colors duration-500 hover:bg-[rgba(47,122,125,0.07)] ${
+                    activeRound === r
+                      ? "tag--accent border-[rgba(47,122,125,0.6)] bg-[rgba(47,122,125,0.13)]"
+                      : "border-border/40"
+                  }`}
+                >
+                  {r}
+                </Link>
+              ))}
+              <Link
+                href={`/matches?round=${ALL_KEY}`}
+                className={`tag border px-4 py-2 transition-colors duration-500 hover:bg-[rgba(47,122,125,0.07)] ${
+                  activeRound === ALL_KEY
+                    ? "tag--accent border-[rgba(47,122,125,0.6)] bg-[rgba(47,122,125,0.13)]"
+                    : "border-border/40"
+                }`}
+              >
+                全部
+              </Link>
+            </div>
+          )}
+
           <div className="plate enter-2">
-            {rows.slice(0, 30).map((m, i) => {
+            {visibleRows.map((m, i) => {
               const t1 = m.team1_id ? teamNames[m.team1_id] : undefined;
               const t2 = m.team2_id ? teamNames[m.team2_id] : undefined;
               const names = casters[m.id];
