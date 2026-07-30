@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { fetchMatchInsights } from "@/lib/insights";
-import UpOpinionCard from "@/components/insights/UpOpinionCard";
+import CasterOpinionsSection from "@/components/insights/CasterOpinionsSection";
 import AiVerdict from "@/components/insights/AiVerdict";
 import Ornament from "@/components/Ornament";
 
@@ -78,11 +78,7 @@ export default async function MatchDetailPage({
             </p>
           </div>
         ) : (
-          <div className="space-y-6">
-            {opinions.map((o) => (
-              <UpOpinionCard key={o.vod.id} opinion={o} gameStats={gameStats} />
-            ))}
-          </div>
+          <CasterOpinionsSection opinions={opinions} gameStats={gameStats} />
         )}
 
         <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-loose text-faint">
