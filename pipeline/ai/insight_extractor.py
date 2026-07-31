@@ -489,7 +489,18 @@ class InsightExtractor:
             ensure_ascii=False,
         )
         try:
-            text, usage = self.client.chat(system=REVIEW_SYSTEM, user=user, temperature=0.2)
+            # 终审要把整场所有局的成品一次性送审，输入是单局的好几倍——轻量模型
+            # 处理这种大输入会慢到拖垮整个任务（实测卡十几分钟被超时杀掉，
+            # 连前面跑好的结果都没能落盘）。所以这里允许单独指定更快的模型，
+            # 且失败就保留原稿：终审只做润色与事实核对，不是必需环节。
+            text, usage = self.client.chat(
+                system=REVIEW_SYSTEM,
+                user=user,
+                temperature=0.2,
+                model=os.getenv("REVIEW_MODEL") or None,
+                timeout=float(os.getenv("REVIEW_TIMEOUT") or 180),
+                max_retries=2,
+            )
             usage_total["prompt_tokens"] = int(usage.get("prompt_tokens") or 0)
             usage_total["completion_tokens"] = int(usage.get("completion_tokens") or 0)
             data = parse_json_lenient(text)

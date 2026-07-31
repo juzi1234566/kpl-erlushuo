@@ -68,6 +68,8 @@ class DeepSeekClient:
         user: str,
         temperature: float = 0.7,
         model: Optional[str] = None,
+        timeout: Optional[float] = None,
+        max_retries: Optional[int] = None,
     ) -> tuple[str, dict[str, Any]]:
         """返回 (文本, usage)。model 可临时覆盖（如重要环节用更强的模型）。"""
         url = f"{self.base_url}/chat/completions"
@@ -88,10 +90,12 @@ class DeepSeekClient:
         if self.no_thinking:
             body["thinking"] = {"type": "disabled"}
 
+        retries = self.max_retries if max_retries is None else max_retries
+        call_timeout = self.timeout if timeout is None else timeout
         last_err: Optional[Exception] = None
-        for attempt in range(self.max_retries):
+        for attempt in range(retries):
             try:
-                with httpx.Client(timeout=self.timeout, proxy=self.proxy) as client:
+                with httpx.Client(timeout=call_timeout, proxy=self.proxy) as client:
                     resp = client.post(url, headers=headers, json=body)
                 # 欠费/鉴权失败重试多少次都没用，直接抛致命错误让调用方立刻停机，
                 # 别再干耗算力空跑（曾经因此白跑了近 6 小时）
@@ -110,7 +114,7 @@ class DeepSeekClient:
                 raise
             except (_RateLimited, httpx.TimeoutException, httpx.TransportError) as exc:
                 last_err = exc
-                if attempt < self.max_retries - 1:
+                if attempt < retries - 1:
                     time.sleep(self.retry_base_delay * (2**attempt))
         raise last_err or RuntimeError("LLM 调用失败")
 
