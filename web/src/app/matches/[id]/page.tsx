@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { fetchMatchInsights } from "@/lib/insights";
 import CasterOpinionsSection from "@/components/insights/CasterOpinionsSection";
 import AiVerdict from "@/components/insights/AiVerdict";
-import GameStatsBoard from "@/components/insights/GameStatsBoard";
+import GameStatsSection from "@/components/insights/GameStatsSection";
 import Ornament from "@/components/Ornament";
 
 export const dynamic = "force-dynamic";
@@ -60,15 +60,9 @@ export default async function MatchDetailPage({
           <div className="mb-6 text-center">
             <p className="tag tag--accent mb-3">官方战绩</p>
             <h2 className="text-2xl tracking-[0.15em]">逐局数据</h2>
+            <p className="mt-3 text-xs text-faint">点开某一局看阵容、KDA 与经济</p>
           </div>
-          {Object.entries(gameStats)
-            .sort(([a], [b]) => Number(a) - Number(b))
-            .map(([gameNo, stats]) => (
-              <div key={gameNo} className="mb-2">
-                <p className="tag mb-2">第{gameNo}局</p>
-                <GameStatsBoard stats={stats} />
-              </div>
-            ))}
+          <GameStatsSection gameStats={gameStats} />
         </section>
       )}
 

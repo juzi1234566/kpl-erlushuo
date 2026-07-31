@@ -175,9 +175,11 @@ def main() -> None:
             api.sleep_politely()
             view = api.get_view(bvid)
             groups = parse_caster_groups(view.get("pages") or [])
-            # 优先配置名单顺序，缺了就按合集顺序补足
-            ordered = [c for c in wanted if c in groups]
-            ordered += [c for c in groups if c not in ordered]
+            # 配置了名单就只做名单里的人，其他一律不管（不再按合集顺序补足）
+            if wanted:
+                ordered = [c for c in wanted if c in groups]
+            else:
+                ordered = [c for c in groups]
             ordered = ordered[:max_casters]
             print(f"[{ts()}]   主播: {ordered}（合集共 {len(groups)} 位）", flush=True)
 

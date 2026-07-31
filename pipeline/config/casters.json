@@ -3,7 +3,7 @@
   "collection_up_name": "kpl二路",
   "video_must_contain": ["二路"],
   "video_exclude": ["第一视角", "选手视角", "语音"],
-  "casters": ["可温", "时间", "知舟"],
-  "max_casters_per_match": 99,
+  "casters": ["阿豆", "北笙", "大黄", "久诚", "可温", "赖神", "奶盖", "时间", "树叶", "小白熊", "MrGemini"],
+  "max_casters_per_match": 11,
   "max_games_per_caster": 5
 }

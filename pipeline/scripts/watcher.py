@@ -60,6 +60,22 @@ def run_step(args: list[str]) -> bool:
     return proc.returncode == 0
 
 
+def backfill_game_stats(matches: list[dict], limit: int = 5) -> None:
+    """官方战绩不依赖二路解说视频，完赛了就该有——跟解说观点是两条独立的线，
+    不能等某个视频被扫到才顺带抓，否则很多已完赛场次会一直没有战绩可看。"""
+    from db.supabase_client import SupabaseRest
+
+    db = SupabaseRest()
+    have = {r["match_id"] for r in db.select("match_game_stats", "select=match_id")}
+    missing = [m["id"] for m in matches if m.get("status") == 2 and m["id"] not in have]
+    if not missing:
+        return
+    log(f"官方战绩补抓：{len(missing)} 场缺战绩，本轮先抓 {min(limit, len(missing))} 场")
+    for match_id in missing[:limit]:
+        run_step(["scripts.fetch_game_stats", "--match-id", match_id])
+        time.sleep(2)
+
+
 def refresh_matches_if_stale(matches: list[dict], matches_at: float) -> tuple[list[dict], float]:
     """赛程按 MATCH_REFRESH_MINUTES 过期刷新；单场比赛主播很多时内层循环可能跑很久，
     调用方需要在每位主播处理完都探一次，不能只在外层循环顶部探一次，否则大合集会把刷新饿死太久。"""
@@ -96,6 +112,7 @@ def main() -> None:
             from sources.bilibili_adapter import BilibiliAdapter
 
             matches, matches_at = refresh_matches_if_stale(matches, matches_at)
+            backfill_game_stats(matches)
 
             with BilibiliAdapter(raw_dir=ROOT / "data" / "raw") as api:
                 videos = api.list_up_videos(mid, page_size=15)
@@ -132,8 +149,11 @@ def main() -> None:
                     api.sleep_politely()
                     view = api.get_view(bvid)
                     groups = parse_caster_groups(view.get("pages") or [])
-                    ordered = [c for c in wanted if c in groups and c not in done_casters]
-                    ordered += [c for c in groups if c not in ordered and c not in done_casters]
+                    # 配置了名单就只做名单里的人，其他一律不管（不再拿非名单主播补足预算）
+                    if wanted:
+                        ordered = [c for c in wanted if c in groups and c not in done_casters]
+                    else:
+                        ordered = [c for c in groups if c not in done_casters]
                     ordered = ordered[:budget]
                     log(f"  主播: {ordered}（合集共 {len(groups)} 位，本场预算余 {budget}）")
 

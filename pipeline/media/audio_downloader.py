@@ -155,20 +155,29 @@ def _download_one_api(
     best = max(audios, key=lambda a: a.get("bandwidth") or 0)
     urls = [best.get("baseUrl")] + list(best.get("backupUrl") or [])
 
+    import time
+
     m4s_path = out_dir / f"{part_key}.m4s"
     last_err: Exception | None = None
     for u in [u for u in urls if u]:
-        try:
-            with httpx.Client(trust_env=False, timeout=60) as cli:
-                with cli.stream("GET", u, headers=_bili_headers(sessdata)) as resp:
-                    resp.raise_for_status()
-                    with open(m4s_path, "wb") as f:
-                        for chunk in resp.iter_bytes(1 << 20):
-                            f.write(chunk)
-            last_err = None
+        for attempt in range(3):
+            try:
+                with httpx.Client(trust_env=False, timeout=60) as cli:
+                    with cli.stream("GET", u, headers=_bili_headers(sessdata)) as resp:
+                        resp.raise_for_status()
+                        with open(m4s_path, "wb") as f:
+                            for chunk in resp.iter_bytes(1 << 20):
+                                f.write(chunk)
+                last_err = None
+                break
+            except Exception as exc:  # noqa: BLE001
+                # B站 CDN 偶发中途断流/超时，短暂重试通常就能过去
+                last_err = exc
+                m4s_path.unlink(missing_ok=True)
+                if attempt < 2:
+                    time.sleep(5 * (attempt + 1))
+        if last_err is None:
             break
-        except Exception as exc:  # noqa: BLE001
-            last_err = exc
     if last_err is not None:
         raise last_err
 
