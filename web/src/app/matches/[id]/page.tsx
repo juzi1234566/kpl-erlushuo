@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { fetchMatchInsights } from "@/lib/insights";
 import CasterOpinionsSection from "@/components/insights/CasterOpinionsSection";
 import AiVerdict from "@/components/insights/AiVerdict";
+import GameStatsBoard from "@/components/insights/GameStatsBoard";
 import Ornament from "@/components/Ornament";
 
 export const dynamic = "force-dynamic";
@@ -53,6 +54,24 @@ export default async function MatchDetailPage({
         <p className="tag mt-6">{finished ? "已完赛" : "未开始"}</p>
       </header>
 
+      {/* 官方战绩：不等解说观点，官方数据一有就先放出来 */}
+      {Object.keys(gameStats).length > 0 && (
+        <section className="enter-1">
+          <div className="mb-6 text-center">
+            <p className="tag tag--accent mb-3">官方战绩</p>
+            <h2 className="text-2xl tracking-[0.15em]">逐局数据</h2>
+          </div>
+          {Object.entries(gameStats)
+            .sort(([a], [b]) => Number(a) - Number(b))
+            .map(([gameNo, stats]) => (
+              <div key={gameNo} className="mb-2">
+                <p className="tag mb-2">第{gameNo}局</p>
+                <GameStatsBoard stats={stats} />
+              </div>
+            ))}
+        </section>
+      )}
+
       {/* 二路观点 */}
       <section className="enter-2">
         <div className="mb-8 text-center">
@@ -72,9 +91,11 @@ export default async function MatchDetailPage({
         {opinions.length === 0 ? (
           <div className="plate p-10 text-center">
             <p className="text-[15px] leading-loose text-muted">
-              这场比赛的二路解说观点还没上架。
+              这场比赛的二路解说观点还没上架，AI 正在陆续分析各家二路视频。
               <br />
-              完赛后我们会自动分析各家二路视频，稍后再来看看。
+              {Object.keys(gameStats).length > 0
+                ? "先看上面的官方战绩，观点跑完一个算一个，稍后回来看看。"
+                : "稍后再来看看。"}
             </p>
           </div>
         ) : (

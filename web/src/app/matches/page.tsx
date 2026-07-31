@@ -77,6 +77,21 @@ async function loadCasters(matchIds: string[]): Promise<Record<string, string[]>
   return byMatch;
 }
 
+/** 已完赛但还没解说观点的场次里，哪些已经有官方战绩可看 */
+async function loadStatsFlags(matchIds: string[]): Promise<Set<string>> {
+  const sb = getSupabase();
+  if (!sb || !matchIds.length) return new Set();
+  try {
+    const { data } = await sb
+      .from("match_game_stats")
+      .select("match_id")
+      .in("match_id", matchIds);
+    return new Set((data || []).map((r) => r.match_id));
+  } catch {
+    return new Set();
+  }
+}
+
 /** 默认展示"当前轮次"：轮次按时间先后排列，取最后一个已经开打（有完赛场次）的轮次 */
 function pickDefaultRound(rounds: string[], byRound: Record<string, Row[]>): string {
   let picked = rounds[0] ?? "";
@@ -96,6 +111,8 @@ export default async function MatchesPage({
   const teamNames = rows?.length ? await loadTeamNames(rows) : {};
   const finishedIds = (rows || []).filter((r) => r.status === 2).map((r) => r.id);
   const casters = finishedIds.length ? await loadCasters(finishedIds) : {};
+  const noOpinionIds = finishedIds.filter((id) => !casters[id]?.length);
+  const statsFlags = noOpinionIds.length ? await loadStatsFlags(noOpinionIds) : new Set<string>();
 
   const matchCount = rows?.length ?? 0;
   const finished = finishedIds.length;
@@ -187,6 +204,8 @@ export default async function MatchesPage({
               const t2 = m.team2_id ? teamNames[m.team2_id] : undefined;
               const names = casters[m.id];
               const hasOpinions = m.status === 2 && !!names?.length;
+              const hasStatsOnly = m.status === 2 && !hasOpinions && statsFlags.has(m.id);
+              const clickable = m.status === 2;
 
               const row = (
                 <>
@@ -208,8 +227,10 @@ export default async function MatchesPage({
                       <span className="tag tag--accent">
                         {names!.length} 位解说 · {names!.slice(0, 3).join("/")} →
                       </span>
+                    ) : hasStatsOnly ? (
+                      <span className="tag tag--accent">战绩已出 · 观点整理中 →</span>
                     ) : m.status === 2 ? (
-                      <span className="tag text-faint">观点整理中</span>
+                      <span className="tag text-faint">观点整理中 →</span>
                     ) : (
                       <span className="tag text-faint">未开始</span>
                     )}
@@ -219,7 +240,7 @@ export default async function MatchesPage({
               const cls = `flex flex-wrap items-center justify-between gap-3 px-6 py-4 text-sm transition-colors duration-500 hover:bg-[rgba(47,122,125,0.07)] ${
                 i > 0 ? "border-t border-border/30" : ""
               }`;
-              return hasOpinions ? (
+              return clickable ? (
                 <Link key={m.id} href={`/matches/${m.id}`} className={cls}>
                   {row}
                 </Link>
