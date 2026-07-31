@@ -186,4 +186,11 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    from ai.deepseek_client import FatalLLMError
+
+    try:
+        main()
+    except FatalLLMError as exc:
+        # 退出码 78 = 配置问题，批处理脚本据此整批停机而不是继续下一个任务
+        print(f"\n!! LLM 不可用：{exc}\n   任务全部中止，处理完再重启。", flush=True)
+        sys.exit(78)

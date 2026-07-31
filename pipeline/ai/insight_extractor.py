@@ -13,13 +13,17 @@
 from __future__ import annotations
 
 import json
+import os
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
-from ai.deepseek_client import DeepSeekClient, parse_json_lenient
+from ai.deepseek_client import DeepSeekClient, FatalLLMError, parse_json_lenient
 from asr.funasr_transcriber import Segment
 
-CHUNK_CHARS = 6000
+# 一局二路解说转写约 1 万字。chunk 越小 → map 调用次数越多 → 每次都要重付
+# 一遍 prompt 模板/roster/赛事信息的输入费。模型上下文都在 64K 以上，装得下，
+# 所以按"一局尽量一次喂完"来切，调用次数减半，账单也跟着减半。
+CHUNK_CHARS = int(os.getenv("CHUNK_CHARS") or 12000)
 CHUNK_OVERLAP = 300
 RISK_THRESHOLD = 6.0
 
@@ -227,6 +231,8 @@ class InsightExtractor:
             self._verify_quotes(result, up_segments)
             self._polish_quotes(result, match_meta, roster)
             self._risk_filter(result)
+        except FatalLLMError:
+            raise  # 欠费/Key 失效：往上抛，让整个任务立刻停，不要一局局接着白试
         except Exception as exc:  # noqa: BLE001
             result.error = str(exc)
         return result

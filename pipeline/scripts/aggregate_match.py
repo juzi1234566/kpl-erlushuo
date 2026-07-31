@@ -43,7 +43,9 @@ SYSTEM = """你是资深电竞主编。多位二路解说对同一场 KPL 比赛
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--match-id", required=True)
-    parser.add_argument("--model", default=os.getenv("AGGREGATE_MODEL") or "deepseek-reasoner")
+    # 汇总各家已提炼好的观点属于归纳整理，不需要深度推理模型（贵 2-4 倍）；
+    # 留 AGGREGATE_MODEL 环境变量以便想用更强模型时临时切回
+    parser.add_argument("--model", default=os.getenv("AGGREGATE_MODEL") or "")
     args = parser.parse_args()
 
     from ai.deepseek_client import DeepSeekClient, parse_json_lenient
@@ -77,8 +79,9 @@ def main() -> None:
     user = json.dumps({"比赛信息": meta, "各解说观点": sources}, ensure_ascii=False)
 
     client = DeepSeekClient(timeout=600.0)
-    print(f"综合 {len(sources)} 位解说观点，模型 {args.model} …")
-    text, usage = client.chat(system=SYSTEM, user=user, temperature=0.5, model=args.model)
+    model = args.model or client.model  # 未指定就跟随全局配置的默认模型
+    print(f"综合 {len(sources)} 位解说观点，模型 {model} …")
+    text, usage = client.chat(system=SYSTEM, user=user, temperature=0.5, model=model)
     data = parse_json_lenient(text)
     if not isinstance(data, dict):
         print("综合评输出无效")
@@ -87,7 +90,7 @@ def main() -> None:
     out = insights_dir / f"_match_{args.match_id}.json"
     payload = {
         "match_id": str(args.match_id),
-        "model": args.model,
+        "model": model,
         "caster_count": len(sources),
         **data,
     }
