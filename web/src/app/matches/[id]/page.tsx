@@ -120,7 +120,7 @@ export default async function MatchDetailPage({
 
         {opinions.length >= 2 && (
           <div className="mb-6">
-            <PlayerRatingBoard opinions={opinions} />
+            <PlayerRatingBoard opinions={opinions} gameStats={gameStats} />
           </div>
         )}
 

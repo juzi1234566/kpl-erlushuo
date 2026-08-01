@@ -455,6 +455,28 @@ export function normalizePlayerName(name: string): string {
   return name.replace(/[（(][^）)]*[）)]\s*$/, "").trim() || name;
 }
 
+/** 官方战绩里的选手名是权威来源，用它校正解说口语里的叫法
+ *  （解说说「小七」，官方名单是「七」——不校正就会被算成两个人）。 */
+export function buildNameCanonicalizer(
+  gameStats: Record<number, GameStats>,
+): (name: string) => string {
+  const official = new Set<string>();
+  for (const g of Object.values(gameStats || {})) {
+    for (const p of g.players || []) if (p.player) official.add(p.player);
+  }
+  const list = [...official];
+
+  return (raw: string): string => {
+    const n = normalizePlayerName(raw);
+    if (!list.length || official.has(n)) return n;
+    // 口语昵称多是在官方名上加「小/大/老」前缀，或省略后缀；取最长的包含关系匹配
+    const hit = list
+      .filter((o) => n.includes(o) || o.includes(n))
+      .sort((a, b) => b.length - a.length)[0];
+    return hit || n;
+  };
+}
+
 export type PlayerRatingAgg = {
   name: string;
   avg: number;
@@ -466,12 +488,16 @@ export type PlayerRatingAgg = {
 };
 
 /** 跨解说聚合本场选手评分——本站独有的数据，别处看不到 */
-export function aggregatePlayerRatings(opinions: CasterOpinion[]): PlayerRatingAgg[] {
+export function aggregatePlayerRatings(
+  opinions: CasterOpinion[],
+  gameStats: Record<number, GameStats> = {},
+): PlayerRatingAgg[] {
+  const canon = buildNameCanonicalizer(gameStats);
   const bucket: Record<string, { scores: number[]; good: number; bad: number }> = {};
   for (const o of opinions) {
     for (const r of o.series) {
       if (r.subject_type !== "player" || !r.rating) continue;
-      const key = normalizePlayerName(r.subject_name);
+      const key = canon(r.subject_name);
       const b = (bucket[key] ||= { scores: [], good: 0, bad: 0 });
       b.scores.push(r.rating);
       if (r.sentiment === "好评") b.good += 1;

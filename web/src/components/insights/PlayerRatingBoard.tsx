@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { CasterOpinion } from "@/lib/insights";
+import type { CasterOpinion, GameStats } from "@/lib/insights";
 import { aggregatePlayerRatings } from "@/lib/insights";
 
 function Bar({ avg }: { avg: number }) {
@@ -15,8 +15,14 @@ function Bar({ avg }: { avg: number }) {
 }
 
 /** 各家解说对本场选手的打分汇总——「10 位解说给他打了几分」是别处看不到的数据 */
-export default function PlayerRatingBoard({ opinions }: { opinions: CasterOpinion[] }) {
-  const rows = aggregatePlayerRatings(opinions).filter((r) => r.scores.length >= 2);
+export default function PlayerRatingBoard({
+  opinions,
+  gameStats = {},
+}: {
+  opinions: CasterOpinion[];
+  gameStats?: Record<number, GameStats>;
+}) {
+  const rows = aggregatePlayerRatings(opinions, gameStats).filter((r) => r.scores.length >= 2);
   if (rows.length < 2) return null;
 
   const top = rows[0];
