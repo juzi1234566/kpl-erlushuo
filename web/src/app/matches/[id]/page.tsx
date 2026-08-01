@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { fetchMatchInsights } from "@/lib/insights";
@@ -8,6 +9,40 @@ import PlayerRatingBoard from "@/components/insights/PlayerRatingBoard";
 import Ornament from "@/components/Ornament";
 
 export const dynamic = "force-dynamic";
+
+/** 每场比赛给一个独立标题——用户搜的是「XX vs XX 二路解说」「XX 表现」，
+ *  全站共用一个标题的话，这上百场内容在搜索引擎里等于不存在。 */
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  try {
+    const { match, teams, opinions } = await fetchMatchInsights(id);
+    if (!match) return { title: "比赛未找到 · KPL二路说" };
+    const t1 = (match.team1_id && teams[match.team1_id]?.name) || "待定";
+    const t2 = (match.team2_id && teams[match.team2_id]?.name) || "待定";
+    const date = (match.start_time || "").slice(0, 10);
+    const score = match.status === 2 ? `${match.score1 ?? "-"}:${match.score2 ?? "-"}` : "";
+    const title = `${t1} ${score} ${t2}｜${opinions.length} 位二路解说怎么说 · KPL二路说`;
+    const names = opinions
+      .map((o) => o.vod.caster_name || o.vod.up_name)
+      .filter(Boolean)
+      .slice(0, 6)
+      .join("、");
+    const description = opinions.length
+      ? `${date} KPL ${t1} vs ${t2} ${score}。汇总 ${opinions.length} 位二路解说（${names} 等）的观点：BP 点评、选手评分、关键团战复盘与原话引用，3 分钟看完全部说法。`
+      : `${date} KPL ${t1} vs ${t2} ${score} 官方逐局战绩：阵容、KDA、经济与 MVP。二路解说观点整理中。`;
+    return {
+      title,
+      description,
+      openGraph: { title, description, type: "article" },
+    };
+  } catch {
+    return { title: "比赛详情 · KPL二路说" };
+  }
+}
 
 function fmtTime(iso: string | null): string {
   // 库里的 start_time 数值本身就是北京时间（官方接口原样入库），

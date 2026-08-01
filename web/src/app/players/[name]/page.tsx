@@ -1,8 +1,37 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { fetchPlayerReviews, biliUrl, fmtTimestamp } from "@/lib/insights";
 import Ornament from "@/components/Ornament";
 
 export const dynamic = "force-dynamic";
+
+/** 「XX 表现怎么样」是最典型的长尾搜索，选手页要能被单独搜到 */
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ name: string }>;
+}): Promise<Metadata> {
+  const { name: raw } = await params;
+  const name = decodeURIComponent(raw);
+  try {
+    const reviews = await fetchPlayerReviews(name);
+    const rated = reviews.filter((r) => r.rating);
+    const avg = rated.length
+      ? (rated.reduce((s, r) => s + (r.rating || 0), 0) / rated.length).toFixed(1)
+      : null;
+    const title = avg
+      ? `${name} 二路解说评价汇总｜均分 ${avg}（${reviews.length} 条） · KPL二路说`
+      : `${name} 二路解说评价汇总 · KPL二路说`;
+    const description = reviews.length
+      ? `KPL 选手 ${name} 在各家二路解说眼中的表现：跨 ${reviews.length} 条评价${
+          avg ? `，综合均分 ${avg}/5` : ""
+        }，含原话引用与可跳转的原视频时间戳。`
+      : `KPL 选手 ${name} 的二路解说评价整理中。`;
+    return { title, description, openGraph: { title, description, type: "profile" } };
+  } catch {
+    return { title: `${name} · KPL二路说` };
+  }
+}
 
 function SentimentTag({ sentiment }: { sentiment: string }) {
   const cls =
