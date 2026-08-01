@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import time
@@ -31,6 +32,8 @@ PYTHON = sys.executable
 
 POLL_MINUTES = 10
 MATCH_REFRESH_MINUTES = 15
+# 主笔：前台赛评以他的思路为主线。他没解说的场次才退回多解说聚合视图
+FEATURED_CASTER = os.getenv("FEATURED_CASTER") or "时间"
 BACKOFF_MINUTES = 30  # B站风控后的退避
 STALE_DAYS = 3  # 只追这几天内发布的视频，更早的存量不补跑
 
@@ -58,6 +61,24 @@ def run_step(args: list[str]) -> bool:
     log(f"  $ {' '.join(args)}")
     proc = subprocess.run([PYTHON, "-m", *args], cwd=str(ROOT))
     return proc.returncode == 0
+
+
+def make_featured(match_id: str, caster: str, bvid: str, pages: list[int]) -> None:
+    """生成并上传主笔赛评。失败不影响主流程——赛评没出，页面会回落到「整理中」。"""
+    ok = run_step(
+        [
+            "scripts.make_featured",
+            "--match-id", match_id,
+            "--caster", caster,
+            "--bvid", bvid,
+            "--pages", ",".join(map(str, pages)),
+        ]
+    )
+    if ok:
+        run_step(["scripts.ingest_featured", "--match-id", match_id])
+        log(f"📝 主笔赛评已出：{match_id} · {caster}")
+    else:
+        log(f"⚠️ 主笔赛评生成失败：{match_id} · {caster}")
 
 
 def backfill_game_stats(matches: list[dict], limit: int = 5) -> None:
@@ -181,6 +202,9 @@ def main() -> None:
                             run_step(["scripts.review_insights", "--all"])
                             run_step(["scripts.aggregate_match", "--match-id", g.match_id])
                             run_step(["scripts.ingest_insights", "--match-id", g.match_id])
+                            # 主笔跑完立刻出赛评——这是前台的主角，不能等整场跑完
+                            if caster == FEATURED_CASTER:
+                                make_featured(g.match_id, caster, bvid, pages)
 
                     if ok_count > 0:
                         state["processed_bvids"].append(bvid)
