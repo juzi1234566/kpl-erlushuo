@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import type { CasterOpinion, DbCommentaryInsight, GameStats, InsightQuote } from "@/lib/insights";
 import { biliUrl, fmtTimestamp } from "@/lib/insights";
 import GameStatsBoard from "./GameStatsBoard";
@@ -310,7 +311,11 @@ export default function UpOpinionCard({
               <div key={g.game_no} className="rounded border border-border/40">
                 <button
                   type="button"
-                  onClick={() => setOpenGame(open ? null : g.game_no)}
+                  onClick={() => {
+                    setOpenGame(open ? null : g.game_no);
+                    // 展开逐局 = 内容够深、值得往下读的信号
+                    if (!open) track("expand_game", { game: g.game_no });
+                  }}
                   className="flex w-full flex-wrap items-baseline gap-3 px-4 py-3 text-left transition-colors duration-300 hover:bg-[rgba(47,122,125,0.06)]"
                 >
                   <span className="no shrink-0">第{g.game_no}局</span>

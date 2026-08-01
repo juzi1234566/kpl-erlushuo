@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import type { GameStats } from "@/lib/insights";
 import GameStatsBoard from "./GameStatsBoard";
 
@@ -41,7 +42,10 @@ export default function GameStatsSection({
           <div key={no} className={i > 0 ? "border-t border-border/30" : ""}>
             <button
               type="button"
-              onClick={() => setOpen(isOpen ? null : no)}
+              onClick={() => {
+                setOpen(isOpen ? null : no);
+                if (!isOpen) track("expand_stats", { game: no });
+              }}
               className="flex w-full flex-wrap items-center justify-between gap-3 px-5 py-3.5 text-left transition-colors duration-300 hover:bg-[rgba(47,122,125,0.06)]"
             >
               <span className="flex flex-wrap items-baseline gap-4">

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import GrainOverlay from "@/components/GrainOverlay";
 import Ornament from "@/components/Ornament";
 import FeedbackWidget from "@/components/FeedbackWidget";
@@ -62,6 +64,8 @@ export default function RootLayout({
 
         <FeedbackWidget />
         <GrainOverlay />
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

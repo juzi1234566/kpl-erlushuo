@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import type { CasterOpinion, GameStats } from "@/lib/insights";
 import UpOpinionCard from "./UpOpinionCard";
 
@@ -39,7 +40,12 @@ export default function CasterOpinionsSection({
                 <button
                   key={o.vod.id}
                   type="button"
-                  onClick={() => setActive(i)}
+                  onClick={() => {
+                    setActive(i);
+                    // 换解说 = 用户真的在做「对比多家观点」，这是本站的核心价值，
+                    // 有多少人用这个功能，直接决定产品成不成立
+                    track("switch_caster", { caster: casterName(o) });
+                  }}
                   className={`tag border px-3.5 py-1.5 transition-colors duration-300 hover:bg-[rgba(47,122,125,0.07)] ${
                     isActive
                       ? "tag--accent border-[rgba(47,122,125,0.6)] bg-[rgba(47,122,125,0.13)]"
