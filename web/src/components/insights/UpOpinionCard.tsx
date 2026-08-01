@@ -197,17 +197,9 @@ function GameSections({
             {(golden.quotes || []).map((q, i) => (
               <div key={i}>
                 <QuoteLine bvid={bvid} page={page} quote={q} />
-                <p className="ml-4 mt-0.5 flex gap-3 text-xs text-faint">
-                  {q.context && <span>{q.context}</span>}
-                  <a
-                    href={`/api/og/quote-card?text=${encodeURIComponent(q.text)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="tag--accent underline-offset-4 hover:underline"
-                  >
-                    生成分享卡 →
-                  </a>
-                </p>
+                {q.context && (
+                  <p className="ml-4 mt-0.5 text-xs text-faint">{q.context}</p>
+                )}
               </div>
             ))}
           </div>
