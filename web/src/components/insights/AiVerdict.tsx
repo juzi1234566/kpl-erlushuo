@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { MatchAggregate } from "@/lib/insights";
+import { normalizePlayerName } from "@/lib/insights";
 import RichText from "./RichText";
 
 function ConsensusTag({ consensus }: { consensus: string }) {
@@ -76,10 +77,10 @@ export default function AiVerdict({ aggregate }: { aggregate: MatchAggregate }) 
             <div key={p.name} className="rounded border border-border/40 p-3.5">
               <div className="mb-1.5 flex flex-wrap items-center gap-2">
                 <Link
-                  href={`/players/${encodeURIComponent(p.name)}`}
+                  href={`/players/${encodeURIComponent(normalizePlayerName(p.name))}`}
                   className="font-semibold underline-offset-4 hover:underline"
                 >
-                  {p.name}
+                  {normalizePlayerName(p.name)}
                 </Link>
                 <ConsensusTag consensus={p.consensus} />
               </div>

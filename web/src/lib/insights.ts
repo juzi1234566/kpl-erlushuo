@@ -449,6 +449,47 @@ export async function fetchMatchInsights(matchId: string): Promise<MatchInsights
   }
 }
 
+/** 同一个选手常被写成「落尘」和「落尘(南通Hero久竞)」两种，聚合前必须归一，
+ *  否则同一人的评分会被拆成两条，均分和人数全是错的。 */
+export function normalizePlayerName(name: string): string {
+  return name.replace(/[（(][^）)]*[）)]\s*$/, "").trim() || name;
+}
+
+export type PlayerRatingAgg = {
+  name: string;
+  avg: number;
+  scores: number[];
+  good: number;
+  bad: number;
+  /** 最高分与最低分之差，≥2 说明各家看法差得远 */
+  spread: number;
+};
+
+/** 跨解说聚合本场选手评分——本站独有的数据，别处看不到 */
+export function aggregatePlayerRatings(opinions: CasterOpinion[]): PlayerRatingAgg[] {
+  const bucket: Record<string, { scores: number[]; good: number; bad: number }> = {};
+  for (const o of opinions) {
+    for (const r of o.series) {
+      if (r.subject_type !== "player" || !r.rating) continue;
+      const key = normalizePlayerName(r.subject_name);
+      const b = (bucket[key] ||= { scores: [], good: 0, bad: 0 });
+      b.scores.push(r.rating);
+      if (r.sentiment === "好评") b.good += 1;
+      if (r.sentiment === "差评") b.bad += 1;
+    }
+  }
+  return Object.entries(bucket)
+    .map(([name, b]) => ({
+      name,
+      avg: b.scores.reduce((s, x) => s + x, 0) / b.scores.length,
+      scores: [...b.scores].sort((a, c) => c - a),
+      good: b.good,
+      bad: b.bad,
+      spread: Math.max(...b.scores) - Math.min(...b.scores),
+    }))
+    .sort((a, b) => b.avg - a.avg);
+}
+
 export function biliUrl(bvid: string, startMs?: number, page?: number | null): string {
   const t = startMs ? Math.max(0, Math.floor(startMs / 1000)) : 0;
   const params: string[] = [];

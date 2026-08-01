@@ -4,6 +4,7 @@ import { fetchMatchInsights } from "@/lib/insights";
 import CasterOpinionsSection from "@/components/insights/CasterOpinionsSection";
 import AiVerdict from "@/components/insights/AiVerdict";
 import GameStatsSection from "@/components/insights/GameStatsSection";
+import PlayerRatingBoard from "@/components/insights/PlayerRatingBoard";
 import Ornament from "@/components/Ornament";
 
 export const dynamic = "force-dynamic";
@@ -79,6 +80,12 @@ export default async function MatchDetailPage({
         {aggregate && (
           <div className="mb-6">
             <AiVerdict aggregate={aggregate} />
+          </div>
+        )}
+
+        {opinions.length >= 2 && (
+          <div className="mb-6">
+            <PlayerRatingBoard opinions={opinions} />
           </div>
         )}
 
