@@ -34,6 +34,8 @@
 ### 服务器
 - 2 核 2G，内存常年剩不到 100M，**只能跑 1 个转写任务**，加并行只会更慢。
 - SFTP 用 `sftp.open(path,'wb').write(data)`，`sftp.put()` 在这台机器上会报 `No such file`。
+- **别用 SFTP 遍历目录逐个读文件判断内容**——`data/insights` 有上百份，一趟要跑十几分钟。
+  需要筛选时在服务器上用 `ssh_run.py` 跑一段 Python 直接返回结果。
 - 上传的脚本没有执行权限，用 `.venv/bin/python 脚本路径` 跑，别指望 `./脚本`。
 
 ### B站接口

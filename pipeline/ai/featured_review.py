@@ -288,19 +288,29 @@ def generate(
             return res
 
         # 2) 撰写赛评（唯一一次强模型调用）
+        # 输出是一篇长文，偶尔会因为截断或格式跑偏导致 JSON 解析失败——
+        # 这一步的产出就是整条链路的成果，值得多试两次
         user = (
             f"【比赛】{match_id}\n【官方战绩（事实以此为准）】\n{facts}\n"
             f"【选手对照表】{roster}\n\n【{caster} 的逐局思路流】\n"
             + json.dumps(res.flows, ensure_ascii=False)
         )
-        text, usage = writer.chat(
-            system=WRITER_SYSTEM.format(caster=caster), user=user, temperature=0.6
-        )
-        res.prompt_tokens += int(usage.get("prompt_tokens") or 0)
-        res.completion_tokens += int(usage.get("completion_tokens") or 0)
-        review = parse_json_lenient(text)
+        review = None
+        for attempt in range(3):
+            text, usage = writer.chat(
+                system=WRITER_SYSTEM.format(caster=caster),
+                user=user,
+                temperature=0.6 if attempt == 0 else 0.4,  # 重试时降温，输出更规整
+            )
+            res.prompt_tokens += int(usage.get("prompt_tokens") or 0)
+            res.completion_tokens += int(usage.get("completion_tokens") or 0)
+            parsed = parse_json_lenient(text)
+            if isinstance(parsed, dict) and parsed.get("sections"):
+                review = parsed
+                break
+            log(f"  赛评输出无效，重试（第 {attempt + 2} 次）")
         if not isinstance(review, dict):
-            res.error = "赛评输出无效"
+            res.error = "赛评输出无效（已重试 3 次）"
             return res
 
         # 3) 引用校对
