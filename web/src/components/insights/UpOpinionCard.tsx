@@ -5,6 +5,7 @@ import { useState } from "react";
 import type { CasterOpinion, DbCommentaryInsight, GameStats, InsightQuote } from "@/lib/insights";
 import { biliUrl, fmtTimestamp } from "@/lib/insights";
 import GameStatsBoard from "./GameStatsBoard";
+import RichText from "./RichText";
 
 function SentimentTag({ sentiment }: { sentiment: string }) {
   const cls =
@@ -52,14 +53,15 @@ function QuoteLine({
   );
 }
 
+/** 要点现在是有细节的整段分析，行距和间距都要留够，否则一坨读不下去 */
 function Points({ points }: { points?: string[] }) {
   if (!points?.length) return null;
   return (
-    <ul className="space-y-1.5">
+    <ul className="space-y-3">
       {points.map((p, i) => (
-        <li key={i} className="flex gap-2 text-[15px] leading-relaxed">
-          <span className="text-accent">·</span>
-          <span>{p}</span>
+        <li key={i} className="flex gap-2.5 text-[15px] leading-[1.9]">
+          <span className="mt-[3px] shrink-0 text-accent">·</span>
+          <RichText text={p} />
         </li>
       ))}
     </ul>
@@ -91,7 +93,11 @@ function GameSections({
             <p className="tag tag--accent">BP 与阵容</p>
             <Rating value={bp.rating} />
           </div>
-          {bp.extra?.headline && <p className="mb-2 text-[15px] font-medium">{bp.extra.headline}</p>}
+          {bp.extra?.headline && (
+            <p className="mb-3 text-[15px] font-medium leading-relaxed">
+              <RichText text={bp.extra.headline} />
+            </p>
+          )}
           <Points points={bp.extra?.points} />
           {(bp.extra?.predictions || []).map((q, i) => (
             <div key={i} className="mt-2 flex flex-wrap items-baseline gap-2 text-sm">
@@ -121,7 +127,7 @@ function GameSections({
               return (
                 <div key={i} className="flex gap-3 text-[15px] leading-relaxed">
                   <span className="no w-10 shrink-0">{m ? m[1] : ""}</span>
-                  <span>{m ? m[2] : line}</span>
+                  <RichText text={m ? m[2] : line} />
                 </div>
               );
             })}
@@ -130,7 +136,7 @@ function GameSections({
             <div key={i} className="mt-1.5 flex gap-2 text-sm">
               <span className="seal-ai shrink-0">转折</span>
               <span>
-                {tp.desc}
+                <RichText text={tp.desc} />
                 {tp.quote && <TsLink bvid={bvid} page={page} ms={tp.quote.start_ms} />}
               </span>
             </div>
@@ -149,7 +155,11 @@ function GameSections({
                   <SentimentTag sentiment={p.sentiment} />
                   <Rating value={p.rating} />
                 </div>
-                {p.extra?.verdict && <p className="mb-1.5 text-sm font-medium">{p.extra.verdict}</p>}
+                {p.extra?.verdict && (
+                  <p className="mb-2 text-sm font-medium leading-relaxed">
+                    <RichText text={p.extra.verdict} />
+                  </p>
+                )}
                 <Points points={p.extra?.points} />
                 {(p.quotes || []).slice(0, 2).map((q, i) => (
                   <div key={i} className="mt-1.5">
@@ -166,12 +176,14 @@ function GameSections({
         <section>
           <p className="tag tag--accent mb-2">本局复盘</p>
           {blame.extra?.headline && (
-            <p className="mb-1.5 text-[15px] font-medium">{blame.extra.headline}</p>
+            <p className="mb-2 text-[15px] font-medium leading-relaxed">
+              <RichText text={blame.extra.headline} />
+            </p>
           )}
           {(blame.extra?.main || []).map((m, i) => (
             <p key={i} className="text-sm text-muted">
               <span className="seal-ai mr-2">关键点</span>
-              <span className="font-semibold text-foreground">{m.name}</span> — {m.reason}
+              <span className="font-semibold text-foreground">{m.name}</span> — <RichText text={m.reason} />
             </p>
           ))}
         </section>
@@ -241,7 +253,9 @@ export default function UpOpinionCard({
           </a>
         </div>
         {overall?.extra?.headline && (
-          <p className="mt-3 text-lg font-medium leading-snug">{overall.extra.headline}</p>
+          <p className="mt-3 text-lg font-medium leading-relaxed">
+            <RichText text={overall.extra.headline} />
+          </p>
         )}
         {overall && (
           <div className="mt-2">
@@ -251,7 +265,7 @@ export default function UpOpinionCard({
         {blame?.extra?.headline && (
           <p className="mt-3 text-[15px]">
             <span className="seal-ai mr-2">整场败因</span>
-            <span className="text-muted">{blame.extra.headline}</span>
+            <RichText className="text-muted" text={blame.extra.headline} />
           </p>
         )}
       </div>
@@ -273,7 +287,11 @@ export default function UpOpinionCard({
                   <SentimentTag sentiment={p.sentiment} />
                   <Rating value={p.rating} />
                 </div>
-                {p.extra?.verdict && <p className="mb-1.5 text-sm font-medium">{p.extra.verdict}</p>}
+                {p.extra?.verdict && (
+                  <p className="mb-2 text-sm font-medium leading-relaxed">
+                    <RichText text={p.extra.verdict} />
+                  </p>
+                )}
                 <Points points={p.extra?.points} />
               </div>
             ))}

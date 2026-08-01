@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { MatchAggregate } from "@/lib/insights";
+import RichText from "./RichText";
 
 function ConsensusTag({ consensus }: { consensus: string }) {
   if (consensus === "存在分歧") return <span className="seal-ai">{consensus}</span>;
@@ -19,12 +20,14 @@ export default function AiVerdict({ aggregate }: { aggregate: MatchAggregate }) 
       </div>
 
       {aggregate.headline && (
-        <p className="mb-4 text-xl font-semibold leading-snug md:text-2xl">
-          {aggregate.headline}
+        <p className="mb-5 text-xl font-semibold leading-relaxed md:text-2xl">
+          <RichText text={aggregate.headline} />
         </p>
       )}
       {aggregate.overall && (
-        <p className="mb-6 text-[15px] leading-loose text-muted">{aggregate.overall}</p>
+        <p className="mb-6 text-[15px] leading-[2] text-muted">
+          <RichText text={aggregate.overall} />
+        </p>
       )}
 
       {/* BP 思路与节奏：按观赛逻辑放最前 */}
@@ -33,13 +36,17 @@ export default function AiVerdict({ aggregate }: { aggregate: MatchAggregate }) 
           {aggregate.bp_read && (
             <div className="rounded border border-border/50 p-4">
               <p className="tag tag--accent mb-2">BP 怎么看</p>
-              <p className="text-[15px] leading-loose">{aggregate.bp_read}</p>
+              <p className="text-[15px] leading-[2]">
+                <RichText text={aggregate.bp_read} />
+              </p>
             </div>
           )}
           {aggregate.pace && (
             <div className="rounded border border-border/50 p-4">
               <p className="tag tag--accent mb-2">节奏怎么走</p>
-              <p className="text-[15px] leading-loose">{aggregate.pace}</p>
+              <p className="text-[15px] leading-[2]">
+                <RichText text={aggregate.pace} />
+              </p>
             </div>
           )}
         </div>
@@ -54,7 +61,9 @@ export default function AiVerdict({ aggregate }: { aggregate: MatchAggregate }) 
                 <span className="text-lg font-semibold tracking-wide">{t.name}</span>
                 <ConsensusTag consensus={t.consensus} />
               </div>
-              <p className="text-[15px] leading-loose">{t.text}</p>
+              <p className="text-[15px] leading-[2]">
+                <RichText text={t.text} />
+              </p>
             </div>
           ))}
         </div>
@@ -74,7 +83,9 @@ export default function AiVerdict({ aggregate }: { aggregate: MatchAggregate }) 
                 </Link>
                 <ConsensusTag consensus={p.consensus} />
               </div>
-              <p className="text-sm leading-relaxed text-muted">{p.text}</p>
+              <p className="text-sm leading-[1.9] text-muted">
+                <RichText text={p.text} />
+              </p>
             </div>
           ))}
         </div>
@@ -83,7 +94,7 @@ export default function AiVerdict({ aggregate }: { aggregate: MatchAggregate }) 
       {aggregate.controversy && (
         <p className="mt-5 text-[15px]">
           <span className="seal-ai mr-2">最大争议</span>
-          <span className="text-muted">{aggregate.controversy}</span>
+          <RichText className="text-muted" text={aggregate.controversy} />
         </p>
       )}
     </div>
