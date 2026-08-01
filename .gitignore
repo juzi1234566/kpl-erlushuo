@@ -24,3 +24,4 @@ pipeline/data/transcripts/
 pipeline/data/*.log
 pipeline/data/*.log.err
 pipeline/data/jobs.json
+pipeline/.env.bak.*
