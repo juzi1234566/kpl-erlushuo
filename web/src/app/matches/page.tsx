@@ -45,36 +45,27 @@ async function loadTeamNames(rows: Row[]): Promise<Record<string, string>> {
   return names;
 }
 
-/** 已完赛场次各自出了哪些主播的观点（game_no=0 是整场层，approved 才算数） */
-async function loadCasters(matchIds: string[]): Promise<Record<string, string[]>> {
-  const byMatch: Record<string, string[]> = {};
+/** 哪些场次已有主笔赛评，以及主笔是谁 */
+async function loadFeatured(
+  matchIds: string[],
+): Promise<Record<string, { caster: string; verdict: string }>> {
+  const out: Record<string, { caster: string; verdict: string }> = {};
   const sb = getSupabase();
-  if (!sb || !matchIds.length) return byMatch;
+  if (!sb || !matchIds.length) return out;
   try {
-    const { data: rows } = await sb
-      .from("commentary_insights")
-      .select("match_id,vod_id")
+    const { data } = await sb
+      .from("featured_reviews")
+      .select("match_id,caster,payload")
       .eq("status", "approved")
-      .eq("game_no", 0)
       .in("match_id", matchIds);
-    if (!rows?.length) return byMatch;
-    const vodIds = [...new Set(rows.map((r) => r.vod_id))];
-    const { data: vodRows } = await sb
-      .from("vod_sources")
-      .select("id,caster_name,up_name")
-      .in("id", vodIds);
-    const casterOf: Record<string, string> = {};
-    for (const v of vodRows || []) casterOf[v.id] = v.caster_name || v.up_name || "解说";
-    const seen: Record<string, Set<string>> = {};
-    for (const r of rows) {
-      const set = (seen[r.match_id] ||= new Set());
-      set.add(casterOf[r.vod_id] || "解说");
+    for (const r of data || []) {
+      const v = (r.payload as { verdict?: string } | null)?.verdict || "";
+      out[r.match_id] = { caster: r.caster, verdict: v.replace(/\*\*/g, "") };
     }
-    for (const [mid, set] of Object.entries(seen)) byMatch[mid] = [...set];
   } catch {
     /* ignore */
   }
-  return byMatch;
+  return out;
 }
 
 /** 每场的一句话看点——列表里只写「观点整理中」没人想点，
@@ -142,8 +133,8 @@ export default async function MatchesPage({
   const rows = await loadMatches();
   const teamNames = rows?.length ? await loadTeamNames(rows) : {};
   const finishedIds = (rows || []).filter((r) => r.status === 2).map((r) => r.id);
-  const casters = finishedIds.length ? await loadCasters(finishedIds) : {};
-  const noOpinionIds = finishedIds.filter((id) => !casters[id]?.length);
+  const featured = finishedIds.length ? await loadFeatured(finishedIds) : {};
+  const noOpinionIds = finishedIds.filter((id) => !featured[id]);
   const statsFlags = noOpinionIds.length ? await loadStatsFlags(noOpinionIds) : new Set<string>();
   const headlines = finishedIds.length ? await loadHeadlines(finishedIds) : {};
 
@@ -235,12 +226,13 @@ export default async function MatchesPage({
             {visibleRows.map((m, i) => {
               const t1 = m.team1_id ? teamNames[m.team1_id] : undefined;
               const t2 = m.team2_id ? teamNames[m.team2_id] : undefined;
-              const names = casters[m.id];
-              const hasOpinions = m.status === 2 && !!names?.length;
+              const fr = featured[m.id];
+              const hasOpinions = m.status === 2 && !!fr;
               const hasStatsOnly = m.status === 2 && !hasOpinions && statsFlags.has(m.id);
               const clickable = m.status === 2;
 
-              const hook = headlines[m.id] || (m.status === 2 ? scoreHook(m.score1, m.score2) : null);
+              const hook =
+                fr?.verdict || headlines[m.id] || (m.status === 2 ? scoreHook(m.score1, m.score2) : null);
 
               const row = (
                 <>
@@ -260,13 +252,11 @@ export default async function MatchesPage({
                         </span>
                       )}
                       {hasOpinions ? (
-                        <span className="tag tag--accent">
-                          {names!.length} 位解说 · {names!.slice(0, 3).join("/")} →
-                        </span>
+                        <span className="tag tag--accent">{fr!.caster} 的赛评 →</span>
                       ) : hasStatsOnly ? (
-                        <span className="tag tag--accent">战绩已出 · 观点整理中 →</span>
+                        <span className="tag tag--accent">战绩已出 · 赛评整理中 →</span>
                       ) : m.status === 2 ? (
-                        <span className="tag text-faint">观点整理中 →</span>
+                        <span className="tag text-faint">赛评整理中 →</span>
                       ) : (
                         <span className="tag text-faint">未开始</span>
                       )}

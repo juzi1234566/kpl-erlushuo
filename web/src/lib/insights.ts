@@ -118,6 +118,81 @@ export type GameStats = {
   players: StatsPlayer[];
 };
 
+// ---------- 主笔赛评（新主角）----------
+
+export type FeaturedSection = { title: string; text: string };
+export type FeaturedPrediction = { t: string; said: string; verdict: string; note?: string };
+export type FeaturedQuote = { t: string; text: string };
+
+export type FeaturedPayload = {
+  verdict?: string;
+  lede?: string;
+  sections?: FeaturedSection[];
+  prediction_check?: FeaturedPrediction[];
+  quotes?: FeaturedQuote[];
+  takeaway?: string;
+};
+
+export type FeaturedCross = {
+  supports?: { caster: string; point: string }[];
+  counters?: { caster: string; point: string }[];
+};
+
+export type FeaturedReview = {
+  match_id: string;
+  caster: string;
+  bvid: string | null;
+  page_start: number | null;
+  payload: FeaturedPayload;
+  cross: FeaturedCross | null;
+};
+
+/** 一场比赛的主笔赛评（前台主角）。没有则返回 null，页面退回旧的多解说视图 */
+export async function fetchFeaturedReview(matchId: string): Promise<FeaturedReview | null> {
+  const sb = getSupabase();
+  if (!sb) return null;
+  try {
+    const { data } = await sb
+      .from("featured_reviews")
+      .select("match_id,caster,bvid,page_start,payload,cross_refs")
+      .eq("match_id", matchId)
+      .eq("status", "approved")
+      .maybeSingle();
+    if (!data?.payload) return null;
+    return {
+      match_id: data.match_id,
+      caster: data.caster,
+      bvid: data.bvid ?? null,
+      page_start: data.page_start ?? null,
+      payload: data.payload as FeaturedPayload,
+      cross: (data.cross_refs as FeaturedCross) ?? null,
+    };
+  } catch {
+    return null;
+  }
+}
+
+/** 本地产出兜底（表还没建 / 还没上云时也能预览） */
+export async function fetchLocalFeatured(matchId: string): Promise<FeaturedReview | null> {
+  try {
+    const { readFile } = await import("fs/promises");
+    const path = await import("path");
+    const p = path.join(process.cwd(), "..", "pipeline", "data", "featured", `${matchId}.json`);
+    const d = JSON.parse(await readFile(p, "utf-8"));
+    if (!d?.review) return null;
+    return {
+      match_id: String(d.match_id),
+      caster: d.caster,
+      bvid: d.bvid ?? null,
+      page_start: Array.isArray(d.pages) ? d.pages[0] : null,
+      payload: d.review,
+      cross: d.cross ?? null,
+    };
+  } catch {
+    return null;
+  }
+}
+
 export type MatchInsights = {
   match: DbMatch | null;
   teams: Record<string, DbTeam>;
