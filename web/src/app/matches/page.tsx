@@ -246,11 +246,11 @@ export default async function MatchesPage({
               const row = (
                 <>
                   <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2">
-                    <div className="flex items-baseline gap-5">
-                      <span className="tag w-28 shrink-0">{m.start_time?.slice(5, 16)}</span>
-                      <span className="tracking-wider">
+                    <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 sm:gap-5">
+                      <span className="tag w-full shrink-0 sm:w-28">{m.start_time?.slice(5, 16)}</span>
+                      <span className="tracking-wide sm:tracking-wider">
                         {t1 || "待定"}
-                        <span className="no mx-3 text-xs">对</span>
+                        <span className="no mx-2 text-xs sm:mx-3">对</span>
                         {t2 || "待定"}
                       </span>
                     </div>
@@ -274,7 +274,7 @@ export default async function MatchesPage({
                     </div>
                   </div>
                   {hook && (
-                    <p className="mt-2 pl-[7.75rem] text-[13px] leading-relaxed text-muted">
+                    <p className="mt-2 text-[13px] leading-relaxed text-muted sm:pl-[7.75rem]">
                       {hook}
                     </p>
                   )}

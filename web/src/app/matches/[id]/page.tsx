@@ -80,12 +80,16 @@ export default async function MatchDetailPage({
         <p className="tag tag--accent mb-6">
           {match.stage_desc || match.stage_name || "2026 夏季赛"} · {fmtTime(match.start_time)}
         </p>
-        <div className="flex items-center justify-center gap-6 md:gap-10">
-          <span className="text-2xl tracking-wider md:text-3xl">{t1?.name || "待定"}</span>
-          <span className="text-3xl tracking-[0.2em] md:text-4xl">
+        <div className="flex items-center justify-center gap-3 sm:gap-6 md:gap-10">
+          <span className="whitespace-nowrap text-lg tracking-normal sm:text-2xl sm:tracking-wider md:text-3xl">
+            {t1?.name || "待定"}
+          </span>
+          <span className="whitespace-nowrap text-2xl tracking-[0.1em] sm:text-3xl sm:tracking-[0.2em] md:text-4xl">
             {finished ? `${match.score1 ?? "-"} : ${match.score2 ?? "-"}` : "对阵"}
           </span>
-          <span className="text-2xl tracking-wider md:text-3xl">{t2?.name || "待定"}</span>
+          <span className="whitespace-nowrap text-lg tracking-normal sm:text-2xl sm:tracking-wider md:text-3xl">
+            {t2?.name || "待定"}
+          </span>
         </div>
         <p className="tag mt-6">{finished ? "已完赛" : "未开始"}</p>
       </header>

@@ -85,12 +85,18 @@ export default async function HomePage() {
           className="plate enter-1 block px-8 py-14 text-center transition-colors duration-500 md:px-16 md:py-20"
         >
           <p className="tag tag--accent mb-6">最新出炉 · {featured.casterCount} 位解说都说了什么</p>
-          <div className="flex items-center justify-center gap-6 md:gap-10">
-            <span className="text-2xl tracking-wider md:text-4xl">{featured.team1}</span>
-            <span className="text-3xl tracking-[0.2em] text-accent md:text-5xl">
+          {/* 队名不能被拆行（「重庆狼队」断成「重庆狼/队」），
+              手机窄屏放不下就整体缩小字号并收紧字距 */}
+          <div className="flex items-center justify-center gap-3 sm:gap-6 md:gap-10">
+            <span className="whitespace-nowrap text-lg tracking-normal sm:text-2xl sm:tracking-wider md:text-4xl">
+              {featured.team1}
+            </span>
+            <span className="whitespace-nowrap text-2xl tracking-[0.1em] text-accent sm:text-3xl sm:tracking-[0.2em] md:text-5xl">
               {featured.score1 ?? "-"} : {featured.score2 ?? "-"}
             </span>
-            <span className="text-2xl tracking-wider md:text-4xl">{featured.team2}</span>
+            <span className="whitespace-nowrap text-lg tracking-normal sm:text-2xl sm:tracking-wider md:text-4xl">
+              {featured.team2}
+            </span>
           </div>
           {featured.headline && (
             <p className="mx-auto mt-8 max-w-2xl text-[15px] leading-loose text-muted">
