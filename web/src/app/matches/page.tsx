@@ -98,16 +98,15 @@ async function loadHeadlines(matchIds: string[]): Promise<Record<string, string>
   return out;
 }
 
-/** 没有解说观点时，用官方比分给一句客观看点，总好过一片空白 */
+/** 没有解说观点时，用官方比分给一句客观看点，总好过一片空白。
+ *  注意：行里已经显示了真实比分，这里不重复数字（曾把 2:3 写成「3:2」造成比分矛盾）。 */
 function scoreHook(score1: number | null, score2: number | null): string | null {
   if (score1 == null || score2 == null) return null;
   const hi = Math.max(score1, score2);
   const lo = Math.min(score1, score2);
-  const games = hi + lo;
-  if (lo === 0) return `${hi}:0 零封`;
-  if (hi - lo === 1 && games >= 5) return `${hi}:${lo} 决胜局鏖战`;
-  if (lo >= 2 && hi - lo === 1) return `${hi}:${lo} 五五开的一场`;
-  return `${hi}:${lo}`;
+  if (lo === 0) return "一边倒零封";
+  if (hi - lo === 1 && hi + lo >= 5) return "打满决胜局的鏖战";
+  return null;
 }
 
 /** 已完赛但还没解说观点的场次里，哪些已经有官方战绩可看 */

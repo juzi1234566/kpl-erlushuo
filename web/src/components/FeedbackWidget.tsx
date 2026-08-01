@@ -39,7 +39,7 @@ export default function FeedbackWidget() {
           setOpen(!open);
           setState("idle");
         }}
-        className="fixed bottom-6 right-6 z-40 border border-border bg-background/95 px-4 py-2.5 text-sm tracking-widest shadow-sm transition-colors duration-300 hover:bg-[rgba(47,122,125,0.08)]"
+        className="fixed bottom-4 right-3 z-40 border border-border bg-background/95 px-2.5 py-1.5 text-xs tracking-widest opacity-70 shadow-sm transition-all duration-300 hover:opacity-100 hover:bg-[rgba(47,122,125,0.08)] sm:bottom-6 sm:right-6 sm:px-4 sm:py-2.5 sm:text-sm sm:opacity-100"
         aria-label="意见反馈"
       >
         反馈
