@@ -77,6 +77,39 @@ async function loadCasters(matchIds: string[]): Promise<Record<string, string[]>
   return byMatch;
 }
 
+/** 每场的一句话看点——列表里只写「观点整理中」没人想点，
+ *  用综合评已经生成好的 headline 当钩子（「AG让二追三，史诗级翻盘」）。 */
+async function loadHeadlines(matchIds: string[]): Promise<Record<string, string>> {
+  const out: Record<string, string> = {};
+  const sb = getSupabase();
+  if (!sb || !matchIds.length) return out;
+  try {
+    const { data } = await sb
+      .from("match_aggregates")
+      .select("match_id,payload")
+      .in("match_id", matchIds);
+    for (const r of data || []) {
+      const h = (r.payload as { headline?: string } | null)?.headline;
+      if (h) out[r.match_id] = h;
+    }
+  } catch {
+    /* ignore */
+  }
+  return out;
+}
+
+/** 没有解说观点时，用官方比分给一句客观看点，总好过一片空白 */
+function scoreHook(score1: number | null, score2: number | null): string | null {
+  if (score1 == null || score2 == null) return null;
+  const hi = Math.max(score1, score2);
+  const lo = Math.min(score1, score2);
+  const games = hi + lo;
+  if (lo === 0) return `${hi}:0 零封`;
+  if (hi - lo === 1 && games >= 5) return `${hi}:${lo} 决胜局鏖战`;
+  if (lo >= 2 && hi - lo === 1) return `${hi}:${lo} 五五开的一场`;
+  return `${hi}:${lo}`;
+}
+
 /** 已完赛但还没解说观点的场次里，哪些已经有官方战绩可看 */
 async function loadStatsFlags(matchIds: string[]): Promise<Set<string>> {
   const sb = getSupabase();
@@ -113,6 +146,7 @@ export default async function MatchesPage({
   const casters = finishedIds.length ? await loadCasters(finishedIds) : {};
   const noOpinionIds = finishedIds.filter((id) => !casters[id]?.length);
   const statsFlags = noOpinionIds.length ? await loadStatsFlags(noOpinionIds) : new Set<string>();
+  const headlines = finishedIds.length ? await loadHeadlines(finishedIds) : {};
 
   const matchCount = rows?.length ?? 0;
   const finished = finishedIds.length;
@@ -207,37 +241,46 @@ export default async function MatchesPage({
               const hasStatsOnly = m.status === 2 && !hasOpinions && statsFlags.has(m.id);
               const clickable = m.status === 2;
 
+              const hook = headlines[m.id] || (m.status === 2 ? scoreHook(m.score1, m.score2) : null);
+
               const row = (
                 <>
-                  <div className="flex items-baseline gap-5">
-                    <span className="tag w-28 shrink-0">{m.start_time?.slice(5, 16)}</span>
-                    <span className="tracking-wider">
-                      {t1 || "待定"}
-                      <span className="no mx-3 text-xs">对</span>
-                      {t2 || "待定"}
-                    </span>
-                  </div>
-                  <div className="flex items-baseline gap-5">
-                    {m.status === 2 && (
-                      <span className="tracking-[0.15em]">
-                        {m.score1 ?? "-"} : {m.score2 ?? "-"}
+                  <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-2">
+                    <div className="flex items-baseline gap-5">
+                      <span className="tag w-28 shrink-0">{m.start_time?.slice(5, 16)}</span>
+                      <span className="tracking-wider">
+                        {t1 || "待定"}
+                        <span className="no mx-3 text-xs">对</span>
+                        {t2 || "待定"}
                       </span>
-                    )}
-                    {hasOpinions ? (
-                      <span className="tag tag--accent">
-                        {names!.length} 位解说 · {names!.slice(0, 3).join("/")} →
-                      </span>
-                    ) : hasStatsOnly ? (
-                      <span className="tag tag--accent">战绩已出 · 观点整理中 →</span>
-                    ) : m.status === 2 ? (
-                      <span className="tag text-faint">观点整理中 →</span>
-                    ) : (
-                      <span className="tag text-faint">未开始</span>
-                    )}
+                    </div>
+                    <div className="flex items-baseline gap-5">
+                      {m.status === 2 && (
+                        <span className="tracking-[0.15em]">
+                          {m.score1 ?? "-"} : {m.score2 ?? "-"}
+                        </span>
+                      )}
+                      {hasOpinions ? (
+                        <span className="tag tag--accent">
+                          {names!.length} 位解说 · {names!.slice(0, 3).join("/")} →
+                        </span>
+                      ) : hasStatsOnly ? (
+                        <span className="tag tag--accent">战绩已出 · 观点整理中 →</span>
+                      ) : m.status === 2 ? (
+                        <span className="tag text-faint">观点整理中 →</span>
+                      ) : (
+                        <span className="tag text-faint">未开始</span>
+                      )}
+                    </div>
                   </div>
+                  {hook && (
+                    <p className="mt-2 pl-[7.75rem] text-[13px] leading-relaxed text-muted">
+                      {hook}
+                    </p>
+                  )}
                 </>
               );
-              const cls = `flex flex-wrap items-center justify-between gap-3 px-6 py-4 text-sm transition-colors duration-500 hover:bg-[rgba(47,122,125,0.07)] ${
+              const cls = `block px-6 py-4 text-sm transition-colors duration-500 hover:bg-[rgba(47,122,125,0.07)] ${
                 i > 0 ? "border-t border-border/30" : ""
               }`;
               return clickable ? (
