@@ -1,0 +1,640 @@
+{
+ "bvid": "BV1XVKh6xEzF",
+ "pages": [
+  31,
+  32,
+  33
+ ],
+ "caster": "时间",
+ "match_id": "2026072103",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 31,
+   "bp": {
+    "headline": "RW侠BP压制，SYG应对不足",
+    "rating": 4,
+    "points": [
+     "RW侠禁关羽狂铁，针对性明显",
+     "SYG怕嬴政，未ban杨戬降低强度",
+     "RW侠无坦边，选战边夏洛特",
+     "SYG阵容中路线权弱势"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RW侠利用镜击杀建立早期优势，SYG应对不及",
+    "mid": "SYG试图通过狂铁带线挽回局势，但效果有限",
+    "late": "RW侠团战配合默契，SYG无力回天",
+    "turning_points": [
+     {
+      "desc": "镜单杀幻想拿一血",
+      "quote": null
+     },
+     {
+      "desc": "晋鱼狂铁带线压制",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "RW侠全面压制，SYG战术失误",
+    "points": [
+     "RW侠BP策略成功，针对性明显",
+     "SYG中后期决策失误，未能挽回",
+     "今屿镜判断问题，错失机会"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "济南RW侠",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "BP与执行完美，3:0完胜",
+     "points": [
+      "BP策略成功，针对性明显",
+      "团战配合默契，执行力强",
+      "野区控制得当，节奏把握精准"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "SYG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "战术执行不足，无力应对",
+     "points": [
+      "中路线权弱势，难以掌控",
+      "团战决策失误，配合不佳",
+      "后期应对不足，缺乏调整"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "今屿",
+     "sentiment": "复杂",
+     "rating": 3,
+     "verdict": "前期强势，后期判断失误",
+     "points": [
+      "前期镜单杀建立优势",
+      "后期判断问题，错失机会",
+      "嬴政限制正面团战发挥"
+     ],
+     "highlight": "镜单杀幻想拿一血",
+     "lowlight": "优势判断失误，团战决策问题",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "晋鱼",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "狂铁表现亮眼，带线压制",
+     "points": [
+      "出装选择出色，不给机会",
+      "狂铁带线成功，压制对手",
+      "数据表现优秀，状态良好"
+     ],
+     "highlight": "狂铁带线压制",
+     "lowlight": "团战作用有限",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "SYG中后期决策失误",
+    "main": [
+     {
+      "name": "今屿",
+      "reason": "镜判断失误，错失优势"
+     },
+     {
+      "name": "SYG整体",
+      "reason": "中后期团战配合不足"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 32,
+   "bp": {
+    "headline": "SYG阵容一般但能打",
+    "rating": 3,
+    "points": [
+     "济南RW侠线带得非常好",
+     "阵容与SYG表现不匹配"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "济南RW侠线带优势，SYG难以应对",
+    "mid": "晋鱼偷龙改变局势，比赛出现转折",
+    "late": "今屿抢风暴龙王杀死比赛，济南RW侠锁定胜局",
+    "turning_points": [
+     {
+      "desc": "晋鱼偷龙改变局势",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 4,
+    "headline": "济南RW侠实力碾压",
+    "points": [
+     "济南RW侠线带出色，整体节奏掌控力强",
+     "今屿马超表现亮眼，思路与手法并存"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "济南RW侠",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "线带出色，团队配合默契",
+     "points": [
+      "线带非常出色，掌控全场节奏",
+      "今屿马超操作出色，思路与手法并存"
+     ],
+     "quotes": [
+      {
+       "text": "这把我觉得济南RW侠的线带的非常好",
+       "start_ms": 1536900,
+       "speaker": "up",
+       "raw_text": "这把我觉得阿拉夫侠的线带的非常好"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "SYG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容一般，表现不尽如人意",
+     "points": [
+      "阵容跟屎一样，能打成这样真不错了",
+      "小俞操作离奇，闪现使用不当"
+     ],
+     "quotes": [
+      {
+       "text": "幻想里面应该是因为这把阵容跟屎一样，能打成这样真不错了",
+       "start_ms": 2339030,
+       "speaker": "up",
+       "raw_text": "幻境里面应该是因为这把阵容跟屎一样，能打成这样真不错了"
+      }
+     ],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "今屿",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "马超操作出色，思路与手法并存",
+     "points": [
+      "马超操作出色，思路与手法并存",
+      "抢龙冷静，第二条风暴龙王杀死比赛"
+     ],
+     "highlight": "马超神级操作",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "晋鱼",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "偷龙改变局势，关键转折点",
+     "points": [
+      "偷龙改变局势，关键转折点",
+      "一念神魔操作惊艳"
+     ],
+     "highlight": "偷龙改变战局",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "小俞",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "操作离奇，闪现使用不当",
+     "points": [
+      "闪现使用不当，对面没有技能时交出",
+      "关键时刻操作失误"
+     ],
+     "highlight": "无",
+     "lowlight": "闪现使用不当",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "三岁",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "钟馗操作精彩，离开后不再被当作小孩",
+     "points": [
+      "钟馗操作精彩，疯狂操作",
+      "离开后不再被当作小孩"
+     ],
+     "highlight": "钟馗精彩操作",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "真的这么 crazy 三岁说离开了你，谁还把我当小孩，不的这么尊重吗？",
+       "start_ms": 1567490,
+       "speaker": "up",
+       "raw_text": "真的这么 crazy 三岁说离开了你，谁还把我当小孩，不的这么尊重吗？"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容与操作双重失误",
+    "main": [
+     {
+      "name": "小俞",
+      "reason": "闪现使用不当，对面没有技能时交出"
+     },
+     {
+      "name": "SYG整体",
+      "reason": "阵容一般，难以应对济南RW侠的线带优势"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 33,
+   "bp": {
+    "headline": "BP策略混乱，阵容全面性不足",
+    "rating": 2,
+    "points": [
+     "BP像狗屎一样，策略有问题",
+     "红色方需考虑盾山处理，搬海月盾山",
+     "济南RW侠阵容全面，能打边线打野区",
+     "大乔带传送很完美，战术妙"
+    ],
+    "predictions": [
+     {
+      "text": "真可能要被零封了",
+      "start_ms": 84610,
+      "verdict": "应验",
+      "note": "济南RW侠3:0获胜",
+      "speaker": "up",
+      "raw_text": "真可能要被零封了"
+     }
+    ],
+    "risk": 3
+   },
+   "flow": {
+    "early": "晋鱼被单杀，一血爆发，济南RW侠开局不利",
+    "mid": "大乔带传送三条线运营，给对手造成巨大压力",
+    "late": "杨戬单杀狄仁杰，团战胜利，奠定胜局",
+    "turning_points": [
+     {
+      "desc": "晋鱼被单杀，一血爆发",
+      "quote": null
+     },
+     {
+      "desc": "大乔带传送战术成功",
+      "quote": null
+     },
+     {
+      "desc": "老夫子带线牵制，大乔传送配合",
+      "quote": {
+       "text": "老夫子去索尼退路有点远，推完推完谁打？对对对对呦，玩玩的可以啊",
+       "start_ms": 1172960,
+       "speaker": "up",
+       "raw_text": "老夫子去索尼退路有点远，推完推完谁打？对对对对呦，玩玩的可以啊"
+      }
+     },
+     {
+      "desc": "杨戬单杀狄仁杰，团战胜利",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "济南RW侠全面碾压，战术执行完美",
+    "points": [
+     "济南RW侠阵容全面，运营出色",
+     "大乔带传送战术成为制胜关键",
+     "今屿司空震表现逆天，操作出色",
+     "SYG中野控场能力弱，难以打出配合"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "济南RW侠",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "阵容全面，战术执行完美，碾压胜利",
+     "points": [
+      "阵容全面，能打边线打野区",
+      "大乔带传送战术成功，三条线运营",
+      "中野配合默契，团战执行力强"
+     ],
+     "quotes": [
+      {
+       "text": "阿拉侠这个阵容就是很全面了啊，又能打边线，又能打野区的够继续运转下去",
+       "start_ms": 537820,
+       "speaker": "up",
+       "raw_text": "阿拉侠这个阵容就是很全面了啊，又能打边线，又能打野区的够继续运转下去"
+      },
+      {
+       "text": "左边这个阵容我觉得可以啊，没啥问题。大乔带传送摇上直接打",
+       "start_ms": 609230,
+       "speaker": "up",
+       "raw_text": "左边这个阵容我觉得可以啊，没啥问题。大乔带传送摇上直接打"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "SYG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "中野控场弱，配合失误，被零封",
+     "points": [
+      "中野控场能力弱，难以打出配合",
+      "只能拆火保塔，缺乏进攻性",
+      "BP策略混乱，阵容选择不当"
+     ],
+     "quotes": [
+      {
+       "text": "边线 SYG 这中野的控很很难打出合过去保塔，他俩只能拆火保下来",
+       "start_ms": 600490,
+       "speaker": "up",
+       "raw_text": "边线 SYG 这中野的控很很难打出合过去保塔，他俩只能拆火保下来"
+      }
+     ],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "今屿",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "司空震表现逆天，操作出色",
+     "points": [
+      "司空震操作逆天，关键团战发挥出色",
+      "单杀能力强，成为团队核心输出"
+     ],
+     "highlight": "司空震操作逆天",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "关关 e star 也是这么逆天啊，玩这个阵容的时候",
+       "start_ms": 973870,
+       "speaker": "up",
+       "raw_text": "关关 e star 也是这么逆天啊，玩这个阵容的时候"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "三岁",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "元流之子辅助表现稳定",
+     "points": [
+      "元流之子辅助玩得很好",
+      "一直推线，给到压力"
+     ],
+     "highlight": "元流之子辅助玩得好",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "三岁制猿辅玩的没问题啊，就是一直推线，千万不要在那个塔下等着啊",
+       "start_ms": 790520,
+       "speaker": "up",
+       "raw_text": "三岁制猿辅玩的没问题啊，就是一直推线，千万不要在那个塔下等着啊"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "梦溪",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "鲁班大师操作失误，未叠盾",
+     "points": [
+      "鲁班大师未叠盾，操作失误",
+      "关键时刻未能发挥应有作用"
+     ],
+     "highlight": "",
+     "lowlight": "未叠盾操作失误",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "挽墨",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "大乔传送使用不当，关键失误",
+     "points": [
+      "大乔传送使用不当，应该传下路却传了上路",
+      "关键时刻决策失误，影响战局"
+     ],
+     "highlight": "",
+     "lowlight": "传送使用不当",
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "blame": {
+    "headline": "中野配合不足，关键决策失误",
+    "main": [
+     {
+      "name": "SYG中野",
+      "reason": "控场能力弱，难以打出有效配合"
+     },
+     {
+      "name": "挽墨",
+      "reason": "大乔传送使用不当，关键失误"
+     },
+     {
+      "name": "梦溪",
+      "reason": "鲁班大师未叠盾，操作失误"
+     }
+    ],
+    "risk": 4
+   },
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "RW侠全面压制，SYG无力应对",
+   "points": [
+    "RW侠BP策略成功，针对性明显",
+    "今屿状态逐步提升，决胜局爆发",
+    "SYG中后期决策失误，缺乏调整",
+    "大乔带传送战术成为制胜关键"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "RW侠全面压制，SYG战术失误无力挽回"
+   },
+   {
+    "game_no": 2,
+    "one_line": "RW侠线带出色，今屿马超表现亮眼"
+   },
+   {
+    "game_no": 3,
+    "one_line": "RW侠大乔战术成功，今屿司空震逆天"
+   }
+  ],
+  "teams": [
+   {
+    "name": "济南RW侠",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "BP与执行完美，3:0完胜",
+    "points": [
+     "BP策略成功，针对性明显",
+     "线带出色，掌控全场节奏",
+     "团战配合默契，执行力强"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "SYG",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "战术执行不足，无力应对",
+    "points": [
+     "中后期决策失误，配合不佳",
+     "阵容选择不当，难以应对",
+     "中野控场能力弱，缺乏进攻性"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "今屿",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "状态逐步提升，决胜局爆发",
+    "points": [
+     "前期镜判断失误，错失机会",
+     "第二局马超操作出色，思路与手法并存",
+     "第三局司空震表现逆天，成为团队核心"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "晋鱼",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "狂铁表现亮眼，带线压制",
+    "points": [
+     "狂铁带线成功，压制对手",
+     "偷龙改变局势，关键转折点",
+     "一念神魔操作惊艳"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "三岁",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "辅助表现稳定，操作有亮点",
+    "points": [
+     "钟馗操作精彩，疯狂操作",
+     "元流之子辅助玩得很好",
+     "离开后不再被当作小孩"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "小俞",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "操作离奇，闪现使用不当",
+    "points": [
+     "闪现使用不当，对面没有技能时交出",
+     "关键时刻操作失误",
+     "未能发挥应有作用"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "梦溪",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "鲁班大师操作失误，未叠盾",
+    "points": [
+     "鲁班大师未叠盾，操作失误",
+     "关键时刻未能发挥应有作用",
+     "团战作用有限"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "挽墨",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "大乔传送使用不当，关键失误",
+    "points": [
+     "大乔传送使用不当，应该传下路却传了上路",
+     "关键时刻决策失误，影响战局",
+     "未能发挥大乔战术应有作用"
+    ],
+    "risk": 3
+   }
+  ],
+  "blame": {
+   "headline": "中后期决策失误，配合不足",
+   "main": [
+    {
+     "name": "SYG整体",
+     "reason": "中后期决策失误，配合不足"
+    },
+    {
+     "name": "今屿",
+     "reason": "前期判断失误，错失优势"
+    },
+    {
+     "name": "SYG中野",
+     "reason": "控场能力弱，难以打出有效配合"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 2
+ },
+ "model": "glm-4.5-flash",
+ "_reviewed": true
+}

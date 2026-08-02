@@ -1,0 +1,714 @@
+{
+ "bvid": "BV1SHgZ6zEzA",
+ "pages": [
+  49,
+  50,
+  51,
+  52,
+  53
+ ],
+ "caster": "时间",
+ "match_id": "2026072701",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 49,
+   "bp": {
+    "headline": "EDG.M双前排打正面，RNG.M阵容全面",
+    "rating": 3,
+    "points": [
+     "EDG.M应ban杨戬或自己拿",
+     "RNG.M给海月做两个ban",
+     "EDG.M最后两手选橘右京张飞难选",
+     "EDG.M阵容要打正面"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "EDG.M一血送出陷入逆风，开局不利",
+    "mid": "RNG.M拿到龙魂经济全面领先",
+    "late": "RNG.M推高地确定胜局，EDG.M翻盘无望",
+    "turning_points": [
+     {
+      "desc": "一血送出EDG.M陷入逆风",
+      "quote": null
+     },
+     {
+      "desc": "RNG.M拿到龙魂经济全面领先",
+      "quote": {
+       "text": "他们只能现在经济全是 RNG，我们的人领先啊，一二三四号位都是 RNG 的",
+       "start_ms": 745290,
+       "speaker": "up",
+       "raw_text": "他们只能现在经济全是 RNG，我们的人领先啊，一二三四号位都是 RNG 的"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "RNG.M全面压制EDG.M细节不足",
+    "points": [
+     "RNG.M阵容前期中期后期都不错",
+     "EDG.M过于偏向前期不顺就难打",
+     "EDG.M细节问题频出"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容前期强但细节不足，前期不顺难翻盘",
+     "points": [
+      "阵容过于偏向前期，不顺就难打",
+      "细节问题频出，操作迷惑",
+      "双前排阵容进攻成本高"
+     ],
+     "quotes": [
+      {
+       "text": "EDG 这把阵容前期非常强，但是有可能就是滚不死对手啊",
+       "start_ms": 230090,
+       "speaker": "up",
+       "raw_text": "EDG 这把阵容前期非常强，但是有可能就是滚不死对手啊"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容全面稳定，细节处理得当",
+     "points": [
+      "阵容前期中期后期都不错",
+      "拿到龙魂后经济全面领先",
+      "开龙时张飞没有喷队友"
+     ],
+     "quotes": [
+      {
+       "text": "因为 RNG 这把阵容的话，他中期前期后期都不错",
+       "start_ms": 202450,
+       "speaker": "up",
+       "raw_text": "因为 RNG 这把阵容的话，他中期前期后期都不错"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "流星",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "线上压太深导致一血送出",
+     "points": [
+      "前期线上压太深被抓",
+      "一血送出导致团队陷入逆风"
+     ],
+     "highlight": "无",
+     "lowlight": "线上压太深被抓送一血",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "小碎",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "操作迷惑，细节处理不当",
+     "points": [
+      "操作很迷惑，细节不行",
+      "关键时刻失误多"
+     ],
+     "highlight": "无",
+     "lowlight": "操作迷惑，细节处理不当",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "涛",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "表现稳定，关键时刻把握住",
+     "points": [
+      "比较稳，开龙时没有喷张飞",
+      "拿龙决策合理"
+     ],
+     "highlight": "开龙时稳定拿龙",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "雨空",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "少司缘细节处理不当",
+     "points": [
+      "救赎不给，大招也不交",
+      "细节真不行"
+     ],
+     "highlight": "无",
+     "lowlight": "细节处理不当，不给救赎",
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "细节不足导致前期逆风",
+    "main": [
+     {
+      "name": "流星",
+      "reason": "线上压太深被抓导致一血送出"
+     },
+     {
+      "name": "雨空",
+      "reason": "少司缘救赎不给，大招也不交"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 50,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 51,
+   "bp": {
+    "headline": "EDG运营vsRNG野区进攻",
+    "rating": 3,
+    "points": [
+     "EDG阵容死打运营",
+     "RNG阵容要进野区",
+     "大禹选择有点偷懒"
+    ],
+    "predictions": [
+     {
+      "text": "这把阵容一血概率要大一点吧",
+      "start_ms": 476010,
+      "verdict": "打脸",
+      "note": "EDG反推成功",
+      "speaker": "up",
+      "raw_text": "这把阵容一血概率要大一点吧"
+     },
+     {
+      "text": "他们这一把还是看好一把 RNG 啊",
+      "start_ms": 522920,
+      "verdict": "打脸",
+      "note": "EDG最终获胜",
+      "speaker": "up",
+      "raw_text": "他们这一把还是看好一把 RNG 啊"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RNG前期有优势，但EDG大禹稳住局势",
+    "mid": "EDG反推成功，RNG被碾压",
+    "late": "大禹后期压制力强，EDG节奏舒服",
+    "turning_points": [
+     {
+      "desc": "大禹一推改变局势",
+      "quote": {
+       "text": "其实大司命这一推非常关键，不推，这一下我感觉 EDG 们可能会炸",
+       "start_ms": 921120,
+       "speaker": "up",
+       "raw_text": "其实大禹的这一推非常关键，不推，这一下我感觉 EDG 们可能会炸"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "大禹后期压制力决定胜负",
+    "points": [
+     "EDG运营策略成功",
+     "大禹成为胜负关键",
+     "RNG前期优势未转化"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "运营策略成功，大禹后期压制力强",
+     "points": [
+      "大禹前期稳住局势",
+      "后期压制力强",
+      "节奏舒服"
+     ],
+     "quotes": [
+      {
+       "text": "EDG 这把他的一个大司命的前期是稳住了，后面这个顶铺开来过后就很有压制力了",
+       "start_ms": 1162160,
+       "speaker": "up",
+       "raw_text": "EDG 这把他的一个大禹的前期是稳住了，后面这个顶铺开来过后就很有压制力了"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期优势未转化，阵容没有特别优势",
+     "points": [
+      "阵容没有特别优势",
+      "前期优势未转化",
+      "被EDG反推"
+     ],
+     "quotes": [
+      {
+       "text": "这把其实 RNGM 的阵容优势，我可以说是没有好吧，两边阵容都差不多",
+       "start_ms": 853690,
+       "speaker": "up",
+       "raw_text": "这把其实 RNGM 的阵容优势，我可以说是没有好吧，两边阵容都差不多"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "极光",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "过于谨慎，总是先手交大",
+     "points": [
+      "过于谨慎",
+      "总是先手交大"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "过于谨慎",
+     "quotes": [
+      {
+       "text": "他如果不主要极光太谨慎了，总是交大招总是先手交大",
+       "start_ms": 977460,
+       "speaker": "up",
+       "raw_text": "他如果不主要极光太谨慎了，总是交大总总是先手交大"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "航航",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "元流玩得有点下饭",
+     "points": [
+      "元流玩得有点下饭",
+      "往前大控下来"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "元流玩得下饭",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "雨空",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "保守且站位有问题",
+     "points": [
+      "少司缘保守",
+      "站位有问题",
+      "不怕死"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "保守且站位差",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "RNG前期优势未转化",
+    "main": [
+     {
+      "name": "航航",
+      "reason": "元流玩得有点下饭，往前大控下来"
+     },
+     {
+      "name": "雨空",
+      "reason": "少司缘保守，站位有问题"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 52,
+   "bp": {
+    "headline": "EDG针对盾山，RNG应对司空震",
+    "rating": 4,
+    "points": [
+     "EDG教练明确要ban掉RNG的盾山",
+     "EDG明牌要拿司空震，RNG ban掉",
+     "建议ban掉曹操，因为暗信很强",
+     "EDG最后一手想拿艾琳但已拿过",
+     "公孙离对抗虞姬不好打",
+     "孙权打虞姬是母慈子孝对决"
+    ],
+    "predictions": [
+     {
+      "text": "EDG最后一手艾琳吧",
+      "start_ms": 330910,
+      "verdict": "打脸",
+      "note": "艾琳已拿过",
+      "speaker": "up",
+      "raw_text": "EDG最后一手艾琳吧"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RNG开局0-2，但三线优阵容仍有优势",
+    "mid": "孙权发育起来变得非常强势，带弱化更难处理",
+    "late": "EDG双推水晶，让二追二成功",
+    "turning_points": [
+     {
+      "desc": "RNG开局0-2，阵容仍有优势",
+      "quote": null
+     },
+     {
+      "desc": "孙权发育起来变得非常强势",
+      "quote": null
+     },
+     {
+      "desc": "极光抢到红buff，杨戬发育起来",
+      "quote": {
+       "text": "我是极光的一个红 buff 啊，真没想到杨戬极光也是好起来了",
+       "start_ms": 1104260,
+       "speaker": "up",
+       "raw_text": "我是极光的一个红 buff 啊，真没想到杨戬极光也是好起来了"
+      }
+     },
+     {
+      "desc": "EDG双推水晶，让二追二成功",
+      "quote": {
+       "text": "就这样美美的来到一个双抢赛点上让二追二，张飞有大稳一波，张张接把猫喷开就行了",
+       "start_ms": 1220540,
+       "speaker": "up",
+       "raw_text": "就这样美美的来到一个双抢赛点上让二追二，张飞有大稳一波，张张接把猫喷开就行了"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "孙权带弱化成关键，EDG让二追二",
+    "points": [
+     "EDG阵容控制少，难以留住人，但中野有进攻手段",
+     "RNG阵容三线优，前期很强，但控制较少",
+     "风箫选择弱化很聪明，因为对面控制少",
+     "开局RNG失误多，但阵容仍有优势"
+    ],
+    "risk": 3
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "孙权带弱化成关键，成功让二追二",
+     "points": [
+      "阵容控制少，难以留住人，但中野有进攻手段",
+      "风箫选择弱化很聪明，因为对面控制少",
+      "双推水晶成功，让二追二"
+     ],
+     "quotes": [
+      {
+       "text": "这把 EDG 这个不是没啥控制，留不住，感觉有点元坦、元坦加那个啥留不住",
+       "start_ms": 417180,
+       "speaker": "up",
+       "raw_text": "这把 EDG 这个不是没啥控制，留不住，感觉有点圆坦、圆坦加那个啥留不住"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "开局失误多，操作不像人类",
+     "points": [
+      "阵容三线优，前期很强，但控制较少",
+      "开局送一血，团战决策失误",
+      "航航操作失误，被单杀，团战犹豫"
+     ],
+     "quotes": [
+      {
+       "text": "三 EU 加到一个杜莉亚杨戬，觉得前期还是很强的。但如果前面 RNG 们失误了",
+       "start_ms": 495350,
+       "speaker": "up",
+       "raw_text": "三 EU 加上一个杜莉亚杨戬，觉得前期还是很强的。但如果前面 RNG 们失误了"
+      }
+     ],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "风箫",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "孙权带弱化成关键，操作出色",
+     "points": [
+      "选择弱化很聪明，因为对面控制少",
+      "孙权发育起来变得非常强势",
+      "团战中表现稳定，带节奏能力强"
+     ],
+     "highlight": "孙权带弱化无敌",
+     "lowlight": "前期对线压力大",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "壶神",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "开局送一血，团战决策失误",
+     "points": [
+      "开局操作有问题，送一血",
+      "团战决策失误，不像人类",
+      "关键时刻表现不稳定"
+     ],
+     "highlight": "后期有所回暖",
+     "lowlight": "开局送一血",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "航航",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "单被杀，团战犹豫",
+     "points": [
+      "操作失误，被单杀",
+      "团战犹豫，个人主义",
+      "关键时刻表现不佳"
+     ],
+     "highlight": "抢到红buff",
+     "lowlight": "被单杀",
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "RNG前期失误多，操作不稳定",
+    "main": [
+     {
+      "name": "壶神",
+      "reason": "开局送一血，团战决策失误"
+     },
+     {
+      "name": "航航",
+      "reason": "被单杀，团战犹豫，个人主义"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "朵莉亚正在正在正在支援。在路上来天籁之歌，奏响天籁之歌",
+     "start_ms": 678930,
+     "context": "朵莉亚支援",
+     "speaker": "up",
+     "raw_text": "朵莉亚正在正在正在支援。在路上来天籁之歌，奏响天籁之歌"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 3,
+   "headline": "EDG韧性逆转，RNG细节崩盘",
+   "points": [
+    "EDG让二追二展现韧性",
+    "RNG前期优势未转化",
+    "关键选手状态起伏大",
+    "阵容博弈决定胜负走向"
+   ],
+   "risk": 5
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "RNG全面压制，EDG细节不足"
+   },
+   {
+    "game_no": 3,
+    "one_line": "大禹后期压制力，EDG运营成功"
+   },
+   {
+    "game_no": 4,
+    "one_line": "孙权带弱化成关键，EDG让二追二"
+   }
+  ],
+  "teams": [
+   {
+    "name": "上海EDG.M",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "韧性十足，关键局调整能力强",
+    "points": [
+     "前两局细节不足，后两局调整到位",
+     "第三局大禹后期压制力强",
+     "第四局孙权带弱化战术成功"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "上海RNG.M",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "优势转化失败，细节处理崩盘",
+    "points": [
+     "前期优势未能有效转化",
+     "关键局决策失误频出",
+     "选手状态起伏大"
+    ],
+    "risk": 6
+   }
+  ],
+  "players": [
+   {
+    "name": "流星",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "首局失误，后续调整",
+    "points": [
+     "首局线上压太深送一血",
+     "后续比赛表现稳定",
+     "第三局司空震表现不错"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "小碎",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "细节处理不稳定",
+    "points": [
+     "首局操作迷惑细节不足",
+     "关键时刻失误多",
+     "整体表现不稳定"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "涛",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "稳定发挥，关键时刻靠谱",
+    "points": [
+     "首局开龙决策合理",
+     "整体表现稳定",
+     "关键时刻没有喷队友"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "雨空",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "少司缘表现崩盘",
+    "points": [
+     "首局救赎不给，细节不行",
+     "第三局保守且站位有问题",
+     "整体表现不稳定"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "极光",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "过于谨慎，先手交大",
+    "points": [
+     "第三局过于谨慎总是先手交大",
+     "整体表现中规中矩",
+     "缺乏亮眼操作"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "航航",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "元流表现下饭",
+    "points": [
+     "第三局元流玩得有点下饭",
+     "第四局被单杀，团战犹豫",
+     "关键时刻表现不佳"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "壶神",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "开局失误，决策崩盘",
+    "points": [
+     "第四局开局送一血",
+     "团战决策失误",
+     "后期有所回暖"
+    ],
+    "risk": 5
+   },
+   {
+    "name": "风箫",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "孙权带弱化成关键",
+    "points": [
+     "第四局孙权带弱化很聪明",
+     "团战中表现稳定",
+     "带节奏能力强"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "细节崩盘与优势转化失败",
+   "main": [
+    {
+     "name": "RNG.M",
+     "reason": "前期优势未转化，关键决策失误"
+    },
+    {
+     "name": "雨空",
+     "reason": "少司缘细节处理不当，保守站位差"
+    },
+    {
+     "name": "航航",
+     "reason": "元流表现下饭，团战犹豫"
+    }
+   ],
+   "risk": 5
+  },
+  "risk": 5
+ },
+ "model": "glm-4.5-flash"
+}

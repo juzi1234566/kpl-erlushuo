@@ -1,0 +1,456 @@
+{
+ "bvid": "BV1YDKb6pEb4",
+ "pages": [
+  30,
+  31,
+  32
+ ],
+ "caster": "时间",
+ "match_id": "2026072101",
+ "games": [
+  {
+   "game_no": 2,
+   "page": 31,
+   "bp": {
+    "headline": "红色方优势大，EDG ban位合理",
+    "rating": 4,
+    "points": [
+     "滔搏蓝色方胜率不高，关羽容易被counter",
+     "EDG ban掉大司命，滔搏ban掉夏洛特",
+     "EDG后续ban掉赵云，阵容选择合理",
+     "EDG最后选择戈娅，可以接受"
+    ],
+    "predictions": [
+     {
+      "text": "这把我觉得一血其实EDGM是有一个优势的",
+      "start_ms": 498970,
+      "verdict": "打脸",
+      "note": "EDG未得一血",
+      "speaker": "up",
+      "raw_text": "这把我觉得一血其实EDGM是有一个优势的"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "EDG有优势但不足以决定比赛，关羽自信越塔送一血",
+    "mid": "滔搏状态爆棚，EDG心态开始崩，打法混乱",
+    "late": "滔搏势如破竹，3:0横扫EDG",
+    "turning_points": [
+     {
+      "desc": "抢龙关键转折点，滔搏状态爆棚",
+      "quote": null
+     },
+     {
+      "desc": "EDG心态崩，打法零碎",
+      "quote": {
+       "text": "今天这EDG的心态有点崩了，看这个样子啊，但是这打的也太那啥了",
+       "start_ms": 1090850,
+       "speaker": "up",
+       "raw_text": "今天这EDG的心态有点崩了，看这个样子啊，但是这打的也太那啥了"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "滔搏碾压EDG，状态碾压",
+    "points": [
+     "滔搏上下线更稳定，状态好",
+     "EDG正面团战不稳，进攻上限高但下限低",
+     "EDG心态崩，打法零碎，无意义节奏"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "长沙TES.A",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "状态爆棚，势如破竹",
+     "points": [
+      "阵容上下线更稳定，状态很好",
+      "教练很高兴，表现残忍",
+      "抢龙关键转折点把握住"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "心态崩盘，打法零碎",
+     "points": [
+      "阵容正面团战不稳，进攻上限高但下限低",
+      "心态有点崩了，打法太零碎",
+      "双C表现不佳，节奏混乱"
+     ],
+     "quotes": [
+      {
+       "text": "今天这EDG的心态有点崩了，看这个样子啊，但是这打的也太那啥了",
+       "start_ms": 1090850,
+       "speaker": "up",
+       "raw_text": "今天这EDG的心态有点崩了，看这个样子啊，但是这打的也太那啥了"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "无幻",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "关羽自信但上头，送一血",
+     "points": [
+      "关羽玩得自信但有点上头",
+      "越塔导致送一血，表现装"
+     ],
+     "highlight": "自信操作",
+     "lowlight": "越塔送一血",
+     "quotes": [
+      {
+       "text": "主要是关羽玩的挺那啥的，而且又是在对对路吧的一些挺自信的",
+       "start_ms": 734270,
+       "speaker": "up",
+       "raw_text": "主要是关羽玩的挺那啥的，而且又是在对对路吧的一些挺自信的"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "书源",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "猪八戒出装理解到位",
+     "points": [
+      "猪八戒出装合理，肉刀加黄盾",
+      "理解可以，表现稳定"
+     ],
+     "highlight": "出装理解到位",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "这把书源的猪是肉刀加黄盾啊，我觉得没毛病，这理解可以的啊",
+       "start_ms": 824300,
+       "speaker": "up",
+       "raw_text": "这把书源的猪是肉刀加黄盾啊，我觉得没毛病，这理解可以的啊"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "EDG心态崩，打法混乱",
+    "main": [
+     {
+      "name": "EDG整体",
+      "reason": "心态崩盘，打法零碎，无意义节奏"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "现在就是让猪八谁当天晚上觉能睡好，谁就能到到了盾，谁就能打艾了",
+     "start_ms": 1296400,
+     "context": "调侃猪八戒",
+     "speaker": "up",
+     "raw_text": "现在就是让猪八谁当天晚上觉能睡好，谁就能到到了盾，谁就能打艾了"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 32,
+   "bp": {
+    "headline": "滔搏针对EDG少司缘，阵容克制明显",
+    "rating": 4,
+    "points": [
+     "TES.A狂铁+少司缘+夏洛特针对性阵容",
+     "EDG.M选择运营阵容但容错率低",
+     "TES.A假装拿大司命骗EDG.M拿杨戬",
+     "TES.A公孙离弥补狂铁带线不足"
+    ],
+    "predictions": [
+     {
+      "text": "这把一血大概率就是滔搏的",
+      "start_ms": 581450,
+      "verdict": "打脸",
+      "note": "EDG.M拿到一血",
+      "speaker": "up",
+      "raw_text": "这把一血大概率就是滔搏的"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "EDG.M拿到一血，无幻关羽被击杀",
+    "mid": "EDG.M团灭TES.A，帆帆少司缘被击杀",
+    "late": "TES.A狂铁闪现逼仓，终结比赛",
+    "turning_points": [
+     {
+      "desc": "EDG.M拿到一血，无幻关羽被击杀",
+      "quote": null
+     },
+     {
+      "desc": "EDG.M团灭TES.A，帆帆少司缘被击杀",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "TES.A阵容碾压，3:0完胜EDG.M",
+    "points": [
+     "TES.A正面团战能力碾压EDG.M",
+     "少司缘经济刷钱能力决定胜负",
+     "EDG.M容错率低难以击杀TES前排"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "长沙TES.A",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "阵容克制明显，团战碾压",
+     "points": [
+      "正面团战能力强，有少司缘回血",
+      "狂铁和梦奇有减速和硬控",
+      "公孙离带线发育弥补狂铁不足"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容容错率低，难以击杀TES前排",
+     "points": [
+      "运营阵容难以击杀TES前排",
+      "博弈收益不高",
+      "团战配合不佳"
+     ],
+     "quotes": [
+      {
+       "text": "EDG 这个阵容很难造击杀孙权，他大禹、大司命包，双方这个组合想要击杀掉滔搏的前排其实挺困难的",
+       "start_ms": 667450,
+       "speaker": "up",
+       "raw_text": "EDG 这个阵容很难造击杀孙权，他大雨、大司命包，双方这个组合想要击杀掉滔搏的前排其实挺困难的"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "帆帆",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "少司缘出装失误，节奏慢",
+     "points": [
+      "少司缘出装有问题，节奏太慢",
+      "应该出极影而不是无相神器",
+      "贸然前进被击杀，导致团灭"
+     ],
+     "highlight": "少司缘经济刷钱",
+     "lowlight": "出装失误被击杀",
+     "quotes": [
+      {
+       "text": "帆帆这把居然出了个这玩意儿，直接直接那个啥无相神器加加圣杯好吧",
+       "start_ms": 1489520,
+       "speaker": "up",
+       "raw_text": "帆帆这把居然出了个这玩意儿，直接直接那个啥无相神器加加圣杯好吧"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "小七",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "小乔状态火热，击杀能力强",
+     "points": [
+      "小乔二技能准确",
+      "击杀能力强",
+      "状态火热如战神"
+     ],
+     "highlight": "小乔二技能精准",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "花卷",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "沈梦溪进攻性强但未能改变局势",
+     "points": [
+      "沈梦溪进攻性很强",
+      "有一血能力",
+      "未能改变比赛走向"
+     ],
+     "highlight": "沈梦溪进攻性强",
+     "lowlight": "未能扭转局势",
+     "quotes": [
+      {
+       "text": "他 DGM 这这阵容容的话，这样猫这个点是有一血能力的啊，猫进攻性很强",
+       "start_ms": 876040,
+       "speaker": "up",
+       "raw_text": "他 DGM 这这阵容容的话，这样猫这个点是有一血能力的啊，猫进攻性很强"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容选择与少司缘出装失误",
+    "main": [
+     {
+      "name": "帆帆",
+      "reason": "少司缘出装失误，无相神器与敬畏不搭"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "所以说这把 CDCD 很重要，遍地里遍地都是黄金好吧，看的是你捡钱的速度快不快，知道吧？",
+     "start_ms": 1319190,
+     "context": "少司缘经济",
+     "speaker": "up",
+     "raw_text": "所以说这把 CDCD 很重要，遍地里遍地都是黄金好吧，看的是你捡钱的速度快不快，知道吧？"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "滔搏状态碾压，3:0完胜EDG",
+   "points": [
+    "TES.A状态稳定，阵容克制明显",
+    "EDG心态崩盘，打法零碎混乱",
+    "关键转折点把握决定胜负"
+   ],
+   "risk": 1
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "EDG心态崩，打法零碎，滔搏碾压"
+   },
+   {
+    "game_no": 2,
+    "one_line": "TES阵容碾压，团战能力强，少司缘决定胜负"
+   }
+  ],
+  "teams": [
+   {
+    "name": "长沙TES.A",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "状态稳定，阵容克制，团战碾压",
+    "points": [
+     "上下线稳定，状态好",
+     "阵容克制明显，团战能力强",
+     "关键转折点把握到位"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "上海EDG.M",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "心态崩盘，阵容容错率低",
+    "points": [
+     "正面团战不稳，进攻上限高但下限低",
+     "心态崩盘，打法零碎混乱",
+     "难以击杀TES前排"
+    ],
+    "risk": 2
+   }
+  ],
+  "players": [
+   {
+    "name": "无幻",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "关羽自信但上头，整体表现一般",
+    "points": [
+     "第一局关羽自信但上头，送一血",
+     "整体表现稳定，无明显进步或退步"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "书源",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "出装理解到位，表现稳定",
+    "points": [
+     "猪八戒出装合理，肉刀加黄盾",
+     "理解到位，表现稳定，无明显低谷"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "帆帆",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "少司缘出装失误，经济刷钱能力强",
+    "points": [
+     "第二局少司缘出装失误，节奏慢",
+     "经济刷钱能力强，但出装选择需改进"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小七",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "小乔状态火热，击杀能力强",
+    "points": [
+     "第二局小乔状态火热，如战神",
+     "二技能精准，击杀能力强"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "花卷",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "沈梦溪进攻性强但未能改变局势",
+    "points": [
+     "进攻性强，有一血能力",
+     "未能扭转比赛走向，表现一般"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "EDG心态崩盘，阵容选择失误",
+   "main": [
+    {
+     "name": "EDG整体",
+     "reason": "心态崩盘，打法零碎，无意义节奏"
+    },
+    {
+     "name": "帆帆",
+     "reason": "少司缘出装失误，无相神器与敬畏不搭"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 2
+ },
+ "model": "glm-4.5-flash"
+}

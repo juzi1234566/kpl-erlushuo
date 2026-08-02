@@ -70,8 +70,7 @@ def main() -> None:
     from ai import featured_review as fr
 
     pages = [int(x) for x in args.pages.split(",") if x.strip()]
-    others = collect_other_sources(args.match_id, args.caster)
-    log(f"主笔 {args.caster} | 比赛 {args.match_id} | 分P {pages} | 其他解说 {len(others)} 位")
+    log(f"主笔 {args.caster} | 比赛 {args.match_id} | 分P {pages}")
 
     t0 = time.time()
     res = fr.generate(
@@ -79,7 +78,7 @@ def main() -> None:
         match_id=args.match_id,
         bvid=args.bvid,
         pages=pages,
-        other_sources=others,
+        other_sources=None,
         log=log,
     )
     if res.error:

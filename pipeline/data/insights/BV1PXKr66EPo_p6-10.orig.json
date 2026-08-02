@@ -1,0 +1,904 @@
+{
+ "bvid": "BV1PXKr66EPo",
+ "pages": [
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "caster": "时间",
+ "match_id": "2026071903",
+ "games": [
+  {
+   "game_no": 2,
+   "page": 7,
+   "bp": {
+    "headline": "TTG强前期，AG攻守兼备",
+    "rating": 4,
+    "points": [
+     "TTG选择做强前期给小胖进野区",
+     "AG选择攻守兼备的阵容",
+     "TTG ban了夏洛特克制狂铁",
+     "AG ban了女娲"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "AG红开布局，控红笋，偷小猪，灵性运营",
+    "mid": "TTG中期视野差，运营打不开，AG滚雪球",
+    "late": "AG团战优势明显，TTG阵容倒计时感强无力回天",
+    "turning_points": [
+     {
+      "desc": "AG红开控红笋，灵性运营",
+      "quote": null
+     },
+     {
+      "desc": "大帅苏烈大闪开团击杀小胖",
+      "quote": {
+       "text": "直接开抛了大帅大招大闪，二技能回推完了，小胖死了，好开呀",
+       "start_ms": 774390,
+       "speaker": "up",
+       "raw_text": "直接开抛了大帅大招大闪，二技能回推完了，小胖死了，好开呀"
+      }
+     },
+     {
+      "desc": "钟意盾山回敬TTG，团战胜利",
+      "quote": {
+       "text": "这波钟意轻轻一个回敬啊，就让TTG彻底爆炸了。团战还是AG好打",
+       "start_ms": 1061530,
+       "speaker": "up",
+       "raw_text": "这波钟意轻轻一个回敬啊，就让TTG彻底爆炸了。团战还是AG好打"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "AG状态出色，运营碾压TTG",
+    "points": [
+     "AG今天状态出色，攻守兼备",
+     "TTG战术单一，过度依赖无脑打野区",
+     "大帅苏烈表现亮眼，开团精准",
+     "AG视野和团战明显优于TTG"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "成都AG超玩会",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "状态出色，运营团战碾压对手",
+     "points": [
+      "今天AG状态很好，运营和团战表现出色",
+      "AG攻守兼备，视野更好",
+      "布局灵性，团战位置选择好"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "广州TTG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "战术单一，视野差，中后期乏力",
+     "points": [
+      "TTG阵容有倒计时感，中后期乏力",
+      "中期视野布控不好，运营打不开",
+      "过度依赖无脑打野区战术，缺乏其他选择"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "大帅",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "苏烈开团精准，是AG关键先生",
+     "points": [
+      "苏烈操作果断，开团精准",
+      "大闪反应快，击杀小胖",
+      "百分百参团率，团战伤害高"
+     ],
+     "highlight": "苏烈大闪开团",
+     "lowlight": "二技能出盾山后无人输出",
+     "quotes": [
+      {
+       "text": "大帅这一波玩的玩错错啊，哇，二技能出一下盾山，这波蹲到了",
+       "start_ms": 788060,
+       "speaker": "up",
+       "raw_text": "大帅这一波玩的玩错错啊，哇，二技能出一下盾山，这波蹲到了"
+      },
+      {
+       "text": "大帅知道你老虎没有抵抗鞋，你敢a我一下，我就敢大闪里被一个反开",
+       "start_ms": 808160,
+       "speaker": "up",
+       "raw_text": "大帅知道你老虎没有抵抗鞋，你敢a我一下，我就敢大闪里被一个反开"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "长生",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "游戏理解出色，战术意识强",
+     "points": [
+      "对游戏理解很好，知道利用传送阵",
+      "勾引对手配合队友击杀",
+      "站在关键位置拉扯敌人"
+     ],
+     "highlight": "利用传送阵勾引",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "萝卜",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "狂铁带线出色，但被针对",
+     "points": [
+      "狂铁带线特别出色",
+      "操作有灵性，闪开很果断",
+      "被长生利用传送阵击杀"
+     ],
+     "highlight": "狂铁带线出色",
+     "lowlight": "被传送阵击杀",
+     "quotes": [
+      {
+       "text": "因为萝卜它带线带的特别好，所以他很适合去第一轮拿狂铁啊",
+       "start_ms": 308930,
+       "speaker": "up",
+       "raw_text": "因为萝卜它带线带的特别好，所以他很适合去第一轮拿狂铁啊"
+      },
+      {
+       "text": "这波长生是已经控了据的，但是他没有算到，还有狂铁这一手闪开",
+       "start_ms": 708940,
+       "speaker": "up",
+       "raw_text": "这波长生是已经控了据的，但是他没有算到，还有狂铁这一手闪开"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "一诺",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "反应快，关键时刻躲老虎扑",
+     "points": [
+      "反应快，交闪躲老虎扑",
+      "反打成功，击杀对手",
+      "复活也被打出"
+     ],
+     "highlight": "闪躲老虎扑",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "TTG视野差，战术单一",
+    "main": [
+     {
+      "name": "TTG团队",
+      "reason": "中期视野布控不好，运营打不开"
+     },
+     {
+      "name": "TTG战术",
+      "reason": "过度依赖无脑打野区，缺乏其他选择"
+     }
+    ],
+    "risk": 4
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 8,
+   "bp": {
+    "headline": "TTG进攻阵容容错率低",
+    "rating": 3,
+    "points": [
+     "TTG阵容偏进攻性但ban位处理不当",
+     "AG阵容偏运营拖发育",
+     "TTG阵容一血概率大"
+    ],
+    "predictions": [
+     {
+      "text": "TTG这阵容一血概率挺大的",
+      "start_ms": 552850,
+      "verdict": "打脸",
+      "note": "AG前期占优",
+      "speaker": "up",
+      "raw_text": "TDG这阵容一血概率挺大的"
+     },
+     {
+      "text": "这把TTG是能打的啊",
+      "start_ms": 635160,
+      "verdict": "打脸",
+      "note": "AG最终获胜",
+      "speaker": "up",
+      "raw_text": "这把TTG是能打的啊"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "AG开局换线战术成功，TTG未抓到机会",
+    "mid": "AG逆风展现出色运营能力，TTG进攻压力大",
+    "late": "小胖六耳后期乏力，AG关键抢龙奠定胜局",
+    "turning_points": [
+     {
+      "desc": "AG抢龙关键转折点",
+      "quote": {
+       "text": "大司命一个二技能定身接冰甲，直接将轩染瞬杀，然后然后就是往后拉扯敖隐落地闪现",
+       "start_ms": 1342510,
+       "speaker": "up",
+       "raw_text": "大帅一个二技能定身接冰甲，直接将贺磁瞬杀，然后然后就是往后拉扯龙人落地闪现"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "小胖六耳独木难支",
+    "points": [
+     "AG阵容纯沙包但运营出色",
+     "TTG缺乏绿叶选手输出压力大",
+     "小胖六耳操作精准但后期乏力"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "成都AG超玩会",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "运营出色，沙包阵容拖赢比赛",
+     "points": [
+      "AG阵容纯沙包但反打手段有限",
+      "AG逆风时脑子转得快，打得很灵性"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "广州TTG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "进攻阵容容错率低，缺乏绿叶",
+     "points": [
+      "TTG阵容进攻性强但容错率低",
+      "开局换线战术失败",
+      "输出竞争压力大，缺乏绿叶选手"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "小胖",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "六耳操作精准但后期乏力",
+     "points": [
+      "前期操作出色，棍子砸得很准",
+      "中期个人主义突出，输出爆炸",
+      "后期六耳乏力，被梦克制"
+     ],
+     "highlight": "棍子砸冒烟了",
+     "lowlight": "后期六耳乏力",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "长生",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "操作出色，前期拿一血",
+     "points": [
+      "嬴政前期拿一血，操作出色"
+     ],
+     "highlight": "前期拿一血",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "轩染",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "操作上头，送掉红buff",
+     "points": [
+      "顺风局操作上头，送掉红buff"
+     ],
+     "highlight": "",
+     "lowlight": "上头送红buff",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容缺乏绿叶，输出压力大",
+    "main": [
+     {
+      "name": "TTG",
+      "reason": "阵容缺乏绿叶选手，输出压力大"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 9,
+   "bp": {
+    "headline": "TTG阵容主动权，AG过于贪婪",
+    "rating": 3,
+    "points": [
+     "TTG ban猫和大师，选择大司命，阵容偏向运营和进攻",
+     "AG选择张飞关羽加阿古朵，是运营阵容但缺乏控制",
+     "AG阵容有三个射手和一个阿古朵，过于贪婪",
+     "TTG中野辅配合好，有主动进攻权"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "TTG中野辅配合好，一血概率高，AG开局不利",
+    "mid": "AG通过阿古朵先手开团，成功守塔拿龙",
+    "late": "AG守高地守得非常好，但TTG关键团战发力",
+    "turning_points": [
+     {
+      "desc": "小雪被龙震死交闪，团队陷入不利",
+      "quote": null
+     },
+     {
+      "desc": "太乙死亡，TTG陷入劣势",
+      "quote": {
+       "text": "但是小雪把一诺给单杀了，不过太野死了，小胖一个人扛三个",
+       "start_ms": 1062470,
+       "speaker": "up",
+       "raw_text": "但是小雪把一诺给单杀了，不过太野死了，小胖一个人扛三个"
+      }
+     },
+     {
+      "desc": "安琪拉龙人加太乙配合完美打掉AG中野",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "AG顽强抵抗但TTG关键团战胜出",
+    "points": [
+     "AG阵容过于贪婪但守高地能力出色",
+     "TTG中后期发力，关键团战配合完美",
+     "小雪泉水击杀立功，阻止TTG推塔"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "成都AG超玩会",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "阵容缺陷但守塔能力强",
+     "points": [
+      "阵容过于贪婪，有三个射手和一个阿古朵",
+      "守高地守得非常好，一座高地没掉",
+      "专打脱节的对手，但阵容拖节奏严重"
+     ],
+     "quotes": [
+      {
+       "text": "AG这把守高地守的非常好啊，一座高地没掉",
+       "start_ms": 1470740,
+       "speaker": "up",
+       "raw_text": "AG这把守高地守的非常好啊，一座高没掉"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "广州TTG",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "中后期发力，关键团战配合完美",
+     "points": [
+      "BP有主动权，中后期不会像上一局那样变弱",
+      "中野辅配合好，一血概率高",
+      "阿古朵大招使用不错，关键时刻发力"
+     ],
+     "quotes": [
+      {
+       "text": "今天AG这TTG后面这把这两把BP还可以的啊，有主动权的",
+       "start_ms": 1604150,
+       "speaker": "up",
+       "raw_text": "今天AG这TTG后面这把这两把BP还可以的啊，有主动权的"
+      },
+      {
+       "text": "这这小血跟高地的位置只有小胖都发力了",
+       "start_ms": 1681340,
+       "speaker": "up",
+       "raw_text": "这这小血跟高地的位置只有小胖都发力了"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "涵",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "张飞使用不当，多次交大急躁",
+     "points": [
+      "玩张飞过于急躁，多次交大不当",
+      "导致团队陷入不利局面"
+     ],
+     "highlight": "无",
+     "lowlight": "多次交大急躁",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "长生",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "状态不错但贪复活两座塔只成功一座",
+     "points": [
+      "状态不错，嬴政玩得好",
+      "贪复活两座塔但只成功复活一座"
+     ],
+     "highlight": "嬴政玩得好",
+     "lowlight": "贪复活两座塔",
+     "quotes": [
+      {
+       "text": "今天长生的状态真挺不错的，上把嬴政长生也玩的不错",
+       "start_ms": 606090,
+       "speaker": "up",
+       "raw_text": "今天长生的状态真挺不错的，上把嬴政长生也玩的不错"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "小雪",
+     "sentiment": "复杂",
+     "rating": 3,
+     "verdict": "暴击龙有操作空间但容易脱节",
+     "points": [
+      "暴击龙有操作空间，但容易脱节",
+      "泉水击杀中立功，阻止TTG推塔"
+     ],
+     "highlight": "泉水击杀立功",
+     "lowlight": "被龙震死交闪",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "小胖",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关键时刻发力，扛住压力",
+     "points": [
+      "在关键时刻发力",
+      "一个人扛三个，压力很大但表现不错"
+     ],
+     "highlight": "关键时刻发力",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "这这小血跟高地的位置只有小胖都发力了",
+       "start_ms": 1681340,
+       "speaker": "up",
+       "raw_text": "这这小血跟高地的位置只有小胖都发力了"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容选择不当，关键决策失误",
+    "main": [
+     {
+      "name": "涵",
+      "reason": "张飞使用急躁，多次交大不当"
+     },
+     {
+      "name": "长生",
+      "reason": "贪复活两座塔但只成功复活一座"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "这波叫在规则内合理的进行一个。好吧，泉水击杀这个就叫合理运用规则啊",
+     "start_ms": 1578790,
+     "context": "评价泉水击杀",
+     "speaker": "up",
+     "raw_text": "这波叫在规则内合理的进行一个。好吧，泉水击杀这个就叫合理运用规则啊"
+    }
+   ]
+  },
+  {
+   "game_no": 5,
+   "page": 10,
+   "bp": {
+    "headline": "AG BP储备不足，拖阵容难以为继",
+    "rating": 3,
+    "points": [
+     "AG最后BP储备不够，阵容拖沓",
+     "马超和孙权不能共存，都太拖了"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "双方前期对线平稳，TTG主动进攻，AG韧性十足",
+    "mid": "中期团战频繁，双方正面交锋激烈，AG正面四人表现不错",
+    "late": "后期AG绷不住，TTG让二追三成功",
+    "turning_points": [
+     {
+      "desc": "朵莉亚二技能交出导致死亡",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "韧性对决，TTG让二追三",
+    "points": [
+     "TTG韧性十足，四核野核能兼顾",
+     "AG运营在，但最后没绷住",
+     "双方都有亮点，但TTG更胜一筹"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "广州TTG",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "韧性十足，四核野核兼顾，让二追三",
+     "points": [
+      "TTG韧性拉满，让二追三成功",
+      "四核野核能兼顾，打法有转变"
+     ],
+     "quotes": [
+      {
+       "text": "TTG今天韧性真的是拉满了。TTG这一次真的意中的好吧，四核野核能兼顾了",
+       "start_ms": 1686530,
+       "speaker": "up",
+       "raw_text": "TTG今天韧性真的是拉满了。TTG这一次真的意中的好吧，四核野核能兼顾了"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "成都AG超玩会",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "运营在，但最后绷不住",
+     "points": [
+      "AG韧性十足，给轩染高权重",
+      "正面四人表现不错",
+      "最后没绷住"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "轩染",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "带线果断，权重高",
+     "points": [
+      "AG给轩染足够高权重",
+      "带线没有因为正面压力过多回防"
+     ],
+     "highlight": "带线果断不回防",
+     "lowlight": "后期团战未能扭转局势",
+     "quotes": [
+      {
+       "text": "今天我能感觉到轩染的带线，没有因为正面的压力而过多的去回防",
+       "start_ms": 1781500,
+       "speaker": "up",
+       "raw_text": "今天我能感觉到轩染的带线，没有因为正面的压力而过多的去回防"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "小雪",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "守约狙得非常准",
+     "points": [
+      "守约狙得非常准",
+      "判断精准"
+     ],
+     "highlight": "狙击皮就是牛逼",
+     "lowlight": "未能完全阻止AG翻盘",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "一诺",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "守约是翻盘关键，但未成功",
+     "points": [
+      "守约是最有可能带AG翻盘的人",
+      "孙权装备起来有用"
+     ],
+     "highlight": "守约是翻盘希望",
+     "lowlight": "未能完成翻盘",
+     "quotes": [
+      {
+       "text": "守约这把一诺是最有可能能够带AG翻盘的那个人啊，孙权装备起来是有用的",
+       "start_ms": 1367280,
+       "speaker": "up",
+       "raw_text": "守约这把一诺是最有可能能够带AG翻盘的那个人啊，孙权装备起来是有用的"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "涵",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "姜子牙非常变态",
+     "points": [
+      "姜子牙非常变态",
+      "能把夏侯惇折磨得生不如死"
+     ],
+     "highlight": "姜子牙折磨对手",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "姜子牙这会儿已经很变态了啊，姜子牙这会儿完全是可以把这个夏侯惇折磨的生不如死的",
+       "start_ms": 1387020,
+       "speaker": "up",
+       "raw_text": "姜子牙这会儿已经很变态了啊，姜子牙这会儿完全是可以把这个夏侯惇折磨的生不如死的"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "大帅",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "朵莉亚二技能交得不好",
+     "points": [
+      "朵莉亚二技能交得不好",
+      "导致自己死亡"
+     ],
+     "highlight": "",
+     "lowlight": "二技能交得等死",
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "blame": {
+    "headline": "关键决策失误导致崩盘",
+    "main": [
+     {
+      "name": "大帅",
+      "reason": "朵莉亚二技能交得不好，导致死亡"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 3,
+   "headline": "TTG韧性逆转，AG运营崩盘",
+   "points": [
+    "TTG让二追三展现强大韧性",
+    "AG前两局强势，后三局决策失误",
+    "小胖六耳独木难支但终局爆发",
+    "大帅前期亮眼后期失误"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "AG运营碾压，TTG战术单一"
+   },
+   {
+    "game_no": 2,
+    "one_line": "小胖六耳精准但后期乏力"
+   },
+   {
+    "game_no": 3,
+    "one_line": "AG守高地出色，TTG关键团战胜出"
+   },
+   {
+    "game_no": 4,
+    "one_line": "AG韧性十足但最后绷不住"
+   },
+   {
+    "game_no": 5,
+    "one_line": "TTG让二追三成功，AG翻盘失败"
+   }
+  ],
+  "teams": [
+   {
+    "name": "成都AG超玩会",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "前期强势，后期决策失误",
+    "points": [
+     "前两局运营出色，攻守兼备",
+     "后三局阵容选择不当，韧性不足",
+     "大帅和长生表现亮眼但缺乏稳定性"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "广州TTG",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "韧性十足，战术调整成功",
+    "points": [
+     "前两局战术单一，中后期乏力",
+     "后三局展现强大韧性，四核野核兼顾",
+     "小胖和涵终局表现亮眼"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "大帅",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "前期亮眼，后期失误",
+    "points": [
+     "首局苏烈开团精准，是AG关键先生",
+     "第二局朵莉亚二技能交得不当，导致死亡",
+     "参团率高但稳定性不足"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "长生",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "状态稳定，战术意识强",
+    "points": [
+     "首局利用传送阵勾引，游戏理解出色",
+     "第二局嬴政前期拿一血，操作出色",
+     "第三局贪复活两座塔但只成功一座",
+     "整体状态稳定，是AG关键点"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "萝卜",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "带线出色但被针对",
+    "points": [
+     "首局狂铁带线特别出色，操作有灵性",
+     "被长生利用传送阵击杀",
+     "整体表现中规中矩"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "涵",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "张飞使用不当，姜子牙出色",
+    "points": [
+     "第三局张飞使用急躁，多次交大不当",
+     "第五局姜子牙非常变态，能折磨对手",
+     "表现不稳定，起伏较大"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小胖",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "六耳独木难支但终局爆发",
+    "points": [
+     "第二局六耳操作精准，棍子砸得很准",
+     "中期个人主义突出，输出爆炸",
+     "第四局关键时刻发力，扛住压力",
+     "第五局成为TTG让二追三的关键"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小雪",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "守约精准，关键先生",
+    "points": [
+     "第四局泉水击杀立功，阻止TTG推塔",
+     "第五局守约狙得非常准，判断精准",
+     "成为TTG后期的重要输出点"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "轩染",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "操作起伏，带线果断",
+    "points": [
+     "第二局操作上头，送掉红buff",
+     "第五带线果断，不因正面压力过多回防",
+     "AG给予高权重但未能扭转局势"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "一诺",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "反应快，守约是翻盘希望",
+    "points": [
+     "首局反应快，交闪躲老虎扑",
+     "第五局守约是最有可能带AG翻盘的人",
+     "未能完成翻盘，表现中规中矩"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "钟意",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现稳定，缺乏亮点",
+    "points": [
+     "各局表现中规中矩",
+     "没有明显高光或失误",
+     "是AG团队中的稳定点"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "决策失误导致崩盘",
+   "main": [
+    {
+     "name": "AG团队",
+     "reason": "后期阵容选择不当，关键决策失误"
+    },
+    {
+     "name": "TTG团队",
+     "reason": "前期战术单一，过度依赖无脑打野区"
+    }
+   ],
+   "risk": 4
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

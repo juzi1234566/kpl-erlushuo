@@ -1,0 +1,362 @@
+{
+ "bvid": "BV1PZ3g6eENA",
+ "pages": [
+  4,
+  5,
+  6
+ ],
+ "caster": "时间",
+ "match_id": "2026072502",
+ "games": [
+  {
+   "game_no": 2,
+   "page": 5,
+   "bp": {
+    "headline": "KSG大师级BP，TTG以小胖感受为主",
+    "rating": 4,
+    "points": [
+     "KSG教练BP思路出色，换线策略保护芈月发育",
+     "TTG ban位以小胖感受为主，ban掉昭君张飞等英雄"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "KSG前期逼得好，换线策略成功，发育稳妥",
+    "mid": "TTG阵容前期不利，但逐渐找到节奏",
+    "late": "TTG狂暴模式，团战碾压KSG，0:3完胜",
+    "turning_points": [
+     {
+      "desc": "小雪闪现吹风开团",
+      "quote": {
+       "text": "龙把直接把自己当开团射打了，一瞬间直接闪现交叉风龙了",
+       "start_ms": 1412490,
+       "speaker": "up",
+       "raw_text": "龙把直接把自己当开团射打了，一瞬间直接闪现交叉风龙了"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "TTG狂暴碾压，KSG紧张失误",
+    "points": [
+     "TTG整体发挥出色，局内细节到位",
+     "KSG前期布局没问题，但团战打不过出装",
+     "小雪操作极其出色，多次打出精彩团战"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "KSG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期布局好但团战紧张，操作不够细致",
+     "points": [
+      "前期逼得好，换线策略成功",
+      "团战打不过出装，整体状态紧张",
+      "操作不够细致，细节处理不到位"
+     ],
+     "quotes": [
+      {
+       "text": "今天 KSG 前期的布局没问题的，就是团战打不过出装",
+       "start_ms": 1440710,
+       "speaker": "up",
+       "raw_text": "今天 KSE 前期的布局没问题的，就是团战打不过出装"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "广州TTG",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "狂暴模式碾压，细节到位发挥出色",
+     "points": [
+      "队伍状态好，局内细节到位",
+      "整体发挥出色，有良好的复盘氛围",
+      "进入野区后直接狂暴模式"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "小雪",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "操作极其出色，多次打出精彩团战",
+     "points": [
+      "操作出色，关键团战发挥惊艳",
+      "风龙操作瞬间扭转局势",
+      "本赛季第六次MVP，对内最高伤害输出"
+     ],
+     "highlight": "闪现吹风开团",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "萝卜",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "补刀视野出色，团战表现亮眼",
+     "points": [
+      "补刀视野出色",
+      "团战表现亮眼，闪现强普差点收人头"
+     ],
+     "highlight": "闪现强普",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "KSG团战紧张，操作不够细致",
+    "main": [
+     {
+      "name": "KSG整体",
+      "reason": "团战打不过出装，操作不够细致，状态紧张"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "只有折磨才是更高级的情绪",
+     "start_ms": 1130770,
+     "context": "比赛精彩评价",
+     "speaker": "up",
+     "raw_text": "只有折磨才是更高级的情绪"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 6,
+   "bp": {
+    "headline": "TTG BP优势，KSG操作不行",
+    "rating": 3,
+    "points": [
+     "TTG阵容布局准备好打卡位",
+     "KSG BP有说法但局内操作不行",
+     "TTG输出更高前中期有优势"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "TTG前中期压制，领先三千多经济，一直在搞中立资源",
+    "mid": "萝卜拿红引来杀身之祸，成为关键转折点",
+    "late": "萝卜偷家导致高地要没，TTG压制优势扩大",
+    "turning_points": [
+     {
+      "desc": "萝卜拿红引来杀身之祸",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "TTG实力压制，三比零胜出",
+    "points": [
+     "TTG纯是压制，经济领先三千多",
+     "小胖活出第二村，上限确实高",
+     "萝卜一打五非常猛"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "广州TTG",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "阵容优势压制，实力不允许被翻盘",
+     "points": [
+      "输出比KSG高，前中期优势明显",
+      "经济领先三千多，压制力强",
+      "萝卜一打五非常猛"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "KSG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "BP有说法但操作不行，被完全压制",
+     "points": [
+      "BP有说法但局内操作不行",
+      "被TTG压制三千多经济",
+      "无法应对TTG的进攻"
+     ],
+     "quotes": [
+      {
+       "text": "首先他这个BP你能感觉得到，他是有说法的。然后他这个布局也可以，就是感觉局内操作不行。",
+       "start_ms": 147850,
+       "speaker": "up",
+       "raw_text": "首先他这个BP你能感觉得到，他是有说法的。然后他这个布局也可以，就是感觉局内操作不行。"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "小胖",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "活出第二村，上限高，压迫感强",
+     "points": [
+      "状态好，与职业生涯最强时期平起平坐",
+      "在TTG过得好，心情放松实力都发挥出来",
+      "绕后切小屿，太猛了"
+     ],
+     "highlight": "活出第二村，压迫感强",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "看来小胖的上限确实高啊。我去这这小胖现在也是活出了第二村了，他这个连锁玩的好有压力呀，很有压迫感啊。",
+       "start_ms": 861610,
+       "speaker": "up",
+       "raw_text": "看来小胖的上限确实高啊。我去这这小胖现在也是活出了第二村了，他这个连锁玩的好有压力呀，很有压迫感啊。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "萝卜",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "一打五非常猛，偷家关键",
+     "points": [
+      "拿红引来杀身之祸",
+      "偷家导致高地要没",
+      "一打五非常猛"
+     ],
+     "highlight": "一打五无人敢还手",
+     "lowlight": "拿红引来杀身之祸",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "KSG操作失误，无法应对压制",
+    "main": [
+     {
+      "name": "KSG整体",
+      "reason": "BP有说法但局内操作不行，被完全压制"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "差评",
+   "rating": 2,
+   "headline": "TTG碾压式胜利，KSG全面溃败",
+   "points": [
+    "TTG三局压制，经济优势明显",
+    "KSG操作紧张，团战频频失误",
+    "小雪小胖萝卜发挥出色",
+    "KSGBP有想法但执行不到位"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 2,
+    "one_line": "TTG狂暴碾压，KSG紧张失误"
+   },
+   {
+    "game_no": 3,
+    "one_line": "TTG实力压制，三比零胜出"
+   }
+  ],
+  "teams": [
+   {
+    "name": "KSG",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "BP有想法但操作紧张，全面被压制",
+    "points": [
+     "前期布局有想法但无法转化为胜势",
+     "团战紧张，操作不够细致",
+     "无法应对TTG的进攻节奏"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "广州TTG",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "狂暴模式碾压，细节到位发挥出色",
+    "points": [
+     "整体发挥出色，局内细节到位",
+     "经济领先三千多，压制力强",
+     "进入野区后直接狂暴模式"
+    ],
+    "risk": 1
+   }
+  ],
+  "players": [
+   {
+    "name": "小雪",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "两局操作出色，关键团战发挥惊艳",
+    "points": [
+     "操作极其出色，多次打出精彩团战",
+     "风龙操作瞬间扭转局势",
+     "本赛季第六次MVP，对内最高伤害输出"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "萝卜",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "补刀视野出色，团战表现亮眼",
+    "points": [
+     "补刀视野出色，团战表现亮眼",
+     "第二局闪现强普差点收人头",
+     "第三局一打五非常猛，偷家关键"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "小胖",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "状态回升，上限高，压迫感强",
+    "points": [
+     "状态好，与职业生涯最强时期平起平坐",
+     "在TTG过得好，心情放松实力都发挥出来",
+     "绕后切小屿，太猛了"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "KSG团战紧张，操作不够细致",
+   "main": [
+    {
+     "name": "KSG整体",
+     "reason": "团战打不过出装，操作不够细致，状态紧张"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 2
+ },
+ "model": "glm-4.5-flash"
+}

@@ -1,0 +1,1197 @@
+{
+ "match_id": "2026070203",
+ "games": [
+  {
+   "game_no": 1,
+   "battle_id": "1272988176_4_1782993646",
+   "duration_s": 1013,
+   "win_camp": 1,
+   "teams": {
+    "1": {
+     "team_id": "10010",
+     "name": "西安WE",
+     "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+     "kills": 14,
+     "win": true
+    },
+    "2": {
+     "team_id": "10020",
+     "name": "北京JDG",
+     "icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+     "kills": 5,
+     "win": false
+    }
+   },
+   "bans": [
+    {
+     "camp": 1,
+     "hero": "元流之子(辅助)",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/585.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "鲁班大师",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "盾山",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "张良",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/156.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "苏烈",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "阿古朵",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/533.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "朵莉亚",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/159.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "元流之子(坦克)",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/581.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "大司命",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "赵云",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+    }
+   ],
+   "picks": [
+    {
+     "camp": 1,
+     "hero": "敖隐",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "少司缘",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "苍",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "海月",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "夏洛特",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "狂铁",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "安琪拉",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "橘右京",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/163.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "墨子",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "云缨",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg"
+    }
+   ],
+   "players": [
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "明崽",
+     "hero": "海月",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg",
+     "position": 2,
+     "k": 4,
+     "d": 1,
+     "a": 7,
+     "gold": 10266,
+     "hurt_rate": 0.1313,
+     "be_hurt_rate": 0.1837,
+     "participation": 78.5714,
+     "mvp": true,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "九幽",
+     "hero": "墨子",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg",
+     "position": 4,
+     "k": 1,
+     "d": 1,
+     "a": 11,
+     "gold": 9476,
+     "hurt_rate": 0.0635,
+     "be_hurt_rate": 0.2454,
+     "participation": 85.7143,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "子意",
+     "hero": "橘右京",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/163.jpg",
+     "position": 5,
+     "k": 3,
+     "d": 0,
+     "a": 6,
+     "gold": 15649,
+     "hurt_rate": 0.3842,
+     "be_hurt_rate": 0.2207,
+     "participation": 64.2857,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "小度",
+     "hero": "夏洛特",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg",
+     "position": 6,
+     "k": 3,
+     "d": 2,
+     "a": 5,
+     "gold": 13296,
+     "hurt_rate": 0.2186,
+     "be_hurt_rate": 0.2246,
+     "participation": 57.1429,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "绝意",
+     "hero": "敖隐",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg",
+     "position": 7,
+     "k": 3,
+     "d": 1,
+     "a": 7,
+     "gold": 11983,
+     "hurt_rate": 0.2024,
+     "be_hurt_rate": 0.1256,
+     "participation": 71.4286,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "清融",
+     "hero": "安琪拉",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg",
+     "position": 2,
+     "k": 2,
+     "d": 2,
+     "a": 3,
+     "gold": 11236,
+     "hurt_rate": 0.2652,
+     "be_hurt_rate": 0.1379,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": true
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "无畏",
+     "hero": "少司缘",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg",
+     "position": 4,
+     "k": 0,
+     "d": 2,
+     "a": 2,
+     "gold": 8750,
+     "hurt_rate": 0.0334,
+     "be_hurt_rate": 0.2141,
+     "participation": 40,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "无双",
+     "hero": "云缨",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg",
+     "position": 5,
+     "k": 0,
+     "d": 5,
+     "a": 1,
+     "gold": 10610,
+     "hurt_rate": 0.2979,
+     "be_hurt_rate": 0.1938,
+     "participation": 20,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "光明",
+     "hero": "狂铁",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg",
+     "position": 6,
+     "k": 1,
+     "d": 4,
+     "a": 4,
+     "gold": 10290,
+     "hurt_rate": 0.1486,
+     "be_hurt_rate": 0.3486,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "小寒",
+     "hero": "苍",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg",
+     "position": 7,
+     "k": 2,
+     "d": 1,
+     "a": 3,
+     "gold": 12319,
+     "hurt_rate": 0.2549,
+     "be_hurt_rate": 0.1056,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    }
+   ]
+  },
+  {
+   "game_no": 2,
+   "battle_id": "1272988176_5_1782995910",
+   "duration_s": 1008,
+   "win_camp": 2,
+   "teams": {
+    "1": {
+     "team_id": "10010",
+     "name": "西安WE",
+     "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+     "kills": 0,
+     "win": false
+    },
+    "2": {
+     "team_id": "10020",
+     "name": "北京JDG",
+     "icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+     "kills": 6,
+     "win": true
+    }
+   },
+   "bans": [
+    {
+     "camp": 1,
+     "hero": "海月",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "沈梦溪",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "鲁班大师",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "钟馗",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "阿古朵",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/533.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "芈月",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/121.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "安琪拉",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "司空震",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "关羽",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "夏洛特",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+    }
+   ],
+   "picks": [
+    {
+     "camp": 1,
+     "hero": "苏烈",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "戈娅",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "张飞",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "孙权",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/151.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "哪吒",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "大司命",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "曹操",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "小乔",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "赵云",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "嬴政",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/110.jpg"
+    }
+   ],
+   "players": [
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "明崽",
+     "hero": "小乔",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg",
+     "position": 2,
+     "k": 0,
+     "d": 0,
+     "a": 0,
+     "gold": 9067,
+     "hurt_rate": 0.1612,
+     "be_hurt_rate": 0.099,
+     "participation": 0,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "九幽",
+     "hero": "苏烈",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg",
+     "position": 4,
+     "k": 0,
+     "d": 2,
+     "a": 0,
+     "gold": 7219,
+     "hurt_rate": 0.0363,
+     "be_hurt_rate": 0.3018,
+     "participation": 0,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "子意",
+     "hero": "赵云",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg",
+     "position": 5,
+     "k": 0,
+     "d": 2,
+     "a": 0,
+     "gold": 11923,
+     "hurt_rate": 0.3576,
+     "be_hurt_rate": 0.2706,
+     "participation": 0,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "小度",
+     "hero": "哪吒",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg",
+     "position": 6,
+     "k": 0,
+     "d": 2,
+     "a": 0,
+     "gold": 9828,
+     "hurt_rate": 0.1664,
+     "be_hurt_rate": 0.1684,
+     "participation": 0,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "西安WE",
+     "player": "绝意",
+     "hero": "孙权",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/151.jpg",
+     "position": 7,
+     "k": 0,
+     "d": 0,
+     "a": 0,
+     "gold": 11408,
+     "hurt_rate": 0.2786,
+     "be_hurt_rate": 0.1602,
+     "participation": 0,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "清融",
+     "hero": "嬴政",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/110.jpg",
+     "position": 2,
+     "k": 1,
+     "d": 0,
+     "a": 4,
+     "gold": 11493,
+     "hurt_rate": 0.2198,
+     "be_hurt_rate": 0.0733,
+     "participation": 83.3333,
+     "mvp": true,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "无畏",
+     "hero": "张飞",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg",
+     "position": 4,
+     "k": 1,
+     "d": 0,
+     "a": 5,
+     "gold": 8694,
+     "hurt_rate": 0.0324,
+     "be_hurt_rate": 0.2142,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "无双",
+     "hero": "大司命",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg",
+     "position": 5,
+     "k": 1,
+     "d": 0,
+     "a": 4,
+     "gold": 11536,
+     "hurt_rate": 0.2668,
+     "be_hurt_rate": 0.3413,
+     "participation": 83.3333,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "光明",
+     "hero": "曹操",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg",
+     "position": 6,
+     "k": 1,
+     "d": 0,
+     "a": 4,
+     "gold": 13175,
+     "hurt_rate": 0.1986,
+     "be_hurt_rate": 0.2336,
+     "participation": 83.3333,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "北京JDG",
+     "player": "小寒",
+     "hero": "戈娅",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+     "position": 7,
+     "k": 2,
+     "d": 0,
+     "a": 4,
+     "gold": 11839,
+     "hurt_rate": 0.2824,
+     "be_hurt_rate": 0.1376,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "battle_id": "1272988176_6_1782997932",
+   "duration_s": 898,
+   "win_camp": 1,
+   "teams": {
+    "1": {
+     "team_id": "10020",
+     "name": "北京JDG",
+     "icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+     "kills": 13,
+     "win": true
+    },
+    "2": {
+     "team_id": "10010",
+     "name": "西安WE",
+     "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+     "kills": 2,
+     "win": false
+    }
+   },
+   "bans": [
+    {
+     "camp": 1,
+     "hero": "钟馗",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "盾山",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "苍",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "鲁班大师",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "马超",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "杨戬",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/178.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "镜",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "阿古朵",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/533.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "裴擒虎",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "铠",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/193.jpg"
+    }
+   ],
+   "picks": [
+    {
+     "camp": 1,
+     "hero": "敖隐",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "沈梦溪",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "张飞",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "王昭君",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/152.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "张良",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/156.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "关羽",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "后羿",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/169.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "赵云",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "夏洛特",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "梦奇",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/198.jpg"
+    }
+   ],
+   "players": [
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "清融",
+     "hero": "王昭君",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/152.jpg",
+     "position": 2,
+     "k": 0,
+     "d": 0,
+     "a": 11,
+     "gold": 7617,
+     "hurt_rate": 0.0623,
+     "be_hurt_rate": 0.138,
+     "participation": 84.6154,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "无畏",
+     "hero": "张良",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/156.jpg",
+     "position": 4,
+     "k": 0,
+     "d": 1,
+     "a": 10,
+     "gold": 7373,
+     "hurt_rate": 0.053,
+     "be_hurt_rate": 0.148,
+     "participation": 76.9231,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "无双",
+     "hero": "赵云",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg",
+     "position": 5,
+     "k": 4,
+     "d": 1,
+     "a": 7,
+     "gold": 12838,
+     "hurt_rate": 0.3716,
+     "be_hurt_rate": 0.3174,
+     "participation": 84.6154,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "光明",
+     "hero": "夏洛特",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg",
+     "position": 6,
+     "k": 3,
+     "d": 0,
+     "a": 10,
+     "gold": 11954,
+     "hurt_rate": 0.2345,
+     "be_hurt_rate": 0.2719,
+     "participation": 100,
+     "mvp": true,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "小寒",
+     "hero": "敖隐",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg",
+     "position": 7,
+     "k": 6,
+     "d": 0,
+     "a": 3,
+     "gold": 12288,
+     "hurt_rate": 0.2786,
+     "be_hurt_rate": 0.1247,
+     "participation": 69.2308,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "明崽",
+     "hero": "沈梦溪",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+     "position": 2,
+     "k": 0,
+     "d": 1,
+     "a": 2,
+     "gold": 8817,
+     "hurt_rate": 0.2476,
+     "be_hurt_rate": 0.1025,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "九幽",
+     "hero": "张飞",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg",
+     "position": 4,
+     "k": 1,
+     "d": 2,
+     "a": 1,
+     "gold": 6872,
+     "hurt_rate": 0.0368,
+     "be_hurt_rate": 0.2935,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "子意",
+     "hero": "梦奇",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/198.jpg",
+     "position": 5,
+     "k": 0,
+     "d": 4,
+     "a": 2,
+     "gold": 9080,
+     "hurt_rate": 0.2901,
+     "be_hurt_rate": 0.3245,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "小度",
+     "hero": "关羽",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg",
+     "position": 6,
+     "k": 0,
+     "d": 4,
+     "a": 1,
+     "gold": 7556,
+     "hurt_rate": 0.1361,
+     "be_hurt_rate": 0.1635,
+     "participation": 50,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "绝意",
+     "hero": "后羿",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/169.jpg",
+     "position": 7,
+     "k": 1,
+     "d": 2,
+     "a": 1,
+     "gold": 9677,
+     "hurt_rate": 0.2895,
+     "be_hurt_rate": 0.116,
+     "participation": 100,
+     "mvp": false,
+     "lose_mvp": false
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "battle_id": "1272988176_7_1782999817",
+   "duration_s": 942,
+   "win_camp": 1,
+   "teams": {
+    "1": {
+     "team_id": "10020",
+     "name": "北京JDG",
+     "icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+     "kills": 20,
+     "win": true
+    },
+    "2": {
+     "team_id": "10010",
+     "name": "西安WE",
+     "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+     "kills": 8,
+     "win": false
+    }
+   },
+   "bans": [
+    {
+     "camp": 1,
+     "hero": "张良",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/156.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "盾山",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "少司缘",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "鲁班大师",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "元流之子(坦克)",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/581.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "大司命",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "哪吒",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "杨戬",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/178.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "裴擒虎",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "孙膑",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/118.jpg"
+    }
+   ],
+   "picks": [
+    {
+     "camp": 1,
+     "hero": "司空震",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "武则天",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "狂铁",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "苏烈",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "沈梦溪",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "公孙离",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/199.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "太乙真人",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "橘右京",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/163.jpg"
+    },
+    {
+     "camp": 1,
+     "hero": "虞姬",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/174.jpg"
+    },
+    {
+     "camp": 2,
+     "hero": "云缨",
+     "icon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg"
+    }
+   ],
+   "players": [
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "清融",
+     "hero": "沈梦溪",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+     "position": 2,
+     "k": 7,
+     "d": 1,
+     "a": 9,
+     "gold": 10242,
+     "hurt_rate": 0.1441,
+     "be_hurt_rate": 0.0984,
+     "participation": 80,
+     "mvp": true,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "无畏",
+     "hero": "苏烈",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg",
+     "position": 4,
+     "k": 2,
+     "d": 3,
+     "a": 9,
+     "gold": 8270,
+     "hurt_rate": 0.0348,
+     "be_hurt_rate": 0.3534,
+     "participation": 55,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "无双",
+     "hero": "橘右京",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/163.jpg",
+     "position": 5,
+     "k": 8,
+     "d": 1,
+     "a": 7,
+     "gold": 13582,
+     "hurt_rate": 0.3541,
+     "be_hurt_rate": 0.2095,
+     "participation": 75,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "光明",
+     "hero": "司空震",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg",
+     "position": 6,
+     "k": 0,
+     "d": 2,
+     "a": 15,
+     "gold": 11643,
+     "hurt_rate": 0.2044,
+     "be_hurt_rate": 0.2533,
+     "participation": 75,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 1,
+     "team": "北京JDG",
+     "player": "小寒",
+     "hero": "虞姬",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/174.jpg",
+     "position": 7,
+     "k": 3,
+     "d": 1,
+     "a": 12,
+     "gold": 12310,
+     "hurt_rate": 0.2626,
+     "be_hurt_rate": 0.0854,
+     "participation": 75,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "明崽",
+     "hero": "武则天",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg",
+     "position": 2,
+     "k": 1,
+     "d": 5,
+     "a": 6,
+     "gold": 8218,
+     "hurt_rate": 0.18,
+     "be_hurt_rate": 0.127,
+     "participation": 87.5,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "九幽",
+     "hero": "太乙真人",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg",
+     "position": 4,
+     "k": 0,
+     "d": 7,
+     "a": 6,
+     "gold": 7544,
+     "hurt_rate": 0.0419,
+     "be_hurt_rate": 0.2628,
+     "participation": 75,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "子意",
+     "hero": "云缨",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg",
+     "position": 5,
+     "k": 4,
+     "d": 2,
+     "a": 3,
+     "gold": 11877,
+     "hurt_rate": 0.3324,
+     "be_hurt_rate": 0.2071,
+     "participation": 87.5,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "小度",
+     "hero": "狂铁",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg",
+     "position": 6,
+     "k": 0,
+     "d": 5,
+     "a": 5,
+     "gold": 7660,
+     "hurt_rate": 0.1056,
+     "be_hurt_rate": 0.2567,
+     "participation": 62.5,
+     "mvp": false,
+     "lose_mvp": false
+    },
+    {
+     "camp": 2,
+     "team": "西安WE",
+     "player": "绝意",
+     "hero": "公孙离",
+     "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/199.jpg",
+     "position": 7,
+     "k": 3,
+     "d": 1,
+     "a": 3,
+     "gold": 12897,
+     "hurt_rate": 0.3401,
+     "be_hurt_rate": 0.1464,
+     "participation": 75,
+     "mvp": false,
+     "lose_mvp": true
+    }
+   ]
+  }
+ ]
+}

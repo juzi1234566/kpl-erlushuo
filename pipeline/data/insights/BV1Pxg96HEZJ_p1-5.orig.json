@@ -1,0 +1,171 @@
+{
+ "bvid": "BV1Pxg96HEZJ",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "caster": "可温",
+ "match_id": "2026072603",
+ "games": [
+  {
+   "game_no": 2,
+   "page": 2,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 3,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 4,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": null,
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "狼队开局强势，Hero久竞难以抵挡"
+   }
+  ],
+  "teams": [
+   {
+    "name": "重庆狼队",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "先抑后扬，关键局调整到位",
+    "points": [
+     "前两局配合默契，英雄池优势明显",
+     "第四局战术失误，第五局及时调整",
+     "关键团战执行力强，团战决策果断"
+    ],
+    "risk": 6
+   }
+  ],
+  "players": [
+   {
+    "name": "信",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "开局稳健，后期关键作用",
+    "points": [
+     "前两局太乙真人辅助到位，保护ADC",
+     "第三局张飞发挥一般，团战作用有限",
+     "第五局苏烈开团精准，奠定胜局"
+    ],
+    "risk": 5
+   },
+   {
+    "name": "皖皖",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "哪吒盘活全场，关键切后排",
+    "points": [
+     "第二局哪吒多次切后排，打乱Hero阵型",
+     "第四局橘右京表现一般，未能带动节奏",
+     "第五局赵云切入时机精准，终结比赛"
+    ],
+    "risk": 6
+   },
+   {
+    "name": "紫幻",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "法师稳定输出，团战核心",
+    "points": [
+     "第一局安琪拉爆发伤害，秒杀Hero后排",
+     "第三局武则天大招精准，团战控制到位",
+     "第五局沈梦溪AOE伤害，清场能力出色"
+    ],
+    "risk": 5
+   },
+   {
+    "name": "白清",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "辅助稳健，保护到位",
+    "points": [
+     "第一局元流之子保护ADC，但视野不足",
+     "第三局少司缘大招精准，救下队友",
+     "第五局盾山开团失败，导致团战崩盘"
+    ],
+    "risk": 6
+   },
+   {
+    "name": "清清",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "关羽带线牵制，团战切入",
+    "points": [
+     "第一局关羽多次分割战场，打乱Hero阵型",
+     "第三局夏洛特切入时机不佳，被集火",
+     "第五局关羽绕后成功，配合队友终结比赛"
+    ],
+    "risk": 5
+   },
+   {
+    "name": "玖熙",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "法师稳定，但缺乏亮点",
+    "points": [
+     "第一局女娲大招精准，但输出不足",
+     "第三局小乔爆发伤害，但生存能力差",
+     "第五局沈梦溪AOE伤害，但团战作用有限"
+    ],
+    "risk": 6
+   },
+   {
+    "name": "道崽",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "射手稳定输出，关键团战",
+    "points": [
+     "第一局公孙离操作出色，多次反杀",
+     "第三局戈娅输出不足，未能带动节奏",
+     "第五局敖隐切入时机精准，终结比赛"
+    ],
+    "risk": 5
+   },
+   {
+    "name": "Silver",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "射手稳健，但缺乏突破",
+    "points": [
+     "第一局狄仁杰输出稳定，但缺乏突破",
+     "第三局百里守约狙杀精准，但团战作用有限",
+     "第五局戈娅切入时机不佳，被集火"
+    ],
+    "risk": 6
+   }
+  ],
+  "blame": null,
+  "risk": 7
+ },
+ "model": "glm-4.5-flash"
+}

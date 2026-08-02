@@ -1,0 +1,664 @@
+{
+ "bvid": "BV1SHgZ6zEzA",
+ "pages": [
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "caster": "久诚",
+ "match_id": "2026072701",
+ "games": [
+  {
+   "game_no": 3,
+   "page": 9,
+   "bp": {
+    "headline": "EDG赛训没研究RNG，BP被野核打穿",
+    "rating": 2,
+    "points": [
+     "EDG没ban野核，RNG拿哪吒直接起飞",
+     "四保一阵容玩不明白，张飞赵云配合脱节",
+     "RNG ban少司缘狂铁武则天，针对性极强",
+     "EDG赛训混工资，随便看比赛都知道怎么打RNG"
+    ],
+    "predictions": [],
+    "risk": 3
+   },
+   "flow": {
+    "early": "EDG上下路全崩，RNG野核节奏起飞",
+    "mid": "EDG关键拆团化解RNG开团，但整体被动",
+    "late": "RNG持续压制，EDG四保一无力回天",
+    "turning_points": [
+     {
+      "desc": "EDG前期上下路全崩，节奏彻底丢失",
+      "quote": null
+     },
+     {
+      "desc": "EDG拆团化解RNG开团，但为时已晚",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "EDG赛训傲慢愚蠢，RNG野核碾压",
+    "points": [
+     "EDG赛训不研究对手，BP被完爆",
+     "RNG野核体系发挥极致，航航统治比赛",
+     "EDG四保一战术彻底失败，新人理解不足"
+    ],
+    "risk": 3
+   },
+   "teams": [
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "野核体系完美发挥，航航统治全场",
+     "points": [
+      "野核流让RNG恢复正常，控场能力极强",
+      "BP针对到位，ban掉EDG关键英雄",
+      "航航坦野梦游但野核carry，队伍偏科严重"
+     ],
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "赛训不研究对手，四保一玩不明白",
+     "points": [
+      "赛训混工资，不知道RNG只会野核",
+      "四保一阵容配合脱节，张飞赵云没打出效果",
+      "三个核心新人游戏理解不足，下路有操作但打野思路差"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "航航",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "野核carry全场，坦野梦游但本场无碍",
+     "points": [
+      "野核流发挥极致，控场拿资源能力顶级",
+      "坦野时梦游被动防守，但本场选野核无压力",
+      "严重偏科，野核和坦野能力差距巨大"
+     ],
+     "highlight": "野核统治比赛，节奏完美",
+     "lowlight": "坦野时梦游，需队友配合",
+     "quotes": [
+      {
+       "text": "RNG 就是陈也航败好啊，也不是我觉得就是他的弱点开始，我觉得一个厉害的打野必须要被野核，又会弹出来拿资源",
+       "start_ms": 1320230,
+       "speaker": "up",
+       "raw_text": "RNG 就是陈也航败好啊，也不是我觉得就是他的弱点开始，我觉得一个厉害的打野野必须要被野核，又会弹出来拿资源"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "花卷",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "梦游操作，满血兵没利用好",
+     "points": [
+      "前期梦游，两个满血兵没压极光",
+      "四保一核心但没打出效果",
+      "新人游戏理解不足，关键决策失误"
+     ],
+     "highlight": "",
+     "lowlight": "梦游操作，浪费压制机会",
+     "quotes": [
+      {
+       "text": "这波花卷感觉有点梦游了，在这波这两个满血的兵没利用上古今之星。",
+       "start_ms": 713360,
+       "speaker": "up",
+       "raw_text": "这波花卷感觉有点梦游了，在这波这两个满血的兵没利用上古今之星。"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "极光",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "被压得很残，但压力处理尚可",
+     "points": [
+      "下路被压得很残，两个兵不该吃到",
+      "面对压力防守还算稳健",
+      "整体表现中规中矩"
+     ],
+     "highlight": "",
+     "lowlight": "被压得很残，压力大",
+     "quotes": [
+      {
+       "text": "下路这边极光被压的很残，要不要考虑来给波压力？这波极光这边其实压力很大的这两个兵不应该吃到的。",
+       "start_ms": 703050,
+       "speaker": "up",
+       "raw_text": "下路这边极光被压的很残，要不要考虑来给波压力？这波极光这边其实压力很大的这两个兵不应该吃到的。"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "EDG赛训不研究对手，BP被完爆",
+    "main": [
+     {
+      "name": "EDG赛训组",
+      "reason": "未针对RNG野核体系做BP，ban选失误"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 10,
+   "bp": {
+    "headline": "EDG教练不熟RNG夜班夜合，BP吃亏",
+    "rating": 2,
+    "points": [
+     "EDG教练不知道RNG夜班夜合体系，BP疏忽",
+     "RNG张飞配杨戬，野核定位明确",
+     "EDG ban关羽没意义，阵容很圆坦",
+     "小乔无敌但花卷不打刺客，需靠小乔C"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "前期RNG杨戬野核偏笨重，EDG小乔发育顺畅",
+    "mid": "中期风萧差点被杀，哪吒被动救回，EDG赚",
+    "late": "后期EDG阵容优势显现，RNG野核难找机会，EDG拿下",
+    "turning_points": [
+     {
+      "desc": "风萧残血未死，哪吒被动救回，EDG大赚",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "EDG靠阵容赢，RNG野核玩不明白",
+    "points": [
+     "EDG小乔阵容后期无敌，RNG处理不掉",
+     "RNG杨戬野核笨重，战士野难找机会",
+     "EDG只能玩刺客野，笨重英雄玩不了"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容圆坦，小乔无敌，赢在BP和后期",
+     "points": [
+      "小乔这把挺无敌，左边处理不掉",
+      "风萧哪吒被动救回，关键转折",
+      "只能玩有位移的刺客野，笨重玩不了"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "杨戬野核笨重，战士野难找机会，打不过",
+     "points": [
+      "杨戬野核出装但笨重，战士野难找机会",
+      "哪吒被曹操砍惨，不该跟曹操打",
+      "雨空这波不敢打，能逼闪现但杀不了"
+     ],
+     "quotes": [
+      {
+       "text": "虽然杨戬是野核出装又碰面了，但杨戬确实有点笨重哦，他有点战士野跟他拼没用，这种战士也好像感觉他有点难去找机会啊。",
+       "start_ms": 889800,
+       "speaker": "up",
+       "raw_text": "虽然杨戬是野核出装又碰面了，但杨戬确实有点笨重哦，他有点战士野跟他拼没用，这种战士也好像感觉他有点难去找机会啊。"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "航航",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "杨戬野核玩不明白，没位移去野被秒",
+     "points": [
+      "杨戬野核出装但笨重，战士野难找机会",
+      "没有位移玩不明白，去野也会被秒"
+     ],
+     "highlight": "",
+     "lowlight": "杨戬野核被秒，玩不明白",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "壶神",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "哪吒被曹操砍惨，不该跟曹操打",
+     "points": [
+      "哪吒被曹操砍得好难受",
+      "怎么敢跟曹操打，失误明显"
+     ],
+     "highlight": "",
+     "lowlight": "哪吒被曹操砍惨",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "雨空",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "这波不敢打，能逼闪现但杀不了",
+     "points": [
+      "这波可以杀，但雨空不敢打",
+      "能继续压猫咪逼闪现"
+     ],
+     "highlight": "",
+     "lowlight": "不敢打，错失机会",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "风箫",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "残血未死，哪吒被动救回，很赚",
+     "points": [
+      "开火能杀但没死，哪吒被动救回",
+      "关键转折，EDG因此赚"
+     ],
+     "highlight": "哪吒被动救回，残血未死",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "RNG野核航航玩不明白，节奏崩盘",
+    "main": [
+     {
+      "name": "航航",
+      "reason": "杨戬野核笨重，没位移去野被秒，难找机会"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 5,
+   "page": 11,
+   "bp": {
+    "headline": "RNG阵容被看好，EDG曹操猪八戒反制",
+    "rating": 3,
+    "points": [
+     "RNG赵云不错，杨玉环配太乙吃钱提速",
+     "EDG曹操好发挥，猪八戒克制关羽",
+     "杨戬和哪吒定位相似，都吃局势",
+     "RNG中辅联动效果好，整体阵容占优"
+    ],
+    "predictions": [],
+    "risk": 0
+   },
+   "flow": {
+    "early": "前期RNG兵线处理快，但EDG曹操猪八戒稳住对线",
+    "mid": "中期EDG手感起来，RNG杨玉环熟练度问题被连打",
+    "late": "后期EDG司空震反打，赵云被抓复活被压起身，EDG拿下",
+    "turning_points": [
+     {
+      "desc": "EDG司空震反打，赵云被抓复活被压起身",
+      "quote": {
+       "text": "但直接反打了呀空震一下，赵云这个位置我招抓边复活，没了风筝，要被压起身",
+       "start_ms": 1255110,
+       "speaker": "up",
+       "raw_text": "但直接反打了呀空震一下，赵云这个位置我招抓边复活，没了风筝，要被压起身"
+      }
+     },
+     {
+      "desc": "公孙离q到开追，EDG手感找回",
+      "quote": {
+       "text": "而且真的是哇他们当你让让追追四 q 到了开追了",
+       "start_ms": 1605640,
+       "speaker": "up",
+       "raw_text": "而且真的是哇他们当你让让追追四 q 到了开追了"
+      }
+     }
+    ],
+    "risk": 0
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "EDG手感爆发，RNG阵容优势未能兑现",
+    "points": [
+     "EDG让二追四趋势明显，手感起来",
+     "RNG兵线处理快但局势难打",
+     "关键团战EDG反打成功，RNG失误致命"
+    ],
+    "risk": 0
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "手感起来，让二追四趋势，拿下第5局",
+     "points": [
+      "曹操猪八戒阵容合理，克制RNG",
+      "公孙离操作拉满，司空震进团太好发挥",
+      "后期追分势头猛，下把看好EDG"
+     ],
+     "quotes": [
+      {
+       "text": "而且这 EDG 手感开始起来了呀",
+       "start_ms": 1174160,
+       "speaker": "up",
+       "raw_text": "而且这 EDG 手感开始起来了呀"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容被看好但发挥不佳，杨玉环熟练度问题",
+     "points": [
+      "兵线处理快但整体局势难打",
+      "杨玉环切蓝切绿不灵活，被连着打",
+      "赵云空大导致不赚，被猪八戒克制"
+     ],
+     "quotes": [
+      {
+       "text": "这 RNG 的兵线处理还是很快",
+       "start_ms": 1568680,
+       "speaker": "up",
+       "raw_text": "这 RNG 的兵线处理还是很快"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "players": [
+    {
+     "name": "风箫",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "公孙离操作拉满，关键追击开团",
+     "points": [
+      "公孙离q到开追，带动节奏",
+      "后期手感起来，输出爆炸"
+     ],
+     "highlight": "公孙离q到开追，操作拉满",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "流星",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "司空震经济最高，进团太好发挥",
+     "points": [
+      "经济最高，进团输出爆炸",
+      "关键反打直接扭转局势"
+     ],
+     "highlight": "司空震反打，直接拿下比赛",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "而且这司空震是经济最高的，这把司空震进团太好发挥了",
+       "start_ms": 1336269,
+       "speaker": "up",
+       "raw_text": "合金是经济最高的这把司空震进团太好发挥了"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "航航",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "赵云空大，被猪八戒克制，关键失误",
+     "points": [
+      "大招被逼空大，导致不赚",
+      "被抓边复活被压起身，直接送掉"
+     ],
+     "highlight": "",
+     "lowlight": "空大被压起身，致命失误",
+     "quotes": [
+      {
+       "text": "这波空地板赵云随后就是这波赵云不空大的话，感觉这波人更赚",
+       "start_ms": 1007920,
+       "speaker": "up",
+       "raw_text": "这波空地板赵云随后就是这波赵云不空大的话，感觉这波人更赚"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "雨空",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "杨玉环熟练度有问题，切蓝切绿不灵活",
+     "points": [
+      "被连着打，走位失误多",
+      "中辅联动效果未发挥"
+     ],
+     "highlight": "",
+     "lowlight": "熟练度问题，被连续击杀",
+     "quotes": [],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "RNG关键失误葬送好局",
+    "main": [
+     {
+      "name": "航航（赵云）",
+      "reason": "空大导致团战不赚，被抓复活被压起身"
+     },
+     {
+      "name": "雨空（杨玉环）",
+      "reason": "熟练度问题，切蓝切绿不灵活，被连续击杀"
+     }
+    ],
+    "risk": 0
+   },
+   "golden_quotes": [
+    {
+     "text": "然后我觉得我可以我觉得我转行打教练应该是专业的，哪个教练有问题，我就直接打，他能圈钱",
+     "start_ms": 424560,
+     "context": "解说自嘲",
+     "speaker": "up",
+     "raw_text": "然后我觉得我可以我觉得我转行打教练应该是专业的，哪个教练有问题，我就直接打，他能圈钱"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 3,
+   "headline": "EDG让二追四，RNG野核体系成双刃剑",
+   "points": [
+    "EDG前期低迷，后期手感爆发完成逆转",
+    "RNG野核航航状态起伏，坦野梦游野核carry",
+    "EDG赛训BP调整见效，RNG阵容优势未兑现"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "RNG野核体系碾压，EDG四保一失败"
+   },
+   {
+    "game_no": 2,
+    "one_line": "RNG延续野核节奏，EDG依旧低迷"
+   },
+   {
+    "game_no": 3,
+    "one_line": "EDG赛训傲慢BP被爆，RNG野核再下一城"
+   },
+   {
+    "game_no": 4,
+    "one_line": "EDG小乔阵容后期无敌，RNG野核玩不明白"
+   },
+   {
+    "game_no": 5,
+    "one_line": "EDG手感爆发，RNG关键失误葬送好局"
+   },
+   {
+    "game_no": 6,
+    "one_line": "EDG乘胜追击，让二追四完成逆转"
+   }
+  ],
+  "teams": [
+   {
+    "name": "上海EDG.M",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "让二追四逆转，赛训调整成关键",
+    "points": [
+     "前期BP被爆，后期调整针对野核成功",
+     "风箫、流星后期手感爆发，carry比赛",
+     "赛训组及时修正，四保一失败后改打野核"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "上海RNG.M",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "野核体系成双刃剑，优势局被翻盘",
+    "points": [
+     "航航野核carry但坦野梦游，偏科严重",
+     "关键局阵容优势未兑现，失误频出",
+     "雨空、壶神状态起伏，中后期乏力"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "航航",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "野核carry坦野梦游，状态起伏大",
+    "points": [
+     "前三局野核统治比赛，节奏完美",
+     "第四局杨戬野核玩不明白，被秒",
+     "第五局赵云空大，关键失误葬送好局",
+     "坦野与野核能力差距巨大，偏科严重"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "风箫",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "后期手感爆发，公孙离操作拉满",
+    "points": [
+     "前几局被压但稳健，后期觉醒",
+     "第五局公孙离追击开团，带动节奏",
+     "关键团战残血未死，哪吒被动救回"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "流星",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "后期司空震经济最高，反打扭转局势",
+    "points": [
+     "前期表现一般，后期手感起来",
+     "第五局司空震进团输出爆炸",
+     "关键反打直接拿下比赛"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "花卷",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "前期梦游，四保一核心未发挥",
+    "points": [
+     "第三局满血兵没利用，梦游操作",
+     "四保一战术失败，新人理解不足",
+     "后期未找回状态，整体低迷"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "雨空",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "熟练度问题，中后期失误多",
+    "points": [
+     "第五局杨玉环切蓝切绿不灵活",
+     "被连续击杀，走位失误多",
+     "第四局不敢打，错失机会"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "壶神",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "关键局失误，被针对难发挥",
+    "points": [
+     "第四局哪吒被曹操砍惨",
+     "不该跟曹操打，失误明显",
+     "整体表现低迷，未能carry"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "极光",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "压力处理尚可，但被压得残",
+    "points": [
+     "下路被压得很残，压力大",
+     "面对压力防守稳健，中规中矩"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "RNG野核偏科与关键失误葬送好局",
+   "main": [
+    {
+     "name": "航航",
+     "reason": "野核与坦野能力差距大，关键局空大失误"
+    },
+    {
+     "name": "雨空",
+     "reason": "杨玉环熟练度不足，被连续击杀"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 2
+ },
+ "model": "deepseek-chat"
+}

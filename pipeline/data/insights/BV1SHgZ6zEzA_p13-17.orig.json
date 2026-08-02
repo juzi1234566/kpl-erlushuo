@@ -1,0 +1,785 @@
+{
+ "bvid": "BV1SHgZ6zEzA",
+ "pages": [
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "caster": "小白熊",
+ "match_id": "2026072701",
+ "games": [
+  {
+   "game_no": 3,
+   "page": 15,
+   "bp": {
+    "headline": "RNGM双ban海月杨玉环，有理解",
+    "rating": 4,
+    "points": [
+     "RNGM前两手固定ban海月和杨玉环，针对花卷中单池",
+     "EDGM张飞被ban后阵容受影响，少一个强开辅助",
+     "RNGM ban哪吒有理解，限制EDGM边路进场"
+    ],
+    "predictions": [
+     {
+      "text": "RNGM这把的话就被零封了都没零封，没灵魂",
+      "start_ms": 459060,
+      "verdict": "打脸",
+      "note": "EDGM 4:2获胜，本局未零封但EDGM赢",
+      "speaker": "up",
+      "raw_text": "RNGM这把的话就没零风王都没灵风，没灵魂"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "EDGM小碎二技能打断闪现，前期稳住节奏",
+    "mid": "EDGM大获全胜控下红区，花卷处理掉蓝笑",
+    "late": "大宇超远距离开团，EDGM一波炸多人零封对手",
+    "turning_points": [
+     {
+      "desc": "小碎二技能打断关键闪现",
+      "quote": {
+       "text": "这波小碎的二技能挺关键的，只是让断断交送的闪现，包括刚刚胡偕的闪现",
+       "start_ms": 927830,
+       "speaker": "up",
+       "raw_text": "这波小碎的二技能挺关键的，只是让断断交送的闪现，包括刚刚胡偕的闪现"
+      }
+     },
+     {
+      "desc": "EDGM大获全胜控红区",
+      "quote": null
+     },
+     {
+      "desc": "大宇超远距离开团，零封",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "EDGM碾压零封，RNGM毫无还手之力",
+    "points": [
+     "小碎二技能打断闪现是前期关键转折",
+     "大宇超远距离开团直接终结比赛",
+     "极光莱西奥发力周期太晚，拖不到后期"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "碾压式零封，状态火热",
+     "points": [
+      "前期小碎关键打断建立优势",
+      "中期控红区扩大领先",
+      "后期大宇开团一波带走"
+     ],
+     "quotes": [
+      {
+       "text": "这波小碎的二技能挺关键的",
+       "start_ms": 927830,
+       "speaker": "up",
+       "raw_text": "这波小碎的二技能挺关键的"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "BP有理解但执行崩盘，被零封",
+     "points": [
+      "ban位针对到位但团战脱节",
+      "极光莱西奥发力太晚，拖不到后期",
+      "航航急躁操作失误"
+     ],
+     "quotes": [
+      {
+       "text": "这就航航急了全都往前砸",
+       "start_ms": 1506750,
+       "speaker": "up",
+       "raw_text": "这就航航急了全都往前砸"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "小碎",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "二技能打断闪现，节奏发动机",
+     "points": [
+      "前期二技能打断关键闪现，稳住局势",
+      "配合找机会大招越塔击杀"
+     ],
+     "highlight": "二技能打断闪现",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "这波小碎的二技能挺关键的",
+       "start_ms": 927830,
+       "speaker": "up",
+       "raw_text": "这波小碎的二技能挺关键的"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "大宇",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "超远距离开团，一波零封",
+     "points": [
+      "五打四先手大招，超远距离开团",
+      "直接炸多人终结比赛"
+     ],
+     "highlight": "超远距离开团零封",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "极光",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "莱西奥发力周期太晚，拖垮节奏",
+     "points": [
+      "莱西奥发力周期太晚，前期毫无存在感",
+      "后期未等到发力就被终结"
+     ],
+     "highlight": "",
+     "lowlight": "发力周期太晚",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "航航",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "急躁操作失误，葬送机会",
+     "points": [
+      "急了全部往前砸，操作失误"
+     ],
+     "highlight": "",
+     "lowlight": "急躁失误",
+     "quotes": [
+      {
+       "text": "这就航航急了全都往前砸",
+       "start_ms": 1506750,
+       "speaker": "up",
+       "raw_text": "这就航航急了全都往前砸"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "夏凌",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "心态稳定，调整能力强",
+     "points": [
+      "无论上一局打成什么样，心态都很定"
+     ],
+     "highlight": "心态稳定",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "RNGM团战脱节，极光发力太晚",
+    "main": [
+     {
+      "name": "极光",
+      "reason": "莱西奥发力周期太晚，前期无法输出"
+     },
+     {
+      "name": "航航",
+      "reason": "急躁操作失误，导致团战崩盘"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 16,
+   "bp": {
+    "headline": "EDG阵容后期碾压，RNG盾山被按死",
+    "rating": 4,
+    "points": [
+     "RNG盾山被ban死，不会放出来",
+     "RNG依旧ban海月，限制花卷",
+     "花卷先拿不知火舞，节奏点",
+     "RNG边路哪吒、双大杨戬，拖发育阵容",
+     "EDG阵容打团后期更强，好打"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "RNG杨戬朵莉亚前期没打出效果，EDG稳住发育",
+    "mid": "EDG大顺风，曹操发育成型，RNG零翻盘点",
+    "late": "EDG后期团战碾压，曹操无敌，RNG杨戬强势期已过",
+    "turning_points": [
+     {
+      "desc": "风箫被救，伤害压下吸血抬回",
+      "quote": null
+     },
+     {
+      "desc": "杨戬狗拉脱龙，EDG选择换龙",
+      "quote": {
+       "text": "后去杨戬一个狗直接给EDG下的龙拉脱了，选择进这个红带，两个打野都交惩了",
+       "start_ms": 1134690,
+       "speaker": "up",
+       "raw_text": "后去杨戬一个狗直接给EDG下的龙拉脱了，选择进这个红带，两个打野都交惩了"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "EDG阵容碾压，曹操MVP封神",
+    "points": [
+     "EDG后期阵容完克RNG拖发育体系",
+     "流星曹操无敌，越打越凶，拿下MVP",
+     "RNG杨戬朵莉亚前期没打出效果，零翻盘"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "阵容好打，后期碾压",
+     "points": [
+      "BP占优，后期团战无敌",
+      "风箫被救后稳住局势",
+      "打龙时过于谨慎但求稳"
+     ],
+     "quotes": [
+      {
+       "text": "其实这把EDG大顺风啊，这把打团后期又好打呀，应该拿下",
+       "start_ms": 918400,
+       "speaker": "up",
+       "raw_text": "其实这把EDG大顺风啊，这把打团后期又好打呀，应该拿下"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期没打出效果，后期被碾压",
+     "points": [
+      "杨戬朵莉亚前期没打出效果",
+      "双边后期无敌但杨戬死不掉",
+      "零翻盘点，被EDG拖死"
+     ],
+     "quotes": [
+      {
+       "text": "左边现在来说目前来说是零翻盘点，有红蓝中路的时先打团打不过别人。杨戬朵莉亚前期装是没了呀，然后暗影战斧，你杨戬朵莉亚前期没打出效果来，那就只能只会被等等记了呀。",
+       "start_ms": 1000640,
+       "speaker": "up",
+       "raw_text": "左边现在来说目前来说是零翻翻点，有红莲中路的时先打团打不过别人。杨戬朵莉娅前期期装是三没了呀，然后暗影战斧，你杨戬朵莉亚前制期没打出效果来，那就只能只会被等等记了呀。"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "流星",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "曹操无敌，越打越凶，MVP",
+     "points": [
+      "曹操打哪吒好打，越打越凶",
+      "恢复没被打断，否则炸了",
+      "曹操砍上来，杨戬强势期已过"
+     ],
+     "highlight": "曹操无敌，越打越凶",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "夏凌",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "操作很细，但MVP被抢",
+     "points": [
+      "这个赛季表现苛刻，赢了就行",
+      "操作很细，但MVP被曹操抢走"
+     ],
+     "highlight": "操作很细",
+     "lowlight": "MVP被抢",
+     "quotes": [
+      {
+       "text": "原你这样打 MVP 没了呀，夏凌很细",
+       "start_ms": 1245110,
+       "speaker": "up",
+       "raw_text": "原你这样打 MVP 没了呀，夏夏琳很细"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "航航",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "杨戬强势期已过，打不过元坦",
+     "points": [
+      "杨戬强势期已过，经济不如元坦",
+      "前期没打出效果"
+     ],
+     "highlight": "",
+     "lowlight": "强势期已过，打不过",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "RNG杨戬朵莉亚前期没打出效果",
+    "main": [
+     {
+      "name": "航航",
+      "reason": "杨戬强势期已过，经济不如元坦"
+     },
+     {
+      "name": "涛",
+      "reason": "朵莉亚前期没打出效果"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": [
+    {
+     "text": "那隔壁分部他的EDG都夺不了冠，这个分部还想夺冠呢",
+     "start_ms": 1079390,
+     "context": "调侃EDG其他分部",
+     "speaker": "up",
+     "raw_text": "那隔壁分部他的EDG都夺不了冠，这个分部还想夺冠呢"
+    },
+    {
+     "text": "他本来是想你骂我怂无所谓，我能赢比赛就行。",
+     "start_ms": 1222860,
+     "context": "解说自述求稳心态",
+     "speaker": "up",
+     "raw_text": "他本来是想你骂我怂无所谓，我能赢比赛就行。"
+    }
+   ]
+  },
+  {
+   "game_no": 5,
+   "page": 17,
+   "bp": {
+    "headline": "RNG阵容手长好打，EDG拼前期",
+    "rating": 3,
+    "points": [
+     "EDG阵容拼，嫦娥最左边，但RNG更好打",
+     "RNGM阵容打猪八戒和姜子牙还行，右边手都挺长",
+     "EDG手相对短，围着公孙离打"
+    ],
+    "predictions": [
+     {
+      "text": "RNGM 这把我支持 RNGM 或 RNGM 已经了吧",
+      "start_ms": 643980,
+      "verdict": "打脸",
+      "note": "EDG最终4:2获胜",
+      "speaker": "up",
+      "raw_text": "RNGM 这把我支持 RNGMORNGM 已经了吧"
+     },
+     {
+      "text": "我看你这把右边能赢啊",
+      "start_ms": 1329460,
+      "verdict": "打脸",
+      "note": "EDG最终4:2获胜",
+      "speaker": "up",
+      "raw_text": "我看你这把右边能赢啊"
+     }
+    ],
+    "risk": 1
+   },
+   "flow": {
+    "early": "EDG顺风，中路推进，但手短被RNG拉扯",
+    "mid": "RNGM拿下主宰先锋但红buff被抢，局势逆转",
+    "late": "EDG快节奏终结，RNG高地磨蹭后勉强推掉一个高地",
+    "turning_points": [
+     {
+      "desc": "关羽一脚踩两个，但被边边拆火",
+      "quote": null
+     },
+     {
+      "desc": "RNGM大货全败，被追打败仗",
+      "quote": {
+       "text": "RNGM 这波大货全败了呀，败了呀，做一闪闪现，但对面还在追打败仗了呀",
+       "start_ms": 1271100,
+       "speaker": "up",
+       "raw_text": "RNGM 这波大货全败了呀，败了呀，做一闪闪现，但对面还在追打败仗了呀"
+      }
+     }
+    ],
+    "risk": 0
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "解说毒奶，RNG被翻盘",
+    "points": [
+     "EDG阵容拼但快节奏终结，否则会被翻盘",
+     "解说预测全错，自嘲游戏理解出问题"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容拼但快节奏赢下关键局",
+     "points": [
+      "阵容拼，但围着公孙离打有效",
+      "顺风后快速终结，避免被翻盘"
+     ],
+     "quotes": [
+      {
+       "text": "这把 EDG 阵容有点拼的，就嫦娥是最左边阵容扎实一点，左边并感觉这把 RNG 阵容好打一点",
+       "start_ms": 475190,
+       "speaker": "up",
+       "raw_text": "这把 EDG 阵容有点拼的，就嫦娥是最左边阵容扎实一点，左边并感觉这把 RNG 阵容好打一点"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容优势但团战大败被翻",
+     "points": [
+      "阵容手长好打，但团战失误多",
+      "大货全败，高地磨蹭只推掉一个"
+     ],
+     "quotes": [
+      {
+       "text": "RNGM 这波大货全败了呀",
+       "start_ms": 1271100,
+       "speaker": "up",
+       "raw_text": "RNGM 这波大货全败了呀"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "players": [
+    {
+     "name": "风箫",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "MVP表现，公孙离关键输出",
+     "points": [
+      "公孙离被误认，但实际是阿离",
+      "全内发挥，解说力荐MVP"
+     ],
+     "highlight": "MVP给风箫全内发挥",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "自己 MVP 给风箫给风箫全内发挥",
+       "start_ms": 1754660,
+       "speaker": "up",
+       "raw_text": "自己 MVP 给风箫给风箫全内发挥"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "小碎",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "赵怀真表现不错",
+     "points": [
+      "赵怀真发挥稳定"
+     ],
+     "highlight": "赵怀真还不错",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "赵怀真还不错",
+       "start_ms": 169700,
+       "speaker": "up",
+       "raw_text": "赵怀真还不错"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "极光",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "不自信，解说怒其不争",
+     "points": [
+      "不自信，应该相信自己的RNGM"
+     ],
+     "highlight": "",
+     "lowlight": "解说骂其不自信",
+     "quotes": [
+      {
+       "text": "我就应该相信自己的 RNGM 来讲，那就是极光小白杨。你真蠢啊，你自己都不相信你自己",
+       "start_ms": 226810,
+       "speaker": "up",
+       "raw_text": "我就应该相信自己的 RNGM 来讲，那就是极光小白杨。你真蠢啊，你自己都不相信你自己"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "流星",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "曹操这把没啥画面",
+     "points": [
+      "曹操没打出MVP表现"
+     ],
+     "highlight": "",
+     "lowlight": "曹操没啥画面",
+     "quotes": [
+      {
+       "text": "看起来这把曹操没啥画面呢，我以为这不是哎曹操的 MVP 了",
+       "start_ms": 206820,
+       "speaker": "up",
+       "raw_text": "看起来这把曹操没啥画面呢，我以为这不是哎曹操的 MVP 了"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "RNG团战大败葬送优势",
+    "main": [
+     {
+      "name": "极光",
+      "reason": "不自信，关键决策失误"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": [
+    {
+     "text": "我这把游戏理解出了点问题吗？我看你这把右边能赢啊",
+     "start_ms": 1318680,
+     "context": "解说毒奶后自嘲",
+     "speaker": "up",
+     "raw_text": "我这把游戏理解出了点问题吗？我看你这把右边能赢啊"
+    },
+    {
+     "text": "你从职业的角度觉得狼队在藏吗？又拿了个四。哎，你从普通人的角度觉得你像哥长得像无言",
+     "start_ms": 1701910,
+     "context": "解说暴论狼队藏招",
+     "speaker": "up",
+     "raw_text": "你从职业的角度觉得狼队在藏吗？又拿了个四。哎，你从普通人的角度觉得你像哥长得像无言"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "EDGM碾压RNGM，4:2拿下卡位赛",
+   "points": [
+    "EDGM阵容与执行力全面压制，三局碾压奠定胜局",
+    "RNGM前期战术屡屡失效，后期无力翻盘",
+    "决胜局EDGM快节奏终结，避免被翻盘"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 3,
+    "one_line": "EDGM碾压零封，RNGM毫无还手之力"
+   },
+   {
+    "game_no": 4,
+    "one_line": "EDGM阵容碾压，曹操MVP封神"
+   },
+   {
+    "game_no": 5,
+    "one_line": "EDGM快节奏终结，RNGM被翻盘"
+   }
+  ],
+  "teams": [
+   {
+    "name": "上海EDG.M",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "碾压式胜利，阵容与执行力俱佳",
+    "points": [
+     "前期小碎关键打断建立优势，中期控图扩大领先",
+     "后期大宇超远距离开团一波带走，终结比赛",
+     "决胜局快节奏终结，避免被翻盘"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "上海RNG.M",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "战术执行崩盘，团战脱节被碾压",
+    "points": [
+     "BP有理解但团战脱节，前期战术屡屡失效",
+     "极光发力周期太晚，拖垮节奏",
+     "航航急躁操作失误，葬送机会"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "小碎",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "节奏发动机，关键打断奠定胜局",
+    "points": [
+     "第三局二技能打断闪现，稳住局势",
+     "第五局赵怀真表现稳定，发挥不错",
+     "跨局稳定，前期节奏发动机"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "流星",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "曹操MVP封神，但决胜局画面少",
+    "points": [
+     "第四局曹操无敌，越打越凶，拿下MVP",
+     "第五局曹操没啥画面，表现回落",
+     "跨局起伏，前强后弱"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "风箫",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "决胜局MVP，公孙离关键输出",
+    "points": [
+     "第五局公孙离全内发挥，解说力荐MVP",
+     "第四局被救后稳住局势",
+     "跨局表现亮眼，决胜局爆发"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "夏凌",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "操作细腻，但MVP被抢",
+    "points": [
+     "第三局心态稳定，调整能力强",
+     "第四局操作很细，但MVP被曹操抢走",
+     "跨局稳定但不够亮眼"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "极光",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "发力周期太晚，不自信拖垮节奏",
+    "points": [
+     "第三局莱西奥发力周期太晚，前期无存在感",
+     "第五局不自信，解说怒其不争",
+     "跨局表现低迷，关键局拖后腿"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "航航",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "急躁操作失误，葬送机会",
+    "points": [
+     "第三局急躁操作失误，导致团战崩盘",
+     "第四局杨戬强势期已过，打不过元坦",
+     "跨局表现不佳，前期战术未打出效果"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "大宇",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "超远距离开团，一波零封",
+    "points": [
+     "第三局五打四先手大招，超远距离开团",
+     "直接炸多人终结比赛，奠定胜局"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "涛",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "朵莉亚前期没打出效果",
+    "points": [
+     "第四局朵莉亚前期没打出效果，零翻盘"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "壶神",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现平平，无亮点也无大错",
+    "points": [
+     "使用多个英雄但无突出表现",
+     "跨局稳定但不够亮眼"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "花卷",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现稳定，但无高光时刻",
+    "points": [
+     "使用多个英雄但无突出表现",
+     "跨局稳定但不够亮眼"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "RNGM前期战术失效，团战脱节",
+   "main": [
+    {
+     "name": "极光",
+     "reason": "发力周期太晚，前期无法输出"
+    },
+    {
+     "name": "航航",
+     "reason": "急躁操作失误，导致团战崩盘"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 2
+ }
+}

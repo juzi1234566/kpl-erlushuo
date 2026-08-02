@@ -1,0 +1,181 @@
+{
+ "bvid": "BV1gPGN6FE5X",
+ "pages": [
+  33,
+  34,
+  35,
+  36
+ ],
+ "caster": "北笙",
+ "match_id": "2026073103",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 33,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 34,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 35,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 36,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "关羽单带破局，重庆狼队3:1胜北京WB",
+   "points": [
+    "重庆狼队第三局开始调整战术，清清的**关羽**连续单带牵制，成功打乱北京WB的防守节奏",
+    "道崽的**戈娅**在第四局打出关键收割，配合紫幻的**安琪拉**爆发，奠定胜局"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "北京WB昭珏的**后羿**输出爆炸，配合一笙的**大禹**控制，轻松拿下首局"
+   },
+   {
+    "game_no": 2,
+    "one_line": "重庆狼队清清的**吕布**开大接闪现秒掉后羿，扳回一城"
+   },
+   {
+    "game_no": 3,
+    "one_line": "清清的**关羽**单带牵制，道崽的**敖隐**切入后排，狼队逆转战局"
+   },
+   {
+    "game_no": 4,
+    "one_line": "道崽的**戈娅**收割残局，紫幻的**安琪拉**秒杀关键C位，狼队锁定胜局"
+   }
+  ],
+  "teams": [
+   {
+    "name": "重庆狼队",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "战术调整及时，单带与团战结合出色",
+    "points": [
+     "第三局开始改变战术，清清的**关羽**单带牵制成功，打乱北京WB防守节奏",
+     "道崽在第四局使用**戈娅**完成关键收割，配合紫幻的**安琪拉**爆发输出奠定胜局"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "北京WB",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "前期强势但后期调整不足",
+    "points": [
+     "第一局昭珏的**后羿**输出爆炸，配合一笙的**大禹**控制，轻松拿下首局",
+     "第三局后面对关羽单带缺乏有效应对，导致被逆转"
+    ],
+    "risk": 4
+   }
+  ],
+  "players": [
+   {
+    "name": "清清",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "吕布关羽双核驱动，关键局力挽狂澜",
+    "points": [
+     "第二局使用**吕布**，一波**开大接闪现**秒掉后羿，顺势带走三人扳回一局",
+     "第三局换上**关羽**，连续单带牵制，成功打乱北京WB防守节奏"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "道崽",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "戈娅敖隐双形态切换，收割能力出色",
+    "points": [
+     "第三局使用**敖隐**切入后排，配合队友完成关键击杀",
+     "第四局使用**戈娅**在团战中完成多次收割，奠定胜局"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "紫幻",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "安琪拉爆发稳定，关键团战贡献大",
+    "points": [
+     "第四局使用**安琪拉**一套技能秒杀昭珏的后羿，打开突破口",
+     "第二局小乔被针对后及时调整，第三局找到输出位置"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "昭珏",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "后羿输出稳定但缺乏保护",
+    "points": [
+     "第一局使用**后羿**输出爆炸，配合一笙的大禹控制，轻松拿下首局",
+     "第四局被紫幻的安琪拉针对，输出环境受限"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "一笙",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "大禹控制稳定但后期作用有限",
+    "points": [
+     "第一局使用**大禹**配合昭珏后羿，控制到位",
+     "第三局面对关羽单带缺乏有效应对"
+    ],
+    "risk": 3
+   }
+  ],
+  "blame": {
+   "headline": "防守体系被单带打穿",
+   "main": [
+    {
+     "name": "北京WB",
+     "reason": "第三局面对清清的关羽单带缺乏有效应对，导致被牵制消耗，最终输掉关键局"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash",
+ "_reviewed": true
+}

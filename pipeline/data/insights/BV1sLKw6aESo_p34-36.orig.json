@@ -1,0 +1,676 @@
+{
+ "bvid": "BV1sLKw6aESo",
+ "pages": [
+  34,
+  35,
+  36
+ ],
+ "caster": "时间",
+ "match_id": "2026071801",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 34,
+   "bp": {
+    "headline": "WST ban少司缘漏赵云埋隐患",
+    "rating": 3,
+    "points": [
+     "WST ban少司缘但没ban赵云，阵容正面威胁大但易被针对",
+     "DRG应ban阿古朵、橘右京和赵云，却漏赵云导致海月被针对"
+    ],
+    "predictions": [
+     {
+      "text": "这把我看好 WST 啊",
+      "start_ms": 863160,
+      "verdict": "应验",
+      "note": "WST 3:1 DRG",
+      "speaker": "up",
+      "raw_text": "这把我看好 WST 啊"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "双方前期发育平稳，WST阵容正面威胁更大",
+    "mid": "团战频繁，双方经济差距不大",
+    "late": "WST凭借正面团战能力胜出",
+    "turning_points": [
+     {
+      "desc": "关羽推早苏烈，DRG错失良机",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "WST正面压制力取胜",
+    "points": [
+     "WST阵容正面威胁更大，团战能力更强",
+     "DRG阵容均衡但点对点被压制",
+     "比赛混乱，双方都有失误"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "正面团战能力碾压取胜",
+     "points": [
+      "阵容正面威胁大，团战能力强",
+      "百炼赵云操作精准，是关键输出点"
+     ],
+     "quotes": [
+      {
+       "text": "赵云确实是玩好小心变压器有个感觉。",
+       "start_ms": 1844380,
+       "speaker": "up",
+       "raw_text": "赵云确实是玩好小心变压器有个感觉。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "DRG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "点对点被压制，团战失利",
+     "points": [
+      "阵容均衡但正面威胁不足",
+      "花缘关羽操作决策失误，子阳赵怀真表现亮眼"
+     ],
+     "quotes": [
+      {
+       "text": "赵怀真跟海月打团没有这两个厉害，点对点都被压制了。",
+       "start_ms": 1114990,
+       "speaker": "up",
+       "raw_text": "赵怀正跟海月打团没有这两个厉害，点对点都被压制了。"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "百炼",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "赵云操作精准，是WST关键输出",
+     "points": [
+      "前期发育良好，操作精准",
+      "团战中贡献稳定，是WST核心输出"
+     ],
+     "highlight": "赵云创世纪操作",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "赵云确实是玩好小心变压器有个感觉。",
+       "start_ms": 1844380,
+       "speaker": "up",
+       "raw_text": "赵云确实是玩好小心变压器有个感觉。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "花缘",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "关羽操作决策失误，拖累团队",
+     "points": [
+      "前期关羽操作僵硬",
+      "关键时刻决策失误，推早苏烈"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "关羽推早苏烈",
+     "quotes": [],
+     "risk": 3
+    },
+    {
+     "name": "子阳",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "赵怀真操作出色，是DRG亮点",
+     "points": [
+      "前期发育良好",
+      "团战中藏草野操作聪明，贡献稳定"
+     ],
+     "highlight": "藏草野操作惊艳",
+     "lowlight": "团战能力有限",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "DRG点对点被压制",
+    "main": [
+     {
+      "name": "花缘",
+      "reason": "关羽操作僵硬，推早苏烈导致团战失利"
+     },
+     {
+      "name": "DRG整体",
+      "reason": "点对点被WST压制，团战能力不足"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "感觉艾我因为 WST 里面有一个 s 而你第二季你就很生气，最高的字母你也就四个 d 苦中作乐。",
+     "start_ms": 1962770,
+     "context": "调侃字母等级",
+     "speaker": "up",
+     "raw_text": "感觉艾我因为 WST 里面有一个 s 而你第二季你就很生气，最高的字母你也就四个 d 苦中作乐。"
+    }
+   ]
+  },
+  {
+   "game_no": 2,
+   "page": 35,
+   "bp": {
+    "headline": "WST BP策略失误，应先拿阿古朵",
+    "rating": 2,
+    "points": [
+     "WST BP策略有问题，应先拿阿古朵",
+     "蒙恬阿古朵组合优于大司命",
+     "曹操靠经济不是好选择"
+    ],
+    "predictions": [],
+    "risk": 3
+   },
+   "flow": {
+    "early": "WST视野和前期发育不错，但小小阳张飞刷野慢导致一血",
+    "mid": "小龙团战成为转折点，WST狂铁闪开抢龙",
+    "late": "DRG阵容后期输出点多，但WST公孙离偷家成功",
+    "turning_points": [
+     {
+      "desc": "小龙团战WST抢龙",
+      "quote": {
+       "text": "第二季这边拿龙狂铁直接闪开了，狂铁把龙抢到了",
+       "start_ms": 1241010,
+       "speaker": "up",
+       "raw_text": "第二季这边拿龙狂铁直接闪开了，狂铁把龙抢到了"
+      }
+     },
+     {
+      "desc": "公孙离偷家成功",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "精彩但BP失误影响比赛",
+    "points": [
+     "比赛比巅峰赛更刺激，用命在打",
+     "WST四保一体系输出点单一",
+     "DRG阵容后期优势明显"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "BP失误，运营问题，依赖单核输出",
+     "points": [
+      "BP策略有问题，应先拿阿古朵",
+      "四保一体系输出点单一",
+      "前期视野不错但团战问题多"
+     ],
+     "quotes": [
+      {
+       "text": "WST 这阵容到现在那本质四保一嘛，WST 的输出点就比较单一嘛",
+       "start_ms": 1702810,
+       "speaker": "up",
+       "raw_text": "WSD 这阵容到现在那本质四保一嘛，WST 的输出点就比较单一嘛"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "DRG",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容后期优势，输出点多",
+     "points": [
+      "阵容后期输出点多，优势明显",
+      "小龙团战处理得当",
+      "梦岚伤害输出高"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "萌元",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "公孙离操作惊艳，决定比赛胜负",
+     "points": [
+      "公孙离操作秀，塔下换闪躲大招",
+      "偷家成功，终结比赛",
+      "反应极快，职业级表现"
+     ],
+     "highlight": "公孙离天秀偷家",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "我的妈呀蒙元羊在公孙离这么秀，蒙元你要打职业呀",
+       "start_ms": 1496240,
+       "speaker": "up",
+       "raw_text": "我的妈呀蒙元羊在公孙离这么秀，蒙元你要打职业呀"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "百炼",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "元流之子表现不佳，操作问题多",
+     "points": [
+      "元流之子操作烂，需要练习",
+      "出装有问题，频繁掉血",
+      "团战表现不佳"
+     ],
+     "highlight": "无",
+     "lowlight": "操作烂，出装问题",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "小小阳",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "张飞刷野慢，空大失误",
+     "points": [
+      "张飞刷不动野，导致一血",
+      "大招被公孙离躲掉",
+      "前期表现不佳"
+     ],
+     "highlight": "无",
+     "lowlight": "空大失误",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "沉欢",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "张飞不会玩，表现差",
+     "points": [
+      "张飞不会玩了，表现差",
+      "团战作用不明显",
+      "需要调整状态"
+     ],
+     "highlight": "无",
+     "lowlight": "张飞不会玩",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "梦岚",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "伤害输出高，表现亮眼",
+     "points": [
+      "打出45万伤害，表现亮眼",
+      "后期输出稳定",
+      "伤害数据出色"
+     ],
+     "highlight": "45万伤害输出",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "梦岚打的四十五万的伤害，真的假的？梦岚是先被秒，刀备地点木兰打了四十五万的伤害",
+       "start_ms": 2519980,
+       "speaker": "up",
+       "raw_text": "梦岚打的四十五万的伤害，真的假的？梦岚是先被秒，刀备地点木兰打了四十五万的伤害"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "BP失误与单核输出导致失利",
+    "main": [
+     {
+      "name": "WST战队",
+      "reason": "BP策略失误，四保一体系输出点单一"
+     },
+     {
+      "name": "百炼",
+      "reason": "元流之子操作烂，出装问题多"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "没有人能笑着走出王者荣耀，平时看起来温和的翩翩君子芊谦君子刚了，这游戏竟然变成了恶魔",
+     "start_ms": 1398990,
+     "context": "游戏影响",
+     "speaker": "up",
+     "raw_text": "没有人能笑着走出王者荣耀，平时看起来温和的翩翩君子芊谦君子刚了，这游戏竟然变成了恶魔"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 36,
+   "bp": {
+    "headline": "WST野区进攻意图明显",
+    "rating": 3,
+    "points": [
+     "WST选老虎加张飞意图主攻野区",
+     "DRG苏烈加武则天阵容稳定",
+     "WST阵容开团能力不足",
+     "DRG马超摇摆可能性高"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "DRG前期强势，小小阳操作逆天拿到一血",
+    "mid": "WST中期阵容强势，姜子牙是关键",
+    "late": "DRG高地团战子阳操作精彩，WST翻盘概率仅两成",
+    "turning_points": [
+     {
+      "desc": "小小阳特殊方式拿到一血",
+      "quote": null
+     },
+     {
+      "desc": "WST三打一越塔失败被反杀",
+      "quote": null
+     },
+     {
+      "desc": "子阳闪拍精彩操作",
+      "quote": {
+       "text": "非常这波子阳的这个闪拍可以啊，有那味儿出其不意",
+       "start_ms": 1510230,
+       "speaker": "up",
+       "raw_text": "非常这波子阳的这个闪拍可以啊，有那味儿无其不意"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "比赛质量不高，双方均显疲惫",
+    "points": [
+     "观众与选手都已力竭",
+     "WST前期策略有问题",
+     "DRG关键操作更胜一筹"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期策略失误，翻盘概率低",
+     "points": [
+      "阵容主打八到十五分钟阶段",
+      "老虎拉边太早导致发育不良",
+      "翻盘概率只有两成",
+      "开团能力不足"
+     ],
+     "quotes": [
+      {
+       "text": "他这边是让裴擒虎一直去带射手，发育不了，裴擒虎这边只进不出啊",
+       "start_ms": 994880,
+       "speaker": "up",
+       "raw_text": "他这边是让老虎一直去带射手，发育不了，老虎这边只进不出啊"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "佛山DRG",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关键操作出色，把握机会能力强",
+     "points": [
+      "前期强势拿下一血",
+      "高地团战子阳操作精彩",
+      "阵容稳定性好",
+      "关键时刻把握机会能力强"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "小小阳",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "操作逆天，关键局表现亮眼",
+     "points": [
+      "前期操作逆天拿到一血",
+      "用特殊方式拿到关键优势",
+      "关键时刻表现稳定"
+     ],
+     "highlight": "操作逆天",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "百炼",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "情绪不稳定，表现下滑",
+     "points": [
+      "情绪不稳定",
+      "表现不如前两把",
+      "关键局未能发挥水平"
+     ],
+     "highlight": "前两把表现好",
+     "lowlight": "情绪波动大",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "子阳",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关键操作出色，团战表现亮眼",
+     "points": [
+      "高地团战闪拍精彩",
+      "团战发挥稳定",
+      "关键时刻有亮眼操作"
+     ],
+     "highlight": "闪拍操作精彩",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "WST前期策略失误",
+    "main": [
+     {
+      "name": "WST",
+      "reason": "老虎拉边太早导致发育不良，正面野区博弈缺失"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 3,
+   "headline": "WST整体实力更强但失误较多",
+   "points": [
+    "WST前三局两胜，正面团战能力突出",
+    "DRG关键局操作亮眼但整体稳定性不足",
+    "百炼表现起伏大，萌元第二局惊艳全场",
+    "BP策略与临场调整是比赛关键"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "WST正面压制力取胜，DRG点对点被压制"
+   },
+   {
+    "game_no": 2,
+    "one_line": "精彩但BP失误影响比赛，萌元公孙离偷家获胜"
+   },
+   {
+    "game_no": 3,
+    "one_line": "比赛质量不高，DRG关键操作更胜一筹"
+   }
+  ],
+  "teams": [
+   {
+    "name": "WST",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "整体实力更强但BP策略不稳定",
+    "points": [
+     "正面团战能力突出，百炼赵云表现亮眼",
+     "第二局BP失误导致四保一体系失效",
+     "第三局前期策略失误，未能发挥优势"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "佛山DRG",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "关键局操作亮眼但整体稳定性不足",
+    "points": [
+     "第一局点对点被压制，团战能力不足",
+     "第二局后期阵容优势明显，萌元偷家成功",
+     "第三局小小阳操作逆天，子阳关键团战出色"
+    ],
+    "risk": 2
+   }
+  ],
+  "players": [
+   {
+    "name": "百炼",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "首局惊艳，后两状态下滑明显",
+    "points": [
+     "第一局赵云操作精准，是WST关键输出",
+     "第二局元流之子表现不佳，操作问题多",
+     "第三局情绪不稳定，未能发挥应有水平",
+     "关键局表现不稳定，需要调整心态"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "花缘",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "首局拖累团队，后续表现平平",
+    "points": [
+     "第一局关羽操作僵硬，推早苏烈导致团战失利",
+     "后续比赛表现无明显提升",
+     "关键决策能力不足，影响团队发挥"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "子阳",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "稳定发挥，关键局操作亮眼",
+    "points": [
+     "第一局赵怀真操作出色，是DRG亮点",
+     "第二团战贡献稳定，输出可观",
+     "第三局高地团战闪拍操作精彩"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "萌元",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "第二局惊艳全场，决定比赛胜负",
+    "points": [
+     "前两局表现平平",
+     "第二局公孙离操作天秀，塔下换闪躲大招",
+     "偷家成功，终结比赛，职业级表现"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "小小阳",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "首局低迷，第三局爆发亮眼",
+    "points": [
+     "第一局张飞刷野慢，空大失误",
+     "第三局操作逆天，前期拿到关键一血",
+     "关键局表现稳定，是DRG重要支撑"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "沉欢",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "表现不稳定，未能发挥应有水平",
+    "points": [
+     "第二局张飞不会玩，表现差",
+     "团战作用不明显，需要调整状态",
+     "关键局未能提供足够支援"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "梦岚",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "稳定输出，第二局伤害数据亮眼",
+    "points": [
+     "第二局打出45万伤害，表现亮眼",
+     "后期输出稳定，伤害数据出色",
+     "团战中贡献稳定，是DRG核心输出点"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "BP策略与临场调整决定比赛走向",
+   "main": [
+    {
+     "name": "WST",
+     "reason": "BP策略不稳定，第二局四保一体系单一"
+    },
+    {
+     "name": "百炼",
+     "reason": "情绪波动大，关键局未能发挥应有水平"
+    },
+    {
+     "name": "DRG",
+     "reason": "第一局点对点被压制，整体稳定性不足"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 2
+ },
+ "model": "glm-4.5-flash"
+}

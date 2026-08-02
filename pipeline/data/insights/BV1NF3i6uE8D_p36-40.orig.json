@@ -1,0 +1,830 @@
+{
+ "bvid": "BV1NF3i6uE8D",
+ "pages": [
+  36,
+  37,
+  38,
+  39,
+  40
+ ],
+ "caster": "时间",
+ "match_id": "2026072801",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 36,
+   "bp": {
+    "headline": "Hero阵容能带能打，WST偏发育",
+    "rating": 4,
+    "points": [
+     "Hero选了芈月，阵容能带能打，WST更偏发育",
+     "WST ban了哪吒、武则天、安琪拉、小乔等英雄",
+     "WST选了空空儿阵容，看起来很强"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "WST前期极凶，百炼镜乱杀，九分钟九千经济，像老干爹梦里的样子",
+    "mid": "WST开双龙、反红，空空儿完美表现，但海月经济低、拉人失误",
+    "late": "WST上高地时海月暴毙、镜阵亡、夏洛特绕后失败，Hero翻盘",
+    "turning_points": [
+     {
+      "desc": "WST上高地，海月暴毙，镜也阵亡",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "WST顺风被翻盘，Hero韧性翻盘",
+    "points": [
+     "WST前期像老干爹梦里的样子，所有人都战斗",
+     "Hero逆风局靠芈月站起，海月失误成转折"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "逆风翻盘，韧性十足",
+     "points": [
+      "BP阶段选了芈月，阵容能带能打",
+      "坦然芈月逆风局站起来了",
+      "落尘前期被百炼镜压制，但后期翻盘"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "顺风局被翻盘，失误太多",
+     "points": [
+      "前期极凶，百炼镜乱杀，九分钟九千经济",
+      "海月经济低、拉人失误，夏洛特操作下饭",
+      "队内有高分有低分，低分站不起来"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "百炼",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "前期乱杀，但队友没跟上",
+     "points": [
+      "前期镜乱杀，手法自信，九分钟九千经济",
+      "输出拉满下高地，但后期被翻盘"
+     ],
+     "highlight": "九分钟九千经济，出防盾",
+     "lowlight": "后期被翻盘",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "坦然",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "逆风局芈月站起来了",
+     "points": [
+      "逆风局芈月能站起，表现关键"
+     ],
+     "highlight": "逆风局芈月站起",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "海月",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "顺风局经济低，拉人失误",
+     "points": [
+      "顺风局经济不如辅助，拉人失误",
+      "海月暴毙导致翻盘"
+     ],
+     "highlight": "",
+     "lowlight": "顺风局经济低，拉人失误",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "安澜",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "夏洛特操作下饭",
+     "points": [
+      "夏洛特经济领先但操作不起来",
+      "绕后失败导致翻盘"
+     ],
+     "highlight": "",
+     "lowlight": "夏洛特操作下饭",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "萌元",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "出装破魔刀，混评分",
+     "points": [
+      "出破魔刀，解说质疑其出装",
+      "表现一般，被调侃混评分"
+     ],
+     "highlight": "",
+     "lowlight": "出装破魔刀，混评分",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "沉欢",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "拉空失误，导致团战失利",
+     "points": [
+      "拉空导致WST团战失误",
+      "被调侃病娇，有爱心眼"
+     ],
+     "highlight": "",
+     "lowlight": "拉空失误",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "落尘",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "被百炼镜压制",
+     "points": [
+      "被百炼镜压制",
+      "表现不佳"
+     ],
+     "highlight": "",
+     "lowlight": "被百炼镜压制",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "白清",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "少司缘比较猥琐",
+     "points": [
+      "被秀了，玩少司缘比较猥琐"
+     ],
+     "highlight": "",
+     "lowlight": "被秀了",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "WST海月、夏洛特失误导致翻盘",
+    "main": [
+     {
+      "name": "海月",
+      "reason": "顺风局经济低，拉人失误，暴毙"
+     },
+     {
+      "name": "安澜（夏洛特）",
+      "reason": "经济领先但操作下饭，绕后失败"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "这萌元出个个个装装要混评分是吧？还真跟你混住了啊，整了个小小的数据图，数据图打法是吧？",
+     "start_ms": 1567820,
+     "context": "萌元出装",
+     "speaker": "up",
+     "raw_text": "这蒙元出个个个装装要混评分是吧？还真跟你混住了啊，整了个小小的数据图，数据图打法是吧？"
+    }
+   ]
+  },
+  {
+   "game_no": 2,
+   "page": 37,
+   "bp": {
+    "headline": "WST放少司缘选盾山，铁桶阵成型",
+    "rating": 4,
+    "points": [
+     "WST放少司缘给Hero，解说直呼危险",
+     "WST选盾山配狄仁杰，下路组合强势",
+     "WST搬掉赵云后打野难选，最后拿吕布",
+     "Hero阵容刷得快但中野辅进攻手段有限",
+     "WST全员霸体（除狂铁），盾山二闪威胁大"
+    ],
+    "predictions": [
+     {
+      "text": "这一把感觉这把WST其实胜算不低啊，带事儿这把狂铁带边也不怕死。",
+      "start_ms": 440930,
+      "verdict": "应验",
+      "note": "WST第2局获胜，比分4:1",
+      "speaker": "up",
+      "raw_text": "这一把感觉这把 WC 其实胜算不低啊，带事儿这把狂铁带边也不怕死。"
+     }
+    ],
+    "risk": 1
+   },
+   "flow": {
+    "early": "WST开局反野，但安琪拉打不过武则天，Hero经济领先",
+    "mid": "WST盾山连体下路，Hero狭窄地形团战不利，盾山大招拆火",
+    "late": "Silver戈娅五杀终结比赛，Hero一波推掉水晶",
+    "turning_points": [
+     {
+      "desc": "Silver戈娅团战五杀，直接翻盘",
+      "quote": null
+     },
+     {
+      "desc": "WST盾山狄仁杰配合打出突破口",
+      "quote": null
+     },
+     {
+      "desc": "Hero武则天大招开得不好，团战失利",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "Hero靠五杀险胜，盾山操作成槽点",
+    "points": [
+     "Hero阵容刷得快但中野辅进攻手段有限",
+     "WST铁桶阵一度经济持平，但盾山操作拖后腿",
+     "Silver戈娅五杀是全场最大亮点",
+     "解说多次批评盾山不交闪、连体不回防"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容有优势，但盾山操作葬送好局",
+     "points": [
+      "BP铁桶阵有想法，全员霸体克制Hero",
+      "开局反野有胆识，但安琪拉对线劣势",
+      "盾山连体下路，导致高地被推",
+      "关键团战盾山不交闪、大招位置差"
+     ],
+     "quotes": [
+      {
+       "text": "这个盾山是最逆天的这都不回去，你提前回呀，队友在推塔啊。",
+       "start_ms": 924470,
+       "speaker": "up",
+       "raw_text": "这个盾山是最逆天的这都不回去，你提前回呀，队友在推塔啊。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容刷得快，Silver五杀终结比赛",
+     "points": [
+      "BP刷得快，但中野辅进攻手段有限",
+      "狭窄地形团战不利，但靠个人能力翻盘",
+      "Silver戈娅五杀是全场转折点",
+      "武则天大招开得不好，但整体运营稳健"
+     ],
+     "quotes": [
+      {
+       "text": "我靠黑o这阵容刷的快啊，但这个中野辅的进攻手段来说的话。",
+       "start_ms": 379170,
+       "speaker": "up",
+       "raw_text": "我靠黑 o 这阵容刷的快啊，但这个中野辅的进攻手段来说的话。"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "Silver",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "戈娅五杀，全场最亮眼选手",
+     "points": [
+      "前期发育稳健，团战输出爆炸",
+      "关键时刻五杀直接终结比赛"
+     ],
+     "highlight": "戈娅五杀，最上道的一集",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "糯米",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "盾山操作逆天，多次失误葬送优势",
+     "points": [
+      "前期不交闪导致被击杀",
+      "一直连体下路，不回防高地",
+      "大招释放时机和位置很差，被夏洛特卡住"
+     ],
+     "highlight": "",
+     "lowlight": "盾山不交闪、不回防、大招离谱",
+     "quotes": [
+      {
+       "text": "糯米是人哪这人不交闪的呀。我去这能不交闪闪跑了。",
+       "start_ms": 683910,
+       "speaker": "up",
+       "raw_text": "糯米是人哪这人不交闪的呀。我去这能不交闪闪跑了。"
+      },
+      {
+       "text": "这个盾山是最逆天的这都不回去，你提前回呀，队友在推塔啊。",
+       "start_ms": 924470,
+       "speaker": "up",
+       "raw_text": "这个盾山是最逆天的这都不回去，你提前回呀，队友在推塔啊。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "百炼",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "开局反野有胆识，但后期表现一般",
+     "points": [
+      "开局反野胆子大，但被盾山拖累",
+      "打野选择困难，最终拿吕布"
+     ],
+     "highlight": "开局反野有胆识",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "沉欢",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "武则天大招开得不好，导致团战失利",
+     "points": [
+      "安琪拉对线打不过武则天",
+      "大招释放时机差，被解说批评"
+     ],
+     "highlight": "",
+     "lowlight": "武则天大招傻大",
+     "quotes": [],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "盾山操作逆天，WST痛失好局",
+    "main": [
+     {
+      "name": "糯米（WST辅助）",
+      "reason": "盾山不交闪、连体不回防、大招位置差"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": [
+    {
+     "text": "最上道的一级五杀已经被到手了。这波打完，只上上自己的道，让别人无道可上",
+     "start_ms": 991200,
+     "context": "Silver五杀后解说整活",
+     "speaker": "up",
+     "raw_text": "最上道的一级五杀已经被到手了。这波打完，只上上自己的道，让别人无道可上"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 38,
+   "bp": {
+    "headline": "WST中野辅进攻一般，Hero清线快",
+    "rating": 3,
+    "points": [
+     "WST橘右京野核值得相信，但中野辅进攻手段一般",
+     "Hero中野辅可以，中路清线快，前期节奏占优",
+     "WST阵容前期强，但后期容易被Hero拉扯"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "百炼橘右京拿一血，WST前期强势但中野辅联动差",
+    "mid": "Hero中野辅清线快，关羽和嬴政压制WST，团战失误暴露",
+    "late": "Hero关羽杀疯，大司命坦度高，WST达摩立功但大龙推进失败",
+    "turning_points": [
+     {
+      "desc": "百炼橘右京拿一血，WST开局优势",
+      "quote": {
+       "text": "就在等我的first的还得是百炼啊",
+       "start_ms": 599890,
+       "speaker": "up"
+      }
+     },
+     {
+      "desc": "WST团战失误，局势暴露",
+      "quote": null
+     },
+     {
+      "desc": "关羽大闪推人，Hero团战关键",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "WST失误多，Hero碾压拿下赛点",
+    "points": [
+     "WST中野辅联动差，百炼野核犯病多",
+     "Hero关羽杀疯，大司命坦度高，团战碾压",
+     "WST整体配合不足，失误频频"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "中野辅强势，关羽大司命carry",
+     "points": [
+      "中野辅清线快，前期节奏压制",
+      "关羽后期杀疯，大司命坦度高",
+      "团战配合好，关键团战大闪推人"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "中野辅弱，百炼犯病多，整体崩盘",
+     "points": [
+      "中野辅进攻手段一般，联动差",
+      "百炼野核犯病多，阵亡太多",
+      "糯米少司缘操作差，连体发育路"
+     ],
+     "quotes": [
+      {
+       "text": "这少司缘不贪了不欧美的真别玩上学了",
+       "start_ms": 1026030,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "百炼",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "野核拿一血但犯病多，阵亡太多",
+     "points": [
+      "前期拿一血，但后期犯病多",
+      "橘右京阵亡太多，画面感少"
+     ],
+     "highlight": "拿一血",
+     "lowlight": "犯病太多",
+     "quotes": [
+      {
+       "text": "就在等我的first的还得是百炼啊",
+       "start_ms": 599890,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "坦然",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "关羽杀疯，过关斩将",
+     "points": [
+      "前期第一波不犯病百炼可能死",
+      "后期杀疯，过关斩将",
+      "大闪推人团战关键"
+     ],
+     "highlight": "过关斩将",
+     "lowlight": "扛塔过多",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "糯米",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "少司缘操作差，不如玩瑶",
+     "points": [
+      "对抗不足，连体发育路",
+      "大招给得晚，保不住C位",
+      "经济差未拉开"
+     ],
+     "highlight": "",
+     "lowlight": "操作差",
+     "quotes": [
+      {
+       "text": "这少司缘不贪了不欧美的真别玩上学了",
+       "start_ms": 1026030,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "沉欢",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "武则天不交闪，操作失误",
+     "points": [
+      "武则天不交闪，被Silver击杀",
+      "安琪拉差点被击杀"
+     ],
+     "highlight": "",
+     "lowlight": "不交闪",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "安澜",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "达摩操作失误，不交闪",
+     "points": [
+      "达摩不交闪，操作失误",
+      "一打二但橘右京死"
+     ],
+     "highlight": "达摩击杀虞姬",
+     "lowlight": "不交闪",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "Silver",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "戈娅操作有亮点但失误",
+     "points": [
+      "滑到大司命脸上，模仿操作失误",
+      "前期准度不错"
+     ],
+     "highlight": "",
+     "lowlight": "滑到脸上",
+     "quotes": [
+      {
+       "text": "直接滑到大司命脸上了",
+       "start_ms": 909280,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "落尘",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "大司命坦度高，享受黄盾霸者",
+     "points": [
+      "出装黄盾加霸者，高坦度",
+      "团战抗伤关键"
+     ],
+     "highlight": "黄盾霸者",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "WST中野辅联动差，百炼犯病多",
+    "main": [
+     {
+      "name": "百炼",
+      "reason": "橘右京犯病多，阵亡太多"
+     },
+     {
+      "name": "糯米",
+      "reason": "少司缘操作差，连体发育路"
+     },
+     {
+      "name": "沉欢",
+      "reason": "武则天不交闪，操作失误"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": [
+    {
+     "text": "兄弟不会参与任何一场对百炼野核的围剿，好吗？",
+     "start_ms": 618830,
+     "context": "毒奶式称赞",
+     "speaker": "up"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "差评",
+   "rating": 2,
+   "headline": "WST失误频发，Hero韧性碾压晋级",
+   "points": [
+    "WST前两局顺风被翻盘，心态崩盘后连输三局",
+    "Hero逆风韧性十足，Silver五杀定乾坤",
+    "WST辅助糯米三局操作拉胯，成最大突破口",
+    "Hero坦然关羽、落尘大司命决胜局carry"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "WST顺风九千经济被Hero芈月翻盘"
+   },
+   {
+    "game_no": 2,
+    "one_line": "Hero靠Silver戈娅五杀险胜，盾山操作逆天"
+   },
+   {
+    "game_no": 3,
+    "one_line": "Hero碾压拿下赛点，WST中野辅联动崩盘"
+   }
+  ],
+  "teams": [
+   {
+    "name": "南通Hero久竞",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "逆风韧性足，个人能力终结比赛",
+    "points": [
+     "首局逆风翻盘展现韧性，后续碾压",
+     "Silver五杀、坦然关羽成关键先生",
+     "中野辅后期运营稳健，失误少"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "WST",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "顺风被翻，操作失误葬送好局",
+    "points": [
+     "前两局顺风被翻盘，心态崩溃",
+     "辅助糯米三局操作拉胯，拖累全队",
+     "中野辅联动差，百炼犯病多"
+    ],
+    "risk": 2
+   }
+  ],
+  "players": [
+   {
+    "name": "Silver",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "五杀定乾坤，整场最亮眼选手",
+    "points": [
+     "首局发育稳健，第二局戈娅五杀终结比赛",
+     "第三局虽有小失误但整体输出爆炸",
+     "决胜局表现稳定，carry全队"
+    ],
+    "risk": 0
+   },
+   {
+    "name": "坦然",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "首局芈月站起，决胜局关羽杀疯",
+    "points": [
+     "第一局逆风芈月站起，关键翻盘",
+     "第三局关羽过关斩将，大闪推人",
+     "跨局表现持续高光，决胜局carry"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "百炼",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "首局前期乱杀，后两局犯病崩盘",
+    "points": [
+     "第一局镜九分钟九千经济，但被翻盘",
+     "第二局开局反野有胆识，后期平庸",
+     "第三局橘右京犯病多，阵亡太多"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "糯米",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "三局辅助操作拉胯，最大突破口",
+    "points": [
+     "第一局少司缘猥琐被秀",
+     "第二局盾山不交闪、连体不回防",
+     "第三局少司缘操作差，保不住C位"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "落尘",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "首局被压制，后两局大司命坦度关键",
+    "points": [
+     "第一局被百炼镜压制，表现不佳",
+     "第三局大司命出黄盾霸者，高坦度抗伤",
+     "跨局调整出色，决胜局carry"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "沉欢",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "三局中单失误多，操作拖后腿",
+    "points": [
+     "第一局海月拉空失误导致翻盘",
+     "第二局武则天大招开得不好",
+     "第三局武则天不交闪被击杀"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "安澜",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "首局夏洛特下饭，第三局达摩失误",
+    "points": [
+     "第一局夏洛特经济领先但操作下饭",
+     "第三局达摩不交闪，操作失误",
+     "整场表现低迷，未打出作用"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "萌元",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "首局出装被质疑，整场表现平庸",
+    "points": [
+     "第一局出破魔刀被解说质疑",
+     "整场输出一般，未carry",
+     "被调侃混评分"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "白清",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "首局少司缘猥琐，后续表现稳健",
+    "points": [
+     "第一局少司缘被秀，表现猥琐",
+     "后续局辅助操作正常，未拖后腿"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "玖熙",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "中规中矩，未成亮点也未拖后腿",
+    "points": [
+     "整场中单操作一般，无突出表现",
+     "未出现重大失误"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "WST辅助糯米三局拉胯，中野辅联动崩盘",
+   "main": [
+    {
+     "name": "糯米",
+     "reason": "三局辅助操作拉胯，盾山、少司缘失误多"
+    },
+    {
+     "name": "沉欢",
+     "reason": "中单失误多，海月、武则天操作拖后腿"
+    },
+    {
+     "name": "百炼",
+     "reason": "后两局野核犯病多，阵亡太多"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 2
+ }
+}

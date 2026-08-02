@@ -1,0 +1,641 @@
+{
+ "bvid": "BV1SHgZ6zEzA",
+ "pages": [
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "caster": "MrGemini",
+ "match_id": "2026072701",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 19,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 20,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 21,
+   "bp": {
+    "headline": "RNG.M精准限制EDG.M射手选择",
+    "rating": 4,
+    "points": [
+     "RNG.M禁掉公孙离和孙权，逼迫EDG.M选守约",
+     "EDG.M被迫选择后羿作为唯一射手",
+     "RNG.M拿到守约后选择太乙真人或杨玉环辅助",
+     "EDG.M选择哪吒对抗路应对"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RNG.M迅速建立优势，不到十分钟下路高地就失守",
+    "mid": "RNG.M持续压制，EDG.M难以找到突破口",
+    "late": "RNG.M以9:0零封EDG.M，结束比赛",
+    "turning_points": [
+     {
+      "desc": "下路高地失守，RNG.M奠定胜局",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "RNG.M碾压式胜利",
+    "points": [
+     "EDG.M被零封，表现不佳",
+     "RNG.MBP策略成功限制对手",
+     "比赛进程一边倒，缺乏悬念"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "BP策略精准，压制对手毫无还手之力",
+     "points": [
+      "禁用公孙离和孙权成功限制EDG.M",
+      "拿到守约后选择太乙真人或杨玉环辅助",
+      "9:0零封对手，展现绝对实力"
+     ],
+     "quotes": [
+      {
+       "text": "ban 掉公孙离 ban 掉孙权跟你说了，这肯定就守约了，只有守约了",
+       "start_ms": 302050,
+       "speaker": "up",
+       "raw_text": "ban 掉公孙离 ban 掉孙权跟你说了，这肯定就守约了，只有守约了"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "被迫选择后羿，难以抵挡对手攻势",
+     "points": [
+      "被迫选择守约和后羿，阵容受限",
+      "下路高地迅速失守，陷入被动",
+      "被零封，未能找到有效应对策略"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "雨空",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "不知火舞表现尚可",
+     "points": [
+      "前期参与进攻，建立优势",
+      "中期配合团队压制",
+      "后期团战贡献有限"
+     ],
+     "highlight": "不知火舞发挥稳定",
+     "lowlight": "未能扭转局势",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "极光",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "莱西奥表现中规中矩",
+     "points": [
+      "前期发育正常",
+      "中期参与团战",
+      "后期未能创造奇迹"
+     ],
+     "highlight": "莱西奥输出尚可",
+     "lowlight": "未能突破对手防线",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "花卷",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "守约表现不佳",
+     "points": [
+      "被迫选择守约，阵容受限",
+      "难以找到输出空间",
+      "被对手针对压制"
+     ],
+     "highlight": "守约尝试寻找机会",
+     "lowlight": "输出空间被压缩",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "小碎",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "辅助难以抵挡对手攻势",
+     "points": [
+      "下路高地迅速失守",
+      "难以保护后排",
+      "被对手压制"
+     ],
+     "highlight": "尝试保护后排",
+     "lowlight": "下路高地失守",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "壶神",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关羽/司空震表现亮眼",
+     "points": [
+      "前期参与进攻，建立优势",
+      "中期配合团队压制",
+      "后期团战贡献突出"
+     ],
+     "highlight": "关羽/司空震发挥出色",
+     "lowlight": "无显著低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "风箫",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "公孙离/戈娅表现一般",
+     "points": [
+      "前期发育正常",
+      "中期参与团战",
+      "后期未能创造奇迹"
+     ],
+     "highlight": "公孙离/戈娅输出尚可",
+     "lowlight": "未能突破对手防线",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "流星",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关羽/司空震/狂铁表现亮眼",
+     "points": [
+      "前期参与进攻，建立优势",
+      "中期配合团队压制",
+      "后期团战贡献突出"
+     ],
+     "highlight": "关羽/司空震/狂铁发挥出色",
+     "lowlight": "无显著低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "夏凌",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "大司命/哪吒表现尚可",
+     "points": [
+      "前期参与进攻",
+      "中期配合团队",
+      "后期团战贡献有限"
+     ],
+     "highlight": "大司命/哪吒发挥稳定",
+     "lowlight": "未能扭转局势",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "航航",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "元流之子/赵云表现亮眼",
+     "points": [
+      "前期参与进攻，建立优势",
+      "中期配合团队压制",
+      "后期团战贡献突出"
+     ],
+     "highlight": "元流之子/赵云发挥出色",
+     "lowlight": "无显著低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "涛",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "太乙真人/少司缘表现亮眼",
+     "points": [
+      "前期参与进攻，建立优势",
+      "中期配合团队压制",
+      "后期团战贡献突出"
+     ],
+     "highlight": "太乙真人/少司缘发挥出色",
+     "lowlight": "无显著低谷",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "EDG.M阵容选择受限",
+    "main": [
+     {
+      "name": "花卷",
+      "reason": "被迫选择守约，输出空间被压缩"
+     },
+     {
+      "name": "小碎",
+      "reason": "下路辅助未能抵挡对手攻势"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "很多时候呢你们我说能摔死，你不信我可不信我们先给大家看一下啊，正常的话，莱西奥嗯这高度他是不会摔死的",
+     "start_ms": 1633720,
+     "context": "莱西奥高度实验",
+     "speaker": "up",
+     "raw_text": "很多时候呢你们我说能摔死，你不信我可不信我们先给大家看一下啊，正常的话，莱西奥嗯这高度他是不会摔死的"
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "page": 22,
+   "bp": {
+    "headline": "RNG守约体系航航发育，EDG杨戬十二分钟无敌",
+    "rating": 4,
+    "points": [
+     "RNG将球权交给航航，守约体系专注发育",
+     "EDG杨戬体系十二分钟前无敌",
+     "杨戬带弱化打法少见但有效",
+     "航航发育后期发力是关键"
+    ],
+    "predictions": [
+     {
+      "text": "我准备无脑看好 EDG 了，不能着这个，我只能说 RNG 被零封了，是真没招了",
+      "start_ms": 945800,
+      "verdict": "应验",
+      "note": "EDG最终获胜",
+      "speaker": "up",
+      "raw_text": "我准备无脑看好 EDG 了，不能着这个，我只能说 RNG 被躲死了，是真没招了"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RNG守约体系让航航发育，EDG杨戬前期强势",
+    "mid": "杨戬十二分钟无敌期未拿到优势，局势开始逆转",
+    "late": "哪吒和猫咪失误导致RNG被团灭，EDG拿下比赛",
+    "turning_points": [
+     {
+      "desc": "杨戬十二分钟无敌期未拿到优势",
+      "quote": {
+       "text": "十二分钟无敌期没拿到一点优势等输啊",
+       "start_ms": 1063920,
+       "speaker": "up",
+       "raw_text": "十二分钟无敌期没拿到一点优势等输啊"
+      }
+     },
+     {
+      "desc": "哪吒和猫咪失误导致RNG被团灭",
+      "quote": {
+       "text": "哪吒这边那个大招刷有有晚晚第一时间没出来，在哪吒是要杀对面的",
+       "start_ms": 1233050,
+       "speaker": "up",
+       "raw_text": "哪吒这边那个大招刷有有晚晚第一时间没出来，在哪吒是要杀对面的"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "状态互换，EDG逆转RNG拿下比赛",
+    "points": [
+     "RNG前两局与后两局表现差距巨大",
+     "EDG状态明显提升，与前面两局表现差距大",
+     "比赛激烈程度增加，变得有意思起来"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 3,
+     "verdict": "状态下滑严重，未能把握住航航发育机会",
+     "points": [
+      "前两局与后两局表现差距巨大",
+      "双大杨点没打出优势",
+      "哪吒和猫咪失误导致团灭",
+      "被EDG完全压制"
+     ],
+     "quotes": [
+      {
+       "text": "这前两把跟这后两把比起来，怎么真不像一个队啊",
+       "start_ms": 998490,
+       "speaker": "up",
+       "raw_text": "这前两把跟这后两把比起来，怎么真不像一个队啊"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "状态出色，抓住RNG失误逆转比赛",
+     "points": [
+      "与前面两局表现差距大",
+      "杨戬体系前期强势",
+      "抓住RNG失误完成逆转",
+      "团队配合默契"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "航航",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "发育良好但未能带领RNG取胜",
+     "points": [
+      "状态到位，被RNG寄予厚望",
+      "守约体系专注发育",
+      "后期未能发挥应有作用"
+     ],
+     "highlight": "状态出色被寄予厚望",
+     "lowlight": "未能带领RNG取胜",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "夏凌",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "杨戬带弱化打法少见但有效",
+     "points": [
+      "杨戬带弱化打法少见",
+      "十二分钟前表现强势",
+      "团队配合完成逆转"
+     ],
+     "highlight": "杨戬体系核心",
+     "lowlight": "后期有所下滑",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "关键失误导致RNG团灭",
+    "main": [
+     {
+      "name": "哪吒",
+      "reason": "大招释放时机不当，未能及时支援"
+     },
+     {
+      "name": "猫咪",
+      "reason": "未能及时保护队友，导致团灭"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "这两游戏就跟前面啊变得有意思起来了",
+     "start_ms": 1295330,
+     "context": "比赛激烈程度",
+     "speaker": "up",
+     "raw_text": "这两游戏就跟前面啊变得有意思起来了"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 3,
+   "headline": "RNG先强势后滑坡，EDG逆转取胜",
+   "points": [
+    "RNG前两局碾压式胜利，后两状态下滑",
+    "EDG第三局被零封，第四局强势逆转",
+    "比赛呈现明显状态起伏，胜负悬念大",
+    "RNG第四局关键失误葬送好局"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "RNG.M碾压EDG.M，零封对手展现绝对实力"
+   },
+   {
+    "game_no": 2,
+    "one_line": "RNG.M延续强势表现，继续压制EDG.M"
+   },
+   {
+    "game_no": 3,
+    "one_line": "RNG.M状态下滑，EDG.M抓住机会逆转取胜"
+   },
+   {
+    "game_no": 4,
+    "one_line": "RNG.M关键失误导致团灭，EDG.M完成逆转"
+   }
+  ],
+  "teams": [
+   {
+    "name": "上海RNG.M",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "先强势后滑坡，关键失误葬送好局",
+    "points": [
+     "前两局BP策略精准，压制对手毫无还手之力",
+     "第三局状态下滑，双C未能发挥应有作用",
+     "第四局哪吒和猫咪关键失误导致团灭",
+     "整体表现起伏大，未能保持稳定发挥"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "上海EDG.M",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "先抑后扬，抓住机会完成逆转",
+    "points": [
+     "第三局被零封，被迫选择守约和后羿阵容受限",
+     "第四局状态明显提升，杨戬体系前期强势",
+     "抓住RNG失误完成逆转，团队配合默契",
+     "整体表现起伏大，但关键时刻把握机会"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "雨空",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现稳定但未能扭转局势",
+    "points": [
+     "第三局不知火舞前期进攻建立优势",
+     "中期配合团队压制，后期团战贡献有限",
+     "整体表现中规中矩，未能成为RNG关键先生"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "极光",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "输出稳定但缺乏突破",
+    "points": [
+     "第三局莱西奥前期发育正常",
+     "中期参与团战，后期未能创造奇迹",
+     "整体表现中规中矩，未能突破对手防线"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "花卷",
+    "sentiment": "复杂",
+    "rating": 2,
+    "verdict": "被迫选择受限英雄，表现起伏大",
+    "points": [
+     "第三局被迫选择守约，输出空间被压缩",
+     "难以找到有效应对策略，被对手针对压制",
+     "整体表现不佳，英雄池受限影响发挥"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "小碎",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "下路防守乏力，难以抵挡对手",
+    "points": [
+     "第三局下路高地迅速失守，陷入被动",
+     "难以保护后排，被对手压制",
+     "整体表现不佳，未能有效支援团队"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "壶神",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "发挥稳定，是RNG关键先生",
+    "points": [
+     "第三局关羽/司空震前期进攻建立优势",
+     "中期配合团队压制，后期团战贡献突出",
+     "整体表现亮眼，是RNG.M稳定输出点"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "风箫",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现中规中矩，未能突破",
+    "points": [
+     "第三局公孙离/戈娅前期发育正常",
+     "中期参与团战，后期未能创造奇迹",
+     "整体表现一般，未能成为EDG突破口"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "流星",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "持续稳定输出，团队核心",
+    "points": [
+     "第三局关羽/司空震/狂铁表现亮眼",
+     "前期进攻建立优势，后期团战贡献突出",
+     "整体发挥出色，是EDG.M稳定输出点"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "夏凌",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "先抑后扬，第四局表现亮眼",
+    "points": [
+     "第三局大司命/哪吒表现尚可，未能扭转局势",
+     "第四局杨戬带弱化打法少见但有效",
+     "十二分钟前表现强势，带领团队完成逆转"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "航航",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "状态起伏大，未能把握机会",
+    "points": [
+     "第三局元流之子/赵云表现亮眼，前期优势明显",
+     "第四局被寄予厚望但未能带领RNG取胜",
+     "整体表现不稳定，关键时刻未能发挥作用"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "涛",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "稳定发挥，是RNG.M关键先生",
+    "points": [
+     "第三局太乙真人/少司缘表现亮眼",
+     "前期进攻建立优势，后期团战贡献突出",
+     "整体发挥出色，是RNG.M稳定输出点"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "状态起伏与关键失误",
+   "main": [
+    {
+     "name": "RNG.M整体",
+     "reason": "状态起伏大，第四局关键失误导致团灭"
+    },
+    {
+     "name": "花卷",
+     "reason": "被迫选择守约，输出空间被压缩"
+    },
+    {
+     "name": "哪吒和猫咪",
+     "reason": "大招释放时机不当，未能及时支援和保护"
+    }
+   ],
+   "risk": 4
+  },
+  "risk": 4
+ },
+ "model": "glm-4.5-flash"
+}

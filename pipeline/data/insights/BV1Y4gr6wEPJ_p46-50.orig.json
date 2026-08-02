@@ -1,0 +1,801 @@
+{
+ "bvid": "BV1Y4gr6wEPJ",
+ "pages": [
+  46,
+  47,
+  48,
+  49,
+  50
+ ],
+ "caster": "时间",
+ "match_id": "2026072201",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 46,
+   "bp": {
+    "headline": "eStarPro放盾山拿钟馗",
+    "rating": 4,
+    "points": [
+     "RNG.M阵容要打正面团战",
+     "eStarPro选吕布应对橘右京",
+     "eStarPro阵容有前排和灵活性",
+     "RNG.M拆火能力不差"
+    ],
+    "predictions": [
+     {
+      "text": "这把伊四塔阵容不是蛮好的吗？",
+      "start_ms": 609840,
+      "verdict": "打脸",
+      "note": "eStarPro最终输掉比赛",
+      "speaker": "up",
+      "raw_text": "这把伊四塔阵容不是蛮好的吗？"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "前期双方打野区对峙，RNG.M拆火能力不差",
+    "mid": "关键团战RNG.M抢到小龙，eStarPro损失惨重",
+    "late": "RNGM抢到风暴龙王，奠定胜局",
+    "turning_points": [
+     {
+      "desc": "RNGM抢到小龙，eStarPro损失惨重",
+      "quote": null
+     },
+     {
+      "desc": "Fly关羽犹豫被控死，团战失利",
+      "quote": {
+       "text": "fly 好难过这不是我想要的，结果完了小 a 也死了",
+       "start_ms": 1133380,
+       "speaker": "up",
+       "raw_text": "fly 好难过这不是我想要的，结果完了小 a 也死了"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "RNGM险胜，关键决策更优",
+    "points": [
+     "RNGM关键团战决策更果断",
+     "Fly关羽关键时刻犹豫导致失利",
+     "eStarPro阵容有优势但执行不足"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "阵容不错但关键决策失误",
+     "points": [
+      "阵容有前排和灵活性",
+      "关键团战决策犹豫",
+      "后期抢龙决策失误"
+     ],
+     "quotes": [
+      {
+       "text": "这把伊四塔阵容不是蛮好的吗？至少现在经济是优势嘛",
+       "start_ms": 609840,
+       "speaker": "up",
+       "raw_text": "这把伊四塔阵容不是蛮好的吗？至少现在经济是优势嘛"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关键决策果断，团战执行出色",
+     "points": [
+      "拆火能力不差",
+      "关键团战抢龙成功",
+      "后期抢到风暴龙王"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "Fly",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "关羽关键时刻犹豫不决",
+     "points": [
+      "布置野区保护",
+      "关键团战犹豫被控死",
+      "抢龙决策失误"
+     ],
+     "highlight": "布置野区保护",
+     "lowlight": "关键时刻犹豫不决",
+     "quotes": [],
+     "risk": 3
+    },
+    {
+     "name": "航航",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "杨戬进攻性强，立功",
+     "points": [
+      "杨戬进攻性强",
+      "成功压制对手",
+      "关键团战立功"
+     ],
+     "highlight": "杨戬立功压制对手",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "小A",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "盾山胆子大但容易被针对",
+     "points": [
+      "盾山胆子大",
+      "容易被针对",
+      "关键团战阵亡"
+     ],
+     "highlight": "盾山大胆开团",
+     "lowlight": "关键团战阵亡",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "极光",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "艾琳输出高但缺乏坦度",
+     "points": [
+      "输出高",
+      "缺乏坦度",
+      "被逼出闪现"
+     ],
+     "highlight": "输出爆炸",
+     "lowlight": "缺乏坦度",
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "关键决策失误导致失利",
+    "main": [
+     {
+      "name": "Fly",
+      "reason": "关羽关键时刻犹豫不决，团战决策失误"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 47,
+   "bp": {
+    "headline": "女娲后期强势，RNGM拿姜子牙",
+    "rating": 4,
+    "points": [
+     "女娲前期弱势后期强势",
+     "RNGM阵容有姜子牙或姜子牙",
+     "海月钟馗成为关键英雄"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "女娲前期弱势，RNGM占据优势",
+    "mid": "女娲拿到人头和蓝buff开始强势",
+    "late": "海月上高失误导致团战失败，eStarPro翻盘",
+    "turning_points": [
+     {
+      "desc": "女娲拿到人头和蓝buff",
+      "quote": null
+     },
+     {
+      "desc": "海月上高失误",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "女娲后期发力，海月上高失误",
+    "points": [
+     "女娲从前期弱势到后期强势",
+     "亮宇尽力发挥但团战混乱",
+     "海月上高失误影响局势"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "女娲后期发力，抓住海月失误",
+     "points": [
+      "女娲后期强势带节奏",
+      "亮宇尽力发挥",
+      "团队韧性展现"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 3,
+     "verdict": "强势期未能把握，海月上高失误",
+     "points": [
+      "前期占据优势",
+      "强势期未能扩大优势",
+      "海月上高失误导致失败"
+     ],
+     "quotes": [
+      {
+       "text": "这一波 RNGM 真的拉一波啊，不开玩笑啊，绝对强势期",
+       "start_ms": 1813530,
+       "speaker": "up",
+       "raw_text": "这一波 RNGM 真的拉一波啊，不开玩笑啊，绝对强势期"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "亮宇",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "尽力发挥，装备切换及时",
+     "points": [
+      "尽力挽救局势",
+      "装备切换及时名刀复活甲全换出"
+     ],
+     "highlight": "靓宇大帝换装快",
+     "lowlight": "团战混乱难挽狂澜",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "来笑",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "对线抓得好但海月容易犯病",
+     "points": [
+      "对线抓得好",
+      "海月容易犯病"
+     ],
+     "highlight": "对线抓得好",
+     "lowlight": "海月上高失误",
+     "quotes": [
+      {
+       "text": "来笑 victory 这一波等于打了二，主要感觉来笑他，这英雄确实对线抓的很好",
+       "start_ms": 1344550,
+       "speaker": "up",
+       "raw_text": "来笑 victory 这一波等于打了二，主要感觉来笑他，这英雄确实对线抓的很好"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "海月上高失误导致团战失败",
+    "main": [
+     {
+      "name": "来笑",
+      "reason": "海月上高失误，对局势影响大"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "你知道烟雾中的朵莉亚叫什么吗？叫蒸汽锅羽一闪",
+     "start_ms": 1279910,
+     "context": "团战比喻",
+     "speaker": "up",
+     "raw_text": "你知道烟雾中的朵莉亚叫什么吗？叫蒸汽锅羽一闪"
+    },
+    {
+     "text": "这这高尚是高尚者的曹操了",
+     "start_ms": 1661060,
+     "context": "团战评价",
+     "speaker": "up",
+     "raw_text": "这这高尚是高尚者的曹操了"
+    },
+    {
+     "text": "团团 RNM 的他先是一个赢的这个拉拉的太莽撞了",
+     "start_ms": 1603000,
+     "context": "团战混乱",
+     "speaker": "up",
+     "raw_text": "团团 RNM 的他先是一个赢的这个拉拉的太莽撞了"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 48,
+   "bp": {
+    "headline": "eStar阵容肥，RNG.M靠操作",
+    "rating": 4,
+    "points": [
+     "eStar阵容非常肥，老虎选择很好",
+     "RNG.M阵容缺乏运营，全靠操作",
+     "经济分配不合理，多核吃钱"
+    ],
+    "predictions": [
+     {
+      "text": "伊斯达尔这把阵容是最好的",
+      "start_ms": 933040,
+      "verdict": "应验",
+      "note": "eStarPro 3:2 获胜",
+      "speaker": "up",
+      "raw_text": "伊斯达尔这把阵容是最好的"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "钟馗钩关羽虽送一血，但武则天大招及时救场",
+    "mid": "RNG.M经济分配不合理，eStar节奏好",
+    "late": "亮宇二闪操作避免重蹈覆辙，锁定胜局",
+    "turning_points": [
+     {
+      "desc": "钟馗钩到关羽关键团战",
+      "quote": null
+     },
+     {
+      "desc": "亮宇二闪操作避免重蹈覆辙",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "eStar阵容优势明显",
+    "points": [
+     "eStar阵容侵略性强，节奏好",
+     "RNG.M阵容缺乏运营，全靠操作",
+     "亮宇老虎发挥出色，震惊长安第一拳"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容肥，节奏好，操作亮眼",
+     "points": [
+      "阵容非常肥，老虎选择很好",
+      "侵略性强，节奏好",
+      "经济分配合理"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "经济分配不合理，缺乏运营",
+     "points": [
+      "经济分配很不合理",
+      "阵容没什么运营，全靠操作",
+      "多核吃钱，资源争夺激烈"
+     ],
+     "quotes": [
+      {
+       "text": "RNGM他自己的经济分配很不合理啊，他少司缘要吃，你要要要钱",
+       "start_ms": 966100,
+       "speaker": "up",
+       "raw_text": "RNGM他自己的经济分配很不合理啊，他少司缘要吃，你要要要钱"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "亮宇",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "老虎发挥出色，操作亮眼",
+     "points": [
+      "老虎非常好打，打老虎这把没毛病",
+      "二闪操作避免重蹈覆辙",
+      "震惊长安第一拳"
+     ],
+     "highlight": "老虎发挥出色",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "壶神",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "状态下滑，操作失误",
+     "points": [
+      "因打太多比赛状态下滑",
+      "马超想切后排被钟馗钩住",
+      "资源争夺不利"
+     ],
+     "highlight": "无",
+     "lowlight": "状态下滑",
+     "quotes": [
+      {
+       "text": "这壶神就是一个典型的例子。马超想来，我又有钟馗在看你的变看到哎钟馗一个一技能把红buff抢了",
+       "start_ms": 1091330,
+       "speaker": "up",
+       "raw_text": "这壶神就是一个典型的例子。马超想来，我又有钟馗在看你的变看到哎钟馗一个一技能把红buff抢了"
+      }
+     ],
+     "risk": 3
+    }
+   ],
+   "blame": {
+    "headline": "RNG.M经济分配不合理",
+    "main": [
+     {
+      "name": "RNG.M阵容",
+      "reason": "经济分配不合理，多核吃钱缺乏运营"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "我觉得以后KPL可以扩充一倍，现有的选手，比如说一百名啊啊以后可以增加到两百名",
+     "start_ms": 1073310,
+     "context": "选手扩充建议",
+     "speaker": "up",
+     "raw_text": "我觉得以后KPL可以扩充一倍，现有的选手，比如说一百名啊啊以后可以增加到两百名"
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "page": 49,
+   "bp": {
+    "headline": "RNG.M前期阵容强但拉扯不明智",
+    "rating": 3,
+    "points": [
+     "RNG搬盾山ban海月，可拿张飞",
+     "eStar阵容需持续接住进攻才能赢",
+     "一四二阵容打野区或带线不明"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RNG.M前期有优势，一血概率大",
+    "mid": "eStar阵容发育收益高，需持续接住进攻",
+    "late": "eStar更有韧性，小楼顶住，明和小A保亮宇出色",
+    "turning_points": [
+     {
+      "desc": "四打五想贪恋导致团战失利",
+      "quote": null
+     },
+     {
+      "desc": "壶神夏洛特操作力挽狂澜",
+      "quote": null
+     },
+     {
+      "desc": "墨子一个技能逼对方两个闪，ESTAR打赢一波",
+      "quote": {
+       "text": "墨子一个技能逼他两个闪，但我去 eStarPro，又是一波勇气向前闪现家的沈梦溪沈梦溪这会儿已经守不住了啊",
+       "start_ms": 1712830,
+       "speaker": "up",
+       "raw_text": "墨子一个技能逼他两个闪，但我去 ESTARE，又是一波勇气向前闪现家的沈梦溪沈梦溪这会儿已经守不住了啊"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "eStar韧性取胜，RNG.M前期优势未转化",
+    "points": [
+     "eStar阵容容错率高，双续航能力出色",
+     "RNG.M前期选择打拉扯不明智",
+     "壶神操作迷茫多次失误",
+     "亮宇体验皇帝流射手感觉"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容容错率高，团队配合默契",
+     "points": [
+      "双续航容错率极高",
+      "小楼顶住关键团战",
+      "明和小A保亮宇出色",
+      "团队韧性十足"
+     ],
+     "quotes": [
+      {
+       "text": "伊斯塔尔这个双双续航容错率比天都高啊，少司缘能给这个大司命奶，然后能给苍奶",
+       "start_ms": 1377250,
+       "speaker": "up",
+       "raw_text": "伊斯塔尔这个双双续航容错率比天都高啊，邵次元能给这个大司命奶，然后能给仓奶"
+      },
+      {
+       "text": "不过最后更有韧性的一方赢下了这场比赛，小楼顶，我觉得明这把跟这个涛呃跟这个小 a 吧，把这个亮宇保的非常好",
+       "start_ms": 1743730,
+       "speaker": "up",
+       "raw_text": "不过最后更有韧性的一方赢下了这场比赛，小楼顶，我觉得明这把跟这个涛呃跟这个小 a 吧，把这个他们亮宇保的非常好"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期优势未转化，关键决策失误",
+     "points": [
+      "前期阵容强但选择打拉扯不明智",
+      "壶神操作迷茫多次失误",
+      "夏洛特未能拖住对面攻势"
+     ],
+     "quotes": [
+      {
+       "text": "他这把前期选择打拉扯是一个非常不明智的选择啊，因为伊斯拉本身曹操也是能能带线的",
+       "start_ms": 926780,
+       "speaker": "up",
+       "raw_text": "他这把前期选择打拉扯是一个非常不明智的选择啊，因为伊斯拉本身曹操也是能能带线的"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "壶神",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "操作迷茫，多次关键失误",
+     "points": [
+      "墨子操作水平一般，玩得很迷茫",
+      "犯病没撤回来还要切仓",
+      "CD血选择没道理"
+     ],
+     "highlight": "夏洛特力挽狂澜",
+     "lowlight": "多次关键决策失误",
+     "quotes": [],
+     "risk": 3
+    },
+    {
+     "name": "Fly",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "英雄双面属性导致决策纠结",
+     "points": [
+      "国服水平但英雄双面性导致纠结",
+      "未能发挥曹操全部潜力"
+     ],
+     "highlight": "英雄理解深刻",
+     "lowlight": "决策不够果断",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "亮宇",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "出装稳健，体验皇帝流射手",
+     "points": [
+      "出装比较稳妥，配少司缘出半肉很好用",
+      "被团队保护得非常好",
+      "终于体会到皇帝流射手感觉"
+     ],
+     "highlight": "皇帝流射手体验",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "主要亮宇的出装是比较稳妥的啊，这出装很稳健，配少司缘出个半肉，好吧，很好用",
+       "start_ms": 1526270,
+       "speaker": "up",
+       "raw_text": "主要亮宇的出装是比较稳妥的啊，这出装很稳健，配少司缘出个半肉，好吧，很好用"
+      },
+      {
+       "text": "亮宇终于体会到了一把皇帝流射手的感觉啊",
+       "start_ms": 1759030,
+       "speaker": "up",
+       "raw_text": "亮宇终于体会到了一把皇帝流射手的感觉啊"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "RNG.M关键决策失误导致优势未转化",
+    "main": [
+     {
+      "name": "壶神",
+      "reason": "操作迷茫，多次关键决策失误，未能发挥英雄优势"
+     },
+     {
+      "name": "RNG.M团队",
+      "reason": "前期选择打拉扯不明智，未能转化阵容优势"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "伊斯塔尔这个双双续航容错率比天都高啊，少司缘能给这个大司命奶，然后能给苍奶",
+     "start_ms": 1377250,
+     "context": "阵容分析",
+     "speaker": "up",
+     "raw_text": "伊斯塔尔这个双双续航容错率比天都高啊，邵次元能给这个大司命奶，然后能给仓奶"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 4,
+   "headline": "eStar韧性取胜，RNG关键决策失误",
+   "points": [
+    "eStarPro后期韧性十足，多局翻盘",
+    "RNG.M前期优势未转化，关键决策失误",
+    "亮宇发挥稳定，壶神状态起伏大",
+    "Fly关羽犹豫成隐患，航航杨戬亮眼"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "RNGM险胜，eStar关键决策失误"
+   },
+   {
+    "game_no": 2,
+    "one_line": "女娲后期发力，海月上高失误致败"
+   },
+   {
+    "game_no": 3,
+    "one_line": "eStar阵容肥亮宇老虎发挥出色"
+   },
+   {
+    "game_no": 4,
+    "one_line": "eStar韧性取胜，RNG前期优势未转化"
+   }
+  ],
+  "teams": [
+   {
+    "name": "武汉eStarPro",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "后期韧性十足，关键团战执行到位",
+    "points": [
+     "阵容容错率高，双续航能力出色",
+     "团队配合默契，多次展现韧性",
+     "亮宇发挥稳定，小楼关键团战顶住"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "上海RNG.M",
+    "sentiment": "差评",
+    "rating": 3,
+    "verdict": "前期优势未转化，关键决策失误频发",
+    "points": [
+     "经济分配不合理，缺乏运营",
+     "关键团战决策犹豫，抢龙失误",
+     "壶神状态下滑，操作迷茫"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "亮宇",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "发挥稳定，多局关键先生",
+    "points": [
+     "第三局老虎发挥出色，震惊长安第一拳",
+     "第四局体验皇帝流射手，出装稳健",
+     "第二局尽力挽救局势，装备切换及时"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "壶神",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "状态下滑，关键决策失误",
+    "points": [
+     "第三局马超被钩，资源争夺不利",
+     "第四局墨子操作迷茫，多次失误",
+     "因打太多比赛状态下滑，操作变形"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "Fly",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "关羽犹豫成隐患，曹操未发挥",
+    "points": [
+     "首局关羽关键时刻犹豫不决",
+     "第四局曹操双面性导致决策纠结",
+     "英雄理解深刻但执行力不足"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "航航",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "杨戬压制对手，表现亮眼",
+    "points": [
+     "首局杨戬进攻性强，成功压制对手",
+     "多次关键团战立功",
+     "对线压制能力强"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "小A",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "盾山大胆开团，关键团战阵亡",
+    "points": [
+     "盾山胆子大，敢于开团",
+     "容易被针对，关键团战阵亡",
+     "保护亮宇出色，团队贡献稳定"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "极光",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "输出高但缺乏坦度",
+    "points": [
+     "艾琳输出爆炸，伤害可观",
+     "缺乏坦度，被逼出闪现",
+     "整体表现中规中矩"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "关键决策失误导致优势未转化",
+   "main": [
+    {
+     "name": "壶神",
+     "reason": "操作迷茫，多次关键决策失误，未能发挥英雄优势"
+    },
+    {
+     "name": "RNG.M团队",
+     "reason": "经济分配不合理，前期优势未转化，关键团战犹豫"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

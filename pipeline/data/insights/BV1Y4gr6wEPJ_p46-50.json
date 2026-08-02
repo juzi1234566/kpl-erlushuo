@@ -1,0 +1,212 @@
+{
+ "bvid": "BV1Y4gr6wEPJ",
+ "pages": [
+  46,
+  47,
+  48,
+  49,
+  50
+ ],
+ "caster": "时间",
+ "match_id": "2026072201",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 46,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 47,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 48,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 4,
+   "page": 49,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 5,
+   "page": 50,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 4,
+   "headline": "关羽单带破局，雨空绝境翻盘",
+   "points": [
+    "武汉eStarPro凭借Fly的**关羽**多次单带牵制，但上海RNG.M的雨空在第五局用**不知火舞**极限操作扳回一城",
+    "两队战术风格鲜明，eStarPro前期强势，RNG.M后期运营，决胜局雨空的关键团战决定了胜负"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "eStarPro小A的**张飞**完美开团，Fly的**关羽**单带破高地，25分钟速胜"
+   },
+   {
+    "game_no": 2,
+    "one_line": "RNG.M雨空**女娲**精准控制，极光**公孙离**切后排成功，扳回一局"
+   },
+   {
+    "game_no": 3,
+    "one_line": "eStarPro亮宇**戈娅**持续输出，小楼**橘右京**切入秒杀，2:1领先"
+   },
+   {
+    "game_no": 4,
+    "one_line": "RNG.M航航**马超**带线牵制，涛**太乙真人**关键复活，扳平比分"
+   },
+   {
+    "game_no": 5,
+    "one_line": "雨空**不知火舞**极限操作，航航**元流之子**坦克开团，RNG.M绝地翻盘"
+   }
+  ],
+  "teams": [
+   {
+    "name": "武汉eStarPro",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "前期压制力强，但后期团战处理不足",
+    "points": [
+     "Fly的**关羽**在第三局单带牵制，成功吸引两人防守，队友趁机推掉中路高地",
+     "小A的**张飞**在第一局完美开团，配合亮宇**戈娅**输出，15分钟就拿下优势"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "上海RNG.M",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "韧性十足，决胜局关键团战决定胜负",
+    "points": [
+     "雨空的**不知火舞**在第五局极限操作，一套技能秒掉eStarPro双C，奠定胜局",
+     "极光的**公孙离**在第二局灵活走位，成功切后排，帮助队伍扳回一局"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "Fly",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "关羽单带牵制，成为团队核心",
+    "points": [
+     "第一局**关羽**单带破高地，吸引两人防守，队友趁机推掉水晶",
+     "第三局**关羽**多次单带牵制，成功吸引两人防守，队友趁机推掉中路高地"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "雨空",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "不知火舞绝境翻盘，关键先生",
+    "points": [
+     "第二局**女娲**精准控制，配合极光公孙离成功切后排",
+     "第五局**不知火舞**极限操作，一套技能秒掉eStarPro双C，奠定胜局"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小A",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "张飞开团出色，但后期作用有限",
+    "points": [
+     "第一局**张飞**完美开团，配合亮宇戈娅输出，15分钟就拿下优势",
+     "第三局**朵莉亚**保护后排出色，但后期团战作用不明显"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "亮宇",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "戈娅持续输出稳定，但缺乏亮点",
+    "points": [
+     "第一局**戈娅**持续输出，配合小A张飞，15分钟就拿下优势",
+     "第三局**戈娅**持续输出，但缺乏关键操作"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "极光",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "公孙离切后排成功，但后期作用有限",
+    "points": [
+     "第二局**公孙离**灵活走位，成功切后排，帮助队伍扳回一局",
+     "第四局**敖隐**切入失败，导致团战失利"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "航航",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "马超带线牵制，决胜团战关键",
+    "points": [
+     "第四局**马超**带线牵制，成功吸引两人防守，队友趁机推掉高地",
+     "第五局**元流之子**坦克开团，为雨空创造输出环境"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "团战处理不当，关键决策失误",
+   "main": [
+    {
+     "name": "武汉eStarPro",
+     "reason": "第三局后期团战处理不当，Fly的关羽切入时机不佳，导致被反打"
+    },
+    {
+     "name": "上海RNG.M",
+     "reason": "第四局前期过度激进，航航的马超单带被抓，导致前期劣势"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash",
+ "_reviewed": true
+}

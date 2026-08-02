@@ -1,0 +1,596 @@
+{
+ "bvid": "BV1dC3j6TEZx",
+ "pages": [
+  31,
+  32,
+  33
+ ],
+ "caster": "时间",
+ "match_id": "2026072601",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 31,
+   "bp": {
+    "headline": "WST一四二阵容后期稳",
+    "rating": 4,
+    "points": [
+     "WST一四二阵容后期强势",
+     "橘右京加蒙恬组合稳赢",
+     "武汉eStarProBP很舒服"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "WST前期打得比eStar好很多，建立优势",
+    "mid": "海月绕后立功，关键转折点",
+    "late": "Fly被单杀，WST掌控比赛节奏",
+    "turning_points": [
+     {
+      "desc": "Fly被百炼单杀",
+      "quote": null
+     },
+     {
+      "desc": "海月绕后关键",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "WST全面压制eStar",
+    "points": [
+     "WST整体发挥优于eStar",
+     "关键操作和决策更胜一筹",
+     "版本对老将不友好"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "团队配合默契，操作精准",
+     "points": [
+      "整体发挥比eStar好很多",
+      "关键决策和操作更胜一筹"
+     ],
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "敢打但执行有问题",
+     "points": [
+      "敢打但技能释放有问题",
+      "关键操作失误导致劣势"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "Fly",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "关键操作失误导致劣势",
+     "points": [
+      "关键团战顶歪了",
+      "被单杀导致局势不利"
+     ],
+     "highlight": "稳定输出",
+     "lowlight": "关键团战失误",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "糯米",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "操作决策失误",
+     "points": [
+      "苏烈大招使用不当",
+      "关键时机判断错误"
+     ],
+     "highlight": "稳定发挥",
+     "lowlight": "大招使用时机不当",
+     "quotes": [
+      {
+       "text": "糯米这波这波对面都没打算还手，你交大司命干嘛？",
+       "start_ms": 959990,
+       "speaker": "up",
+       "raw_text": "糯米这波这波对面都没打算还手，你交大干嘛？"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "小A",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "盾山大招使用不当",
+     "points": [
+      "大招释放位置错误",
+      "技能衔接有问题"
+     ],
+     "highlight": "稳定输出",
+     "lowlight": "大招卡顿",
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "关键操作失误导致失利",
+    "main": [
+     {
+      "name": "Fly",
+      "reason": "关键团战顶歪，导致被单杀"
+     },
+     {
+      "name": "糯米",
+      "reason": "苏烈大招使用时机不当"
+     },
+     {
+      "name": "小A",
+      "reason": "盾山大招释放位置错误"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "明年明年很多老将都要走了呀，看这个样子，如果版本不变的话，玩不了了呀",
+     "start_ms": 1142440,
+     "context": "版本讨论",
+     "speaker": "up",
+     "raw_text": "明年明年很多老将都要走了呀，看这个样子，如果版本不变的话，玩不了了呀"
+    },
+    {
+     "text": "难道说我敢开就是欧美吗？那不是你得开了。好的嘛，开的好，然后你自己开的好，又能测出来是吧？",
+     "start_ms": 1162740,
+     "context": "敢打风格",
+     "speaker": "up",
+     "raw_text": "难道说我敢开就是欧美吗？那不是你得开了。好的嘛，开的好，然后你自己开的好，又能测出来是吧？"
+    },
+    {
+     "text": "现在这版本很吃一个心态啊，算是对，就是老将敢打的也挺多。其实这个绕后点嗯好被零封不敢打的",
+     "start_ms": 1514780,
+     "context": "版本心态",
+     "speaker": "up",
+     "raw_text": "现在这版本很吃一个心态啊，算是对，就是老将敢打的也挺多。其实这个绕后点嗯好被不敢打的"
+    },
+    {
+     "text": "你相信自己永远不可能输，相信自己永远都是能赢的，永远都是最后的赢家。你去到了，对吧？",
+     "start_ms": 1554560,
+     "context": "心态",
+     "speaker": "up",
+     "raw_text": "你相信自己永远不可能输，相信自己永远都是能赢的，永远都是最后的赢家。你去到了，对吧？"
+    }
+   ]
+  },
+  {
+   "game_no": 2,
+   "page": 32,
+   "bp": {
+    "headline": "BP合理但执行有问题",
+    "rating": 3,
+    "points": [
+     "WST BP已起但比赛表现不佳",
+     "关羽马超虞姬火舞是关键英雄",
+     "大司命张飞组合一血概率高"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "前期双方节奏紧凑，马超抢龙成为关键转折点",
+    "mid": "中期WST凭借关羽和马超的强势表现逐渐建立优势",
+    "late": "后期张飞大招配合队友推水晶，WST速胜",
+    "turning_points": [
+     {
+      "desc": "马超开疾跑抢龙",
+      "quote": {
+       "text": "还在抢好马超直接开疾跑，抢到了看这个经验啊，凶了一波 WC。",
+       "start_ms": 656320,
+       "speaker": "up",
+       "raw_text": "还在抢好马超直接开疾跑，抢到了看这个经验啊，凶了一波 WC。"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "WST碾压eStar，BP执行差距明显",
+    "points": [
+     "eStar出装决策失误，不配赢",
+     "生死关头过于贪心",
+     "WST节奏控制出色"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "团队配合默契，节奏控制出色",
+     "points": [
+      "BP已起但比赛表现跟上",
+      "抢龙和推水晶关键决策正确",
+      "团队执行力强"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "出装决策失误，生死关头贪心",
+     "points": [
+      "出装不配赢，双CD鞋攻速鞋",
+      "生死关头决策失误",
+      "团队节奏混乱"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "Fly",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "操作有惊无险，关键逃生",
+     "points": [
+      "要送一血但闪现逃生",
+      "关键时刻操作谨慎"
+     ],
+     "highlight": "闪现逃生保命",
+     "lowlight": "差点送出一血",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "亮宇",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "操作犀利，成功带走对手",
+     "points": [
+      "成功带走安澜",
+      "操作果断精准"
+     ],
+     "highlight": "成功带走对手",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "eStar出装与决策失误",
+    "main": [
+     {
+      "name": "武汉eStarPro",
+      "reason": "出装决策失误，生死关头过于贪心"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "大仙恭喜 WST。",
+     "start_ms": 1394210,
+     "context": "比赛预测",
+     "speaker": "up",
+     "raw_text": "大仙恭喜 WST。"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 33,
+   "bp": {
+    "headline": "WST阵容碾压，eStar选人困难",
+    "rating": 4,
+    "points": [
+     "关羽夏洛特被ban后WST选择困难",
+     "eStar阵容强度不足打不过",
+     "WST大禹赵云是关键选择"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "WST视野控制出色，中期节奏掌握在握",
+    "mid": "小龙团战双方互换，WST经验领先",
+    "late": "赵云被海月拉回，关羽被击杀，经济差距扩大",
+    "turning_points": [
+     {
+      "desc": "小龙团战沉欢完成一换一",
+      "quote": null
+     },
+     {
+      "desc": "赵云被海月拉回，关羽被击杀",
+      "quote": {
+       "text": "海月这个时候拉我赵云回头早，赵云回满了呀，欢欢被切切到来，没切没切没切",
+       "start_ms": 1224340,
+       "speaker": "up",
+       "raw_text": "海月这个时候拉我赵云回头早，赵云回满了呀，欢欢被切切到来，没切没切没切"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "WST碾压eStar，三比零晋级",
+    "points": [
+     "WST视野控制出色",
+     "eStar阵容选择不当",
+     "Fly曹操表现不佳被针对"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "视野控制出色，阵容选择完美",
+     "points": [
+      "大禹赵云发挥关键作用",
+      "团队配合默契",
+      "视野控制出色"
+     ],
+     "quotes": [
+      {
+       "text": "对于一个啊WST这把那有时候更重要，视野可以刷，也可以，中线也可以",
+       "start_ms": 525920,
+       "speaker": "up",
+       "raw_text": "对于一个啊WST这把那有时候更重要，视野可以刷，也可以，中线也可以"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容选择不当，关键决策失误",
+     "points": [
+      "阵容强度不足",
+      "Fly曹操表现不佳",
+      "关键团战处理不当"
+     ],
+     "quotes": [
+      {
+       "text": "感觉伊斯拉这阵容强度打不过呀，这把有点",
+       "start_ms": 471540,
+       "speaker": "up",
+       "raw_text": "感觉伊斯拉这阵容强度打不过呀，这把有点"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "Fly",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "曹操表现不佳，十分钟就被针对",
+     "points": [
+      "十分钟就被针对无法发挥",
+      "关键团战失误",
+      "被对手轻松压制"
+     ],
+     "highlight": "前期尝试带动节奏",
+     "lowlight": "关键团战不敢切入",
+     "quotes": [
+      {
+       "text": "fffffly咋不切时候呢？我看头啊，伊斯拉尔，你这太那啥了",
+       "start_ms": 1243320,
+       "speaker": "up",
+       "raw_text": "fffffly咋不切时候呢？我看头啊，伊斯拉尔，你这太那啥了"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "沉欢",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "小龙团战完成一换一，经验领先",
+     "points": [
+      "小龙团战完成一换一",
+      "经验门是原的",
+      "关键团战表现稳定"
+     ],
+     "highlight": "小龙团战完成一换一",
+     "lowlight": "后期被海月针对",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容选择与关键决策失误",
+    "main": [
+     {
+      "name": "Fly",
+      "reason": "曹操十分钟就被针对，关键团战不敢切入"
+     },
+     {
+      "name": "武汉eStarPro",
+      "reason": "阵容强度不足，缺乏有效应对策略"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "fffffly咋不切时候呢？我看头啊，伊斯拉尔，你这太那啥了",
+     "start_ms": 1243320,
+     "context": "Fly失误",
+     "speaker": "up",
+     "raw_text": "fffffly咋不切时候呢？我看头啊，伊斯拉尔，你这太那啥了"
+    },
+    {
+     "text": "恭喜WST三比零带走大圣在生死之间再见了呀，取得了属于自己的卡位赛资格",
+     "start_ms": 1268320,
+     "context": "比赛结束",
+     "speaker": "up",
+     "raw_text": "恭喜WST三比零带走大圣在生死之间再见了呀，取得了属于自己的卡位赛资格"
+    },
+    {
+     "text": "常规赛第三轮不会被一场风浪定义方向",
+     "start_ms": 1567750,
+     "context": "赛季总结",
+     "speaker": "up",
+     "raw_text": "常规赛第三轮不会被一场风浪定义方向"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "WST全面压制，eStar三局皆败",
+   "points": [
+    "WST三局保持稳定发挥",
+    "eStar关键决策失误频发",
+    "Fly连续表现低迷",
+    "WST视野与节奏控制出色"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "WST全面压制，eStar关键操作失误导致失利"
+   },
+   {
+    "game_no": 2,
+    "one_line": "WST碾压eStar，BP执行差距明显，出装决策失误"
+   },
+   {
+    "game_no": 3,
+    "one_line": "WST视野控制出色，三比零晋级，Fly被针对"
+   }
+  ],
+  "teams": [
+   {
+    "name": "WST",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "三局稳定发挥，团队配合默契",
+    "points": [
+     "整体发挥优于eStar，关键决策正确",
+     "视野控制和节奏控制出色",
+     "团队执行力强"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "武汉eStarPro",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "三局表现低迷，关键决策失误",
+    "points": [
+     "出装决策失误，生死关头过于贪心",
+     "Fly连续表现低迷，被针对性针对",
+     "团队节奏混乱，缺乏有效应对策略"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "Fly",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "三局表现低迷，关键团战失误",
+    "points": [
+     "首局关键团战顶歪导致劣势",
+     "第二局操作有惊无险，关键逃生",
+     "第三局曹操十分钟就被针对，不敢切入"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "糯米",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "首局失误，后两局稳定发挥",
+    "points": [
+     "首局苏烈大招使用时机不当",
+     "后两局稳定发挥，无明显失误",
+     "关键判断能力有待提高"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小A",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "盾山表现不佳，大招使用问题",
+    "points": [
+     "首局盾山大卡顿，释放位置错误",
+     "后两局无明显亮点",
+     "技能衔接有待提高"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "沉欢",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "第三局关键团战表现稳定",
+    "points": [
+     "第三局小龙团战完成一换一",
+     "经验领先，稳定发挥",
+     "后期被海月针对但表现尚可"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "亮宇",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "第二局操作犀利，成功带走对手",
+    "points": [
+     "第二局成功带走安澜",
+     "操作果断精准",
+     "无明显低谷"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "关键决策失误与阵容选择不当",
+   "main": [
+    {
+     "name": "Fly",
+     "reason": "连续三局关键团战失误，被针对性针对"
+    },
+    {
+     "name": "武汉eStarPro",
+     "reason": "出装决策失误，阵容强度不足，缺乏有效应对"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 2
+ },
+ "model": "glm-4.5-flash"
+}

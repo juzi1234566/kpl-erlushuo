@@ -1,0 +1,741 @@
+{
+ "bvid": "BV1zvg965EYg",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "caster": "阿豆",
+ "match_id": "2026072603",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 1,
+   "bp": {
+    "headline": "狼队阵容硬完整，Hero常规",
+    "rating": 3,
+    "points": [
+     "狼队阵容硬完整，关羽打小乔不错",
+     "Hero阵容常规，缺乏亮点"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "狼队压制力足，不断寻找机会，Hero缺乏反击能力",
+    "mid": "狼队一波接团必赢，滚雪球能力出色",
+    "late": "狼队一波团战结束比赛，15:1零封Hero",
+    "turning_points": [
+     {
+      "desc": "Hero零换四团战，局势逆转",
+      "quote": null
+     },
+     {
+      "desc": "狼队一波团战结束比赛",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "狼队压制力十足，团战必赢",
+    "points": [
+     "狼队前中期不断寻找机会，团战能力强",
+     "狼队滚雪球能力出色，每一波团都能打赢",
+     "Hero缺乏反击能力，位置站不好"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "压制力足，团战必赢，滚雪球能力强",
+     "points": [
+      "阵容硬完整，关羽打小乔不错",
+      "前中期不断寻找机会，团战能力强",
+      "滚雪球能力出色，每一波团都能打赢"
+     ],
+     "quotes": [
+      {
+       "text": "今天狼队这就是今天狼压制力很足啊，一波接团必赢",
+       "start_ms": 1224630,
+       "speaker": "up",
+       "raw_text": "今天狼队这就是今天狼压制力很足啊，一波接团必赢"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "缺乏反击能力，团战表现不佳",
+     "points": [
+      "阵容常规，缺乏亮点",
+      "完全没有反击能力",
+      "团战中位置站不好，难以抵挡狼队进攻"
+     ],
+     "quotes": [
+      {
+       "text": "就 KSG 这边完全没有这个人能力去反击了",
+       "start_ms": 1426110,
+       "speaker": "up",
+       "raw_text": "就 KO 这边完全没有这个人能力去反击了"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "信",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "苏烈细节操作出色",
+     "points": [
+      "苏烈细节操作保住一条命",
+      "团战中发挥稳定"
+     ],
+     "highlight": "苏烈细节操作出色",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "玖熙",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "凯操作凶猛，团战贡献大",
+     "points": [
+      "凯操作凶猛，团战贡献大",
+      "多次打出精彩团战"
+     ],
+     "highlight": "凯操作凶猛",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "坦然",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "关羽团战表现不佳",
+     "points": [
+      "关羽团战表现不佳",
+      "被赵云击杀，位置没站好"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "关羽被赵云击杀",
+     "quotes": [
+      {
+       "text": "这波盾山背到赵云关一刀难死了。确实嗯有名刀也没用",
+       "start_ms": 1731330,
+       "speaker": "up",
+       "raw_text": "这波盾山背到赵云关一刀难死了。确实嗯有名刀也没用"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "团战位置不佳，缺乏反击",
+    "main": [
+     {
+      "name": "Hero团队",
+      "reason": "团战中位置站不好，缺乏反击能力"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "当你的主队被阿豆和葛米妮同时祝福的时候，那么你就是同时世界上最幸福的",
+     "start_ms": 704750,
+     "context": "赛前祝福",
+     "speaker": "up",
+     "raw_text": "当你的主队被阿豆和葛米妮同时祝福的时候，那么你就是同时世界上最幸福的"
+    },
+    {
+     "text": "给那个hero有粉丝给hero点播了一首音乐啊，希望能够清空烦恼啊，然后停止你的胡思乱想，然后激活你的前额夜啊。",
+     "start_ms": 1591060,
+     "context": "Hero粉丝点播",
+     "speaker": "up",
+     "raw_text": "给那个hero有粉丝给hero点播了一首音乐啊，希望能够清空烦恼啊，然后停止你的胡思乱想，然后激活你的前额夜啊。"
+    },
+    {
+     "text": "可以把狼队的椅子换成这个这个电电电机椅嘛啊我尽量申请一下。充电之后可以加热满血的小东西。",
+     "start_ms": 1657530,
+     "context": "幽默提议",
+     "speaker": "up",
+     "raw_text": "可以把狼队的椅子换成这个这个电电电机椅嘛啊我尽量申请一下。充电之后可以加热满血的小东西。"
+    }
+   ]
+  },
+  {
+   "game_no": 2,
+   "page": 2,
+   "bp": {
+    "headline": "Hero放白起是致命失误",
+    "rating": 2,
+    "points": [
+     "狼队不该搬吕布应该ban白起",
+     "Hero放清清白起是重大失误",
+     "BP环节双方都有明显失误"
+    ],
+    "predictions": [
+     {
+      "text": "如果这把hero输了的话，那就hero锁定，直接去打卡位赛去了",
+      "start_ms": 1073020,
+      "verdict": "应验",
+      "note": "Hero最终输掉比赛",
+      "speaker": "up",
+      "raw_text": "如果这把hero输了的话，那就hero锁定，直接去打卡位赛去了"
+     }
+    ],
+    "risk": 3
+   },
+   "flow": {
+    "early": "前期双方BP阶段就出现明显失误，为比赛埋下隐患",
+    "mid": "中期团战频繁，Hero被团灭成为转折点",
+    "late": "后期狼队凭借白起优势拿下关键团战，最终获胜",
+    "turning_points": [
+     {
+      "desc": "Hero放白起是关键转折点",
+      "quote": null
+     },
+     {
+      "desc": "Hero被团灭是关键转折点",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "BP失误决定比赛走向",
+    "points": [
+     "狼队拿下这局将迎来最有希望和信心的状态",
+     "Hero状态不稳定，队伍一直在调整",
+     "BP环节的失误直接影响了比赛结果"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "抓住BP失误，拿下关键胜利",
+     "points": [
+      "狼队更喜欢主动进攻的combo打法",
+      "成功利用白起优势拿下关键团战",
+      "道崽的敖隐表现出色，单杀和团战输出好"
+     ],
+     "quotes": [
+      {
+       "text": "狼队如果直接接下来再拿一把的话，将迎来最有希望、最有信心的狼队",
+       "start_ms": 93830,
+       "speaker": "up",
+       "raw_text": "狼队如果直接接下来再拿一把的话，将迎来最有希望、最有信心的狼队"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "BP失误导致关键局失利",
+     "points": [
+      "Hero队伍一直在调整，状态不稳定",
+      "放白起是重大失误，直接导致劣势",
+      "团战处理不当，被团灭后无力回天"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "清清",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "白起发挥出色，成为关键先生",
+     "points": [
+      "白起操作和决策出色",
+      "保护线路，不让对面看龙",
+      "关键团战中发挥决定性作用"
+     ],
+     "highlight": "白起操作精准",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "道崽",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "敖隐表现出色，单杀团战俱佳",
+     "points": [
+      "敖隐单杀厉害",
+      "团战输出出色",
+      "在关键方向上发挥良好"
+     ],
+     "highlight": "单杀犀利",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "倒崽这把敖隐单杀是有点厉害，而且的话团战输出还可在方向上",
+       "start_ms": 1393090,
+       "speaker": "up",
+       "raw_text": "倒崽这把敖隐单杀是有点厉害，而且的话团战输出还可在方向上"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "Hero BP环节失误导致失利",
+    "main": [
+     {
+      "name": "Hero教练组",
+      "reason": "放清清白起是重大失误，直接导致劣势"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 3,
+   "bp": {
+    "headline": "Hero妙手杨戬朵莉娅",
+    "rating": 4,
+    "points": [
+     "狼队阵容团战不好救",
+     "Hero阵容有说法",
+     "杨戬朵莉娅是妙手"
+    ],
+    "predictions": [
+     {
+      "text": "生气的hero落后五千都赢了",
+      "start_ms": 1433220,
+      "verdict": "应验",
+      "note": "Hero3:2逆转获胜",
+      "speaker": "up",
+      "raw_text": "生气的hero落后五千都赢了"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "狼队节奏太快，十分钟一把",
+    "mid": "Hero落后五千经济团战依然五五开",
+    "late": "杨戬生猛，Hero一波团战逆转",
+    "turning_points": [
+     {
+      "desc": "杨戬裸大剑是关键",
+      "quote": {
+       "text": "我就说杨戬直接裸了一件大剑，直接裸了一个神器",
+       "start_ms": 842680,
+       "speaker": "up",
+       "raw_text": "我就说杨戬直接裸了一件大剑，直接裸了一个神器"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "绝境爆发，杨戬王朝",
+    "points": [
+     "Hero被逼入绝境后爆发",
+     "杨戬生猛进团双马无敌",
+     "狼队前期节奏太快",
+     "Hero阵容落后五千依然能打"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "差评",
+     "rating": 3,
+     "verdict": "前期节奏快但团战难救",
+     "points": [
+      "打Hero节奏太快",
+      "团战不好救",
+      "一波团战不输预测失误"
+     ],
+     "quotes": [
+      {
+       "text": "狼队狼队打这个hero感觉有点太快了",
+       "start_ms": 197760,
+       "speaker": "up",
+       "raw_text": "狼队狼队打这个hero感觉有点太快了"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "绝境爆发，杨戬王朝",
+     "points": [
+      "无压力状态",
+      "被逼入绝境后爆发",
+      "阵容落后五千依然能打"
+     ],
+     "quotes": [
+      {
+       "text": "这就是我对这套阵容的理解啊哇，杨杨戬王朝了",
+       "start_ms": 1187440,
+       "speaker": "up",
+       "raw_text": "这就是我对这套阵容的理解啊哇，杨杨戬王朝了"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "落尘",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "杨戬生猛，双马无敌",
+     "points": [
+      "杨戬是招牌英雄强度够",
+      "杨戬太生猛，进团双马无敌"
+     ],
+     "highlight": "杨戬裸大神装",
+     "lowlight": "无低谷",
+     "quotes": [
+      {
+       "text": "就是太隔壁杨戬太生猛了，进去了，双马杨戬无敌了",
+       "start_ms": 1201460,
+       "speaker": "up",
+       "raw_text": "就是太隔壁杨戬太生猛了，进去了，双马杨戬无敌了"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "团战难救，节奏过快",
+    "main": [
+     {
+      "name": "重庆狼队",
+      "reason": "团战不好救，节奏过快"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "这就是我对这套阵容的理解啊哇，杨杨戬王朝了",
+     "start_ms": 1187440,
+     "context": "阵容评价",
+     "speaker": "up",
+     "raw_text": "这就是我对这套阵容的理解啊哇，杨杨戬王朝了"
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "page": 4,
+   "bp": {
+    "headline": "盾山鲁班大师被ban",
+    "rating": 4,
+    "points": [
+     "盾山鲁班大师被ban掉",
+     "钟馗哪吒等英雄被重点考虑"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "开局四杠一也打输了，狼队开局不利",
+    "mid": "猴哥蓝被反掉是关键转折点",
+    "late": "狼队后期发力，最终3:2获胜",
+    "turning_points": [
+     {
+      "desc": "猴哥蓝被反掉",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "狼队艰难取胜",
+    "points": [
+     "狼队前三手全战力阵容",
+     "狼队胜率一般但支持者多",
+     "狼队输不起伤士气"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "中立偏好评",
+     "rating": 3,
+     "verdict": "艰难取胜，阵容暴力但胜率一般",
+     "points": [
+      "前三手全战力阵容可以暴力",
+      "输不起伤士气",
+      "最终3:2获胜"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "中立偏差评",
+     "rating": 2,
+     "verdict": "关键失误导致失利",
+     "points": [
+      "反掉猴哥蓝是转折点",
+      "开局四杠一也打输"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "清清",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关羽操作亮眼",
+     "points": [
+      "关羽操作多次使用四下别姬",
+      "关键时刻发挥稳定"
+     ],
+     "highlight": "关羽青青来了",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "紫幻",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "钟馗命中率低",
+     "points": [
+      "钟馗割不准",
+      "胜率不高"
+     ],
+     "highlight": "",
+     "lowlight": "钟馗割不准",
+     "quotes": [
+      {
+       "text": "钟馗感觉大家是不是会躲对面钩子的，还是咋了？钟馗割不准",
+       "start_ms": 820300,
+       "speaker": "up",
+       "raw_text": "钟馗感觉大家是不是会躲对面钩子的，还是咋了？钟馗割不准"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "关键失误导致失利",
+    "main": [
+     {
+      "name": "南通Hero久竞",
+      "reason": "反掉猴哥蓝和开局四杠一失利"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "我狼队粉丝给狼队选手们定制的音乐并恶性的",
+     "start_ms": 82570,
+     "context": "粉丝文化",
+     "speaker": "up",
+     "raw_text": "我狼队粉丝给狼队选手们定制的音乐并恶的性"
+    },
+    {
+     "text": "咱们 KPL 就是严格不穿西装，禁止场场，这就是咱们 KPL 的规矩矩啊",
+     "start_ms": 1515520,
+     "context": "规则调侃",
+     "speaker": "up",
+     "raw_text": "咱们 KPL 就是严格不穿西禁，禁止场场，这就是咱们 KPL 的规矩矩啊"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 4,
+   "headline": "狼队险胜，Hero绝境爆发",
+   "points": [
+    "狼队前两局压制力十足，Hero后三局状态回升",
+    "Hero第三局杨戬王朝展现韧性",
+    "狼队关键局把握能力更强",
+    "双方BP策略影响比赛走向"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "狼队压制力十足，Hero毫无反击能力"
+   },
+   {
+    "game_no": 2,
+    "one_line": "狼队抓住BP失误，Hero关键局失利"
+   },
+   {
+    "game_no": 3,
+    "one_line": "Hero绝境爆发，杨戬生猛逆转局势"
+   },
+   {
+    "game_no": 4,
+    "one_line": "狼队艰难取胜，Hero关键失误致败"
+   }
+  ],
+  "teams": [
+   {
+    "name": "重庆狼队",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "前中期压制力强，关键局把握能力出色",
+    "points": [
+     "前两局团战压制力十足，滚雪球能力强",
+     "第二局抓住Hero BP失误，奠定胜局",
+     "第四局关羽操作亮眼，艰难取胜"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "南通Hero久竞",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "前两局低迷，后两局展现韧性",
+    "points": [
+     "第一局缺乏反击能力，团战位置不佳",
+     "第三局被逼入绝境后爆发，杨戬表现生猛",
+     "第四局关键失误导致失利，反蓝失误是转折点"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "信",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "稳定发挥，细节操作出色",
+    "points": [
+     "第一局苏烈细节操作保住性命",
+     "整体发挥稳定，无明显低谷",
+     "团战贡献稳定，是狼队重要支撑点"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "清清",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "白起关羽双英雄表现亮眼",
+    "points": [
+     "第二局白起发挥出色，成为关键先生",
+     "第四局关羽操作多次使用四下别姬",
+     "关键时刻发挥稳定，是狼队核心"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "道崽",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "关键局输出出色，单杀能力突出",
+    "points": [
+     "第二局敖隐单杀厉害，团战输出出色",
+     "在关键方向上发挥良好",
+     "是狼队进攻端的重要火力点"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "落尘",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "绝境爆发，杨戬王朝",
+    "points": [
+     "第三局杨戬生猛进团，双马无敌",
+     "被逼入绝境后爆发，是Hero转折点",
+     "裸大神装，操作极具压迫感"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "玖熙",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "凯操作凶猛但影响有限",
+    "points": [
+     "第一局凯操作凶猛，团战贡献大",
+     "整体表现稳定但未能改变局势",
+     "是Hero进攻端的重要输出点"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "坦然",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "团战表现不佳，位置感欠缺",
+    "points": [
+     "第一局关羽团战表现不佳，被赵云击杀",
+     "整体位置感欠缺，难以发挥关羽优势",
+     "是Hero团战失利的关键点之一"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "紫幻",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "钟馗表现不稳定，关键时刻失误",
+    "points": [
+     "第四局钟馗割不准，胜率不高",
+     "整体表现起伏较大",
+     "关键时刻未能发挥应有作用"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "关键失误与BP策略影响",
+   "main": [
+    {
+     "name": "南通Hero久竞",
+     "reason": "第一局团战位置不佳，第二局BP失误，第四局关键失误"
+    },
+    {
+     "name": "重庆狼队",
+     "reason": "第三局团战处理不当，节奏过快"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

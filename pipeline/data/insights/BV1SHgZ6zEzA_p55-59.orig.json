@@ -1,0 +1,911 @@
+{
+ "bvid": "BV1SHgZ6zEzA",
+ "pages": [
+  55,
+  56,
+  57,
+  58,
+  59
+ ],
+ "caster": "奶盖",
+ "match_id": "2026072701",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 55,
+   "bp": {
+    "headline": "武则天选消耗，但BP不完整",
+    "rating": 3,
+    "points": [
+     "武则天选消耗英雄",
+     "BP分析不完整"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "RNG.M漂亮拿下一血，海月出节奏",
+    "mid": "RNG.M优势像陀螺一样转来转去",
+    "late": "EDG.M后期无力，RNG.M反转获胜",
+    "turning_points": [
+     {
+      "desc": "一血RNG.M漂亮",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "RNG.M优势逆转EDG.M",
+    "points": [
+     "RNG.M前期优势明显",
+     "EDG.M后期无力",
+     "花卷武则天表现一般"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "优势转陀螺，成功逆转",
+     "points": [
+      "前期拿到优势",
+      "像陀螺一样转来转去",
+      "成功反转局势"
+     ],
+     "quotes": [
+      {
+       "text": "拿到了比较优势站来转去的像不像陀螺？",
+       "start_ms": 733070,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "差评",
+     "rating": 3,
+     "verdict": "后期无力，被逆转",
+     "points": [
+      "花卷武则天往上抓帮助对方",
+      "后期表现一般"
+     ],
+     "quotes": [
+      {
+       "text": "我看到金毛主要是他往上抓的那个帮助对方打开",
+       "start_ms": 710760,
+       "speaker": "up"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "雨空",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "海月出节奏，表现亮眼",
+     "points": [
+      "海月出节奏",
+      "一血有贡献"
+     ],
+     "highlight": "海月出节奏",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "我就知道这个海月会出节奏啊",
+       "start_ms": 545300,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "花卷",
+     "sentiment": "差评",
+     "rating": 3,
+     "verdict": "武则天表现一般，帮助对方打开",
+     "points": [
+      "武则天往上抓帮助对方打开",
+      "舍弃售后"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "帮助对方打开",
+     "quotes": [
+      {
+       "text": "我看到金毛主要是他往上抓的那个帮助对方打开",
+       "start_ms": 710760,
+       "speaker": "up"
+      },
+      {
+       "text": "武则天买鸡哥就是舍弃售后",
+       "start_ms": 955720,
+       "speaker": "up"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "流星",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "表现一般",
+     "points": [
+      "话不恐怖，表现一般"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "话不恐怖",
+     "quotes": [
+      {
+       "text": "这把流星话不音画不恐怖",
+       "start_ms": 1235640,
+       "speaker": "up"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "EDG.M后期无力",
+    "main": [
+     {
+      "name": "花卷",
+      "reason": "武则天往上抓帮助对方打开"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 56,
+   "bp": {
+    "headline": "BP策略影响比赛走向",
+    "rating": 3,
+    "points": [
+     "狼队伤害占比高达32.6%",
+     "航航镜操作秀但不敢打",
+     "风箫支援能力出色"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "狼队前期给EDG.M造成压力，让对手感觉虚",
+    "mid": "比赛出现反转，航航的镜操作亮眼",
+    "late": "EDG.M最终以4:2战胜RNG.M，狼队位置危险",
+    "turning_points": [
+     {
+      "desc": "航航镜操作秀",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "EDG.M险胜RNG.M",
+    "points": [
+     "狼队卡位赛状态有回升",
+     "航航镜操作亮眼但不敢打",
+     "EDG.M支援能力出色"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "团队配合默契，支援出色",
+     "points": [
+      "风箫支援能力钻分",
+      "团队伤害占比高",
+      "关键团战处理得当"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "顺风局处理不当，位置危险",
+     "points": [
+      "航航镜操作秀但不敢打",
+      "伤害占比高但不敢操作",
+      "关键团战失误"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "航航",
+     "sentiment": "复杂",
+     "rating": 3,
+     "verdict": "操作亮眼但关键时刻不敢打",
+     "points": [
+      "镜操作秀",
+      "关键时刻不敢操作",
+      "伤害占比高"
+     ],
+     "highlight": "镜操作秀",
+     "lowlight": "关键时刻不敢打",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "风箫",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "支援能力出色",
+     "points": [
+      "支援能力钻分",
+      "团队贡献大"
+     ],
+     "highlight": "支援钻分",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "元镜现在回到中国的支援能力也非常钻分了",
+       "start_ms": 1316990,
+       "speaker": "up",
+       "raw_text": "元风箫现在回到中国的支援能力也非常钻分了"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "关键团战处理不当",
+    "main": [
+     {
+      "name": "分销",
+      "reason": "伤害占比高但不敢操作"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "狼队的那个位置有点危险啊，项羽队友很重要",
+     "start_ms": 1388230,
+     "context": "位置评价",
+     "speaker": "up",
+     "raw_text": "狼队的那个位置有点危险啊，项羽队友很重要"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 57,
+   "bp": {
+    "headline": "BP无明显优劣，双方各有特色",
+    "rating": 3,
+    "points": [
+     "EDGM进攻火力强烈",
+     "RNGM需要发育时间",
+     "花卷沈梦溪消耗量大",
+     "极光发育需三件套"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "EDGM拿到第一滴血，开局占优",
+    "mid": "双方节奏平稳，RNGM发育中",
+    "late": "EDGM进攻决心强烈，最终获胜",
+    "turning_points": [
+     {
+      "desc": "EDGM拿到第一滴血",
+      "quote": {
+       "text": "EDGM 拿了一下第一滴血",
+       "start_ms": 915970,
+       "speaker": "up",
+       "raw_text": "EDGM 拿了一下第一滴血"
+      }
+     },
+     {
+      "desc": "EDGM掉少司缘",
+      "quote": {
+       "text": "EDGM 掉了少司缘",
+       "start_ms": 919110,
+       "speaker": "up",
+       "raw_text": "EDGM 掉了少资缘"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "比赛平淡，EDG险胜",
+    "points": [
+     "解说预测RNG.M会胜但EDG.M逆袭",
+     "比赛节奏偏无聊",
+     "解说胜率预测全错"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "中立偏好评",
+     "rating": 4,
+     "verdict": "进攻决心强，险胜对手",
+     "points": [
+      "进攻火力强烈",
+      "进攻决心体现强烈",
+      "成功拿下比赛"
+     ],
+     "quotes": [
+      {
+       "text": "感觉 EDGM 辛娜娜进攻的火力性是比较强烈的",
+       "start_ms": 997930,
+       "speaker": "up",
+       "raw_text": "感觉 EDGM 辛拉娜进攻的火力性是比较强烈的"
+      },
+      {
+       "text": "他们在过过去去打对面红区，把这都打开，决心也体现的非常强烈",
+       "start_ms": 1305270,
+       "speaker": "up",
+       "raw_text": "他们在过过去去打对面红区，把这都打开，决心也体现的非常强烈"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "中立偏差评",
+     "rating": 3,
+     "verdict": "发育不足，错失良机",
+     "points": [
+      "极光发育需要时间",
+      "前期节奏一般",
+      "未能把握优势"
+     ],
+     "quotes": [
+      {
+       "text": "GM 他们首先就是极光的发育啊，相对是需要三件套的一个时间的",
+       "start_ms": 521440,
+       "speaker": "up",
+       "raw_text": "GM 他们首先就是极光的发育啊，相对是需要三件套的一个时间的"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "花卷",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "沈梦溪消耗量可观",
+     "points": [
+      "沈梦溪消耗量很可观",
+      "对团队贡献大"
+     ],
+     "highlight": "沈梦溪输出爆炸",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "你看到花卷沈梦溪的那个消耗量是很可观的",
+       "start_ms": 973400,
+       "speaker": "up",
+       "raw_text": "你看到花卷沈梦溪的那个消耗量是很可观的"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "流星",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "找位打法略显无聊",
+     "points": [
+      "找对面站位打法无聊",
+      "只能帮忙或拆火"
+     ],
+     "highlight": "团队贡献者",
+     "lowlight": "打法略显无聊",
+     "quotes": [
+      {
+       "text": "两个流星的二六韩一带是找对面的站位打的确实有点无聊",
+       "start_ms": 1233840,
+       "speaker": "up",
+       "raw_text": "两个流星的二六韩一带是找对面的站位打的确实有点无聊"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "赵云",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "经济全场第一",
+     "points": [
+      "经济全场领先",
+      "发育出色"
+     ],
+     "highlight": "经济全场第一",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "RNG.M发育不足错失良机",
+    "main": [
+     {
+      "name": "极光",
+      "reason": "发育需要三件套时间过长"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "机械革命笔记本连续推换三次，问题是机械革命客服受过废物啊",
+     "start_ms": 450510,
+     "context": "吐槽",
+     "speaker": "up",
+     "raw_text": "机械革命笔记本连续推换三次，问题是机械革命客服受过废物啊"
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "page": 58,
+   "bp": {
+    "headline": "哪吒打野优于边路",
+    "rating": 3,
+    "points": [
+     "对抗路哪吒不行",
+     "打野哪吒更好",
+     "边路哪吒已被证明失败"
+    ],
+    "predictions": [
+     {
+      "text": "边路哪吒不行",
+      "start_ms": 920530,
+      "verdict": "应验",
+      "note": "哪吒未选边路",
+      "speaker": "up",
+      "raw_text": "边路哪吒不行"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "一血胜率百分百，RNG.M开局强势",
+    "mid": "RNG.M被一换四，局势转折",
+    "late": "EDG.M最终胜出，系列赛4:2",
+    "turning_points": [
+     {
+      "desc": "RNG.M被一换四",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "RNG.M有实力但关键团失利",
+    "points": [
+     "解说看好RNG.M但一血胜率高",
+     "关键团战决定胜负",
+     "比赛结果与预测不符"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "上海RNG.M",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "开局强势但关键团失利",
+     "points": [
+      "一血胜率高",
+      "关键团被一换四",
+      "解说看好但未获胜"
+     ],
+     "quotes": [
+      {
+       "text": "我先给我这把就看好 RNG 了，但我一血胜率没有我现在一血胜率百分百打的很啊",
+       "start_ms": 759470,
+       "speaker": "up",
+       "raw_text": "我先给我这把就看好 RNG 了，但我一血胜率没有我现在一血胜率百分百打的很啊"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "上海EDG.M",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "关键团战把握机会获胜",
+     "points": [
+      "系列赛最终胜出",
+      "关键团战表现好",
+      "预测未应验"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [],
+   "blame": {
+    "headline": "关键团战失利",
+    "main": [
+     {
+      "name": "RNG.M团队",
+      "reason": "关键团被一换四，导致局势逆转"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "我我我要始终是站在人民的一方，因为我也是人民",
+     "start_ms": 876170,
+     "context": "BP阶段",
+     "speaker": "up",
+     "raw_text": "我我我要始终是站在人民的一方，因为我也是人民"
+    },
+    {
+     "text": "我是无产阶级的背叛者",
+     "start_ms": 808590,
+     "context": "BP阶段",
+     "speaker": "up",
+     "raw_text": "我是无产阶级的背叛者"
+    }
+   ]
+  },
+  {
+   "game_no": 5,
+   "page": 59,
+   "bp": {
+    "headline": "EDG针对性ban盾山",
+    "rating": 4,
+    "points": [
+     "EDG教练思路明确，ban掉盾山针对对手强势英雄",
+     "RNGM阵容前期无明显优势",
+     "EDG阵容前期强度高，线权控制力强"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "EDGM前期强度高，三路线权在手，资源控制率更高",
+    "mid": "RNGM只能保证公孙离发育优先级，整体被动",
+    "late": "EDGM团战依赖司空震，最后一波公孙离被拉下致命",
+    "turning_points": [
+     {
+      "desc": "一血发生在EDGM",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "EDG战术执行到位",
+    "points": [
+     "前期线权控制力强",
+     "团战关键决策出色",
+     "选手个人发挥亮眼"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "上海EDG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "前期压制力强，团战执行力出色",
+     "points": [
+      "前期三路线权控制力强",
+      "团战关键决策出色",
+      "选手个人发挥亮眼"
+     ],
+     "quotes": [
+      {
+       "text": "我感觉他们团战现在非常需要的是刘星的司空震，他是一个闷声发大财的人",
+       "start_ms": 1228870,
+       "speaker": "up",
+       "raw_text": "我感觉他们团战现在非常需要的是刘星的司空震，他是一个闷声发大财的人"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期被动，关键团战失误",
+     "points": [
+      "前期无明显优势，只能保证公孙离发育",
+      "关键团战决策失误",
+      "细节处理不到位"
+     ],
+     "quotes": [
+      {
+       "text": "所以前期基本上RNGM他们只能够保证公孙离的发育优先级最高",
+       "start_ms": 556930,
+       "speaker": "up",
+       "raw_text": "所以前期基本上RNGM他们只能够保证公孙离的发育优先级最高"
+      },
+      {
+       "text": "就最后一波公孙离被拉下来，确实是太致命",
+       "start_ms": 1941580,
+       "speaker": "up",
+       "raw_text": "就最后一波公孙离被拉下来，确实是太致命"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "夏凌",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "猪八戒发挥出色，高地团勾得好",
+     "points": [
+      "猪八戒高地团勾得好，卡住对方赵云",
+      "关键团战贡献突出"
+     ],
+     "highlight": "猪八戒高地团勾得好",
+     "lowlight": "无明显低谷",
+     "quotes": [
+      {
+       "text": "猪八戒就夏凌的一个出色的发挥，就在整个的对方上面发现这赵云被猪八戒卡的老难受",
+       "start_ms": 1710310,
+       "speaker": "up",
+       "raw_text": "猪八戒就夏凌的一个出色的发挥，就在整个的对方上面发现这赵云被猪八戒卡的老难受"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "壶神",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "哪吒细节处理不到位",
+     "points": [
+      "哪吒局小细节没做好",
+      "表现可惜"
+     ],
+     "highlight": "无明显高光",
+     "lowlight": "细节处理不到位",
+     "quotes": [
+      {
+       "text": "哪吒那一局其实对于壶神来讲挺可惜的啊，对小细节很多都没做好",
+       "start_ms": 1883380,
+       "speaker": "up",
+       "raw_text": "哪吒那一局其实对于壶神来讲挺可惜的啊，对小细节很多都没做好"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "流星",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "司空震发挥出色",
+     "points": [
+      "司空震玩得非常好",
+      "团战贡献突出"
+     ],
+     "highlight": "司空震发挥出色",
+     "lowlight": "无明显低谷",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "关键团战决策失误",
+    "main": [
+     {
+      "name": "RNGM",
+      "reason": "最后一波公孙离被拉下导致致命"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "前提是我没有见识到光明了，他就是见识到外面的花花世界了，他忍受不了家里的光欢家里的无趣和乏味了",
+     "start_ms": 1809100,
+     "context": "哲学思考",
+     "speaker": "up",
+     "raw_text": "前提是我没有见识到光明了，他就是见识到外面的花花世界了，他忍受不了家里的光欢家里的无趣和乏味了"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "中立",
+   "rating": 3,
+   "headline": "EDG.M韧性逆转RNG.M",
+   "points": [
+    "EDG.M关键局表现更胜一筹",
+    "RNG.M前期优势无法持续",
+    "双方战术执行各有千秋"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "RNG.M前期优势明显，EDG.M后期无力"
+   },
+   {
+    "game_no": 2,
+    "one_line": "EDG.M支援出色，航航镜操作亮眼但不敢打"
+   },
+   {
+    "game_no": 3,
+    "one_line": "比赛平淡，EDG.M进攻决心强险胜"
+   },
+   {
+    "game_no": 4,
+    "one_line": "RNG.M开局强势但关键团失利"
+   },
+   {
+    "game_no": 5,
+    "one_line": "EDG.M前期压制力强，团战执行力出色"
+   }
+  ],
+  "teams": [
+   {
+    "name": "上海EDG.M",
+    "sentiment": "中立偏好评",
+    "rating": 4,
+    "verdict": "关键局发挥出色，韧性十足",
+    "points": [
+     "前期线权控制力逐步提升",
+     "关键团战把握机会能力突出",
+     "团队配合默契度不断提高"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "上海RNG.M",
+    "sentiment": "中立偏差评",
+    "rating": 3,
+    "verdict": "前期优势难持续，关键团战失误",
+    "points": [
+     "前期优势无法转化为胜势",
+     "关键团战决策有待提高",
+     "选手个人发挥不稳定"
+    ],
+    "risk": 3
+   }
+  ],
+  "players": [
+   {
+    "name": "雨空",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "海月出节奏，整场表现稳定",
+    "points": [
+     "首局海月出节奏亮眼",
+     "后续局保持稳定发挥",
+     "无明显低谷期"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "花卷",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "起伏较大，后期回暖",
+    "points": [
+     "首局武则天表现一般",
+     "第三局沈梦溪输出爆炸",
+     "整体贡献逐步提升"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "极光",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "发育需要时间，表现一般",
+    "points": [
+     "发育需要三件套时间",
+     "前期节奏一般",
+     "未能把握优势"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "壶神",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "细节处理有待提高",
+    "points": [
+     "哪吒细节处理不到位",
+     "表现可惜",
+     "关键局未能发挥"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "流星",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "后期爆发，团战贡献突出",
+    "points": [
+     "前期表现一般",
+     "后期司空震发挥出色",
+     "关键团战贡献突出"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "夏凌",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "猪八戒发挥出色，关键局亮眼",
+    "points": [
+     "猪八戒高地团勾得好",
+     "卡住对方赵云",
+     "关键团战贡献突出"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "风箫",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "支援能力出色，团队贡献大",
+    "points": [
+     "支援能力钻分",
+     "团队贡献大",
+     "关键局表现稳定"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "航航",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "操作亮眼但关键时刻不敢打",
+    "points": [
+     "镜操作秀",
+     "关键时刻不敢操作",
+     "伤害占比高"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "关键团战处理不当",
+   "main": [
+    {
+     "name": "RNG.M",
+     "reason": "关键团战决策失误，优势无法转化为胜势"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

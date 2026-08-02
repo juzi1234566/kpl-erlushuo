@@ -1,0 +1,245 @@
+{
+ "bvid": "BV1qogD6YEjr",
+ "pages": [
+  40,
+  41,
+  42
+ ],
+ "caster": "时间",
+ "match_id": "2026072302",
+ "games": [
+  {
+   "game_no": 2,
+   "page": 41,
+   "bp": {
+    "headline": "DRG阵容笨重难应对暗信牵制",
+    "rating": 3,
+    "points": [
+     "DRG一抢海月压力大，建议选张飞提供开团",
+     "DRG阵容笨重怕暗信带边牵制",
+     "DYG敖隐曹操全是上限，容错率高",
+     "DYG中野辅不赖，双边容错率高"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "DYG阵容优势明显，一血概率大",
+    "mid": "双方中期团战频繁，DYG操作失误增多",
+    "late": "DYG尝试偷家改变局势但未成功",
+    "turning_points": [
+     {
+      "desc": "张飞未交闪错失一血机会",
+      "quote": null
+     },
+     {
+      "desc": "DYG偷家战术成功改变局势",
+      "quote": {
+       "text": "深圳这还有偷城这种玩法啊，还有偷城这一手呢",
+       "start_ms": 1257700,
+       "speaker": "up",
+       "raw_text": "深圳这还有投城这种玩法啊，还有投城这一手呢"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "DYG操作失误葬送优势",
+    "points": [
+     "DYG阵容容错率高但团队协作差",
+     "关键团战决策失误导致失利",
+     "海月操作失误葬送前期优势"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "深圳DYG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容优势但操作失误葬送好局",
+     "points": [
+      "中野辅不赖，双边容错率高",
+      "关键团战决策失误导致失利",
+      "团队协作差，操作频频失误"
+     ],
+     "quotes": [
+      {
+       "text": "DYG 木团其实容错率 DYG 是高很多的",
+       "start_ms": 800180,
+       "speaker": "up",
+       "raw_text": "DYG 木团其实容错率 DYG 是高很多的"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "佛山DRG",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容笨重但稳扎稳打获胜",
+     "points": [
+      "阵容虽笨重但应对得当",
+      "抓住DYG失误扩大优势",
+      "团队协作默契"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "向鱼",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "海月操作失误葬送前期优势",
+     "points": [
+      "前期海月操作亮眼",
+      "关键团战未交闪现导致死亡",
+      "失误频繁影响团队节奏"
+     ],
+     "highlight": "海月前期压制力强",
+     "lowlight": "关键团战未交闪现",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "方羽",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "杨戬操作频频失误影响战局",
+     "points": [
+      "杨戬多次二技能未命中",
+      "团战表现不佳",
+      "操作失误导致团队陷入被动"
+     ],
+     "highlight": "团战尝试切入",
+     "lowlight": "二技能频频空放",
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "关键决策失误葬送优势",
+    "main": [
+     {
+      "name": "向鱼",
+      "reason": "关键团战未交闪现导致死亡"
+     },
+     {
+      "name": "方羽",
+      "reason": "杨戬二技能多次未命中"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "有教练明天赛前一定要跟中单说啊，我不拿海月，你放心",
+     "start_ms": 752890,
+     "context": "海月表现评价",
+     "speaker": "up",
+     "raw_text": "有教练明天赛前一定要跟中单说啊，我不拿海月，你放心"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "差评",
+   "rating": 2,
+   "headline": "DYG全面溃败，DRG碾压夺冠",
+   "points": [
+    "DYG阵容优势但操作失误频发",
+    "团队协作差，关键决策失误致命",
+    "DRG稳扎稳打抓住对手失误扩大优势"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "DRG凭借稳定运营战胜DYG"
+   },
+   {
+    "game_no": 2,
+    "one_line": "DYG操作失误葬送优势，DRG稳扎稳打获胜"
+   },
+   {
+    "game_no": 3,
+    "one_line": "DRG持续压制，DYG无力回天"
+   }
+  ],
+  "teams": [
+   {
+    "name": "深圳DYG",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "阵容优势但操作失误葬送好局",
+    "points": [
+     "中野辅不赖，双边容错率高",
+     "关键团战决策失误导致失利",
+     "团队协作差，操作频频失误"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "佛山DRG",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "阵容虽笨重但稳扎稳打获胜",
+    "points": [
+     "阵容虽笨重但应对得当",
+     "抓住DYG失误扩大优势",
+     "团队协作默契"
+    ],
+    "risk": 2
+   }
+  ],
+  "players": [
+   {
+    "name": "向鱼",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "海月操作失误葬送前期优势",
+    "points": [
+     "前期海月操作亮眼",
+     "关键团战未交闪现导致死亡",
+     "失误频繁影响团队节奏"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "方羽",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "杨戬操作频频失误影响战局",
+    "points": [
+     "杨戬多次二技能未命中",
+     "团战表现不佳",
+     "操作失误导致团队陷入被动"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "关键决策失误葬送优势",
+   "main": [
+    {
+     "name": "向鱼",
+     "reason": "关键团战未交闪现导致死亡"
+    },
+    {
+     "name": "方羽",
+     "reason": "杨戬二技能多次未命中"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

@@ -63,7 +63,24 @@ def run_step(args: list[str]) -> bool:
     return proc.returncode == 0
 
 
-def make_featured(match_id: str, caster: str, bvid: str, pages: list[int]) -> None:
+def ensure_transcripts(bvid: str, pages: list[int]) -> bool:
+    """确保这几个分P的转写就位（赛评管线的输入）。已有的会自动跳过。"""
+    missing = [
+        p for p in pages
+        if not (ROOT / "data" / "transcripts" / f"{bvid}_p{p}-{p}.json").exists()
+    ]
+    if not missing:
+        return True
+    log(f"  需转写 {len(missing)} 局：P{missing}")
+    ok = run_step(
+        ["scripts.transcribe_collection", "--bvid", bvid, "--pages", ",".join(map(str, missing))]
+    )
+    return ok and all(
+        (ROOT / "data" / "transcripts" / f"{bvid}_p{p}-{p}.json").exists() for p in pages
+    )
+
+
+def make_featured(match_id: str, caster: str, bvid: str, pages: list[int]) -> bool:
     """生成并上传主笔赛评。失败不影响主流程——赛评没出，页面会回落到「整理中」。"""
     ok = run_step(
         [
@@ -79,6 +96,7 @@ def make_featured(match_id: str, caster: str, bvid: str, pages: list[int]) -> No
         log(f"📝 主笔赛评已出：{match_id} · {caster}")
     else:
         log(f"⚠️ 主笔赛评生成失败：{match_id} · {caster}")
+    return ok
 
 
 def backfill_game_stats(matches: list[dict], limit: int = 5) -> None:
@@ -183,28 +201,23 @@ def main() -> None:
                     for caster in ordered:
                         matches, matches_at = refresh_matches_if_stale(matches, matches_at)
                         pages = groups[caster][:max_games]
-                        ok = run_step(
-                            [
-                                "scripts.analyze_collection",
-                                "--bvid", bvid,
-                                "--pages", ",".join(map(str, pages)),
-                                "--caster", caster,
-                                "--up-name", cfg.get("collection_up_name") or "",
-                                "--mid", str(mid),
-                                "--match-id", g.match_id,
-                            ]
-                        )
-                        if ok:
-                            ok_count += 1
-                            done_casters.append(caster)
-                            save_state(state)
-                            # 每位主播完成就上云一次，用户尽早看到内容
-                            run_step(["scripts.review_insights", "--all"])
-                            run_step(["scripts.aggregate_match", "--match-id", g.match_id])
-                            run_step(["scripts.ingest_insights", "--match-id", g.match_id])
-                            # 主笔跑完立刻出赛评——这是前台的主角，不能等整场跑完
-                            if caster == FEATURED_CASTER:
-                                make_featured(g.match_id, caster, bvid, pages)
+
+                        # 前台只展示主笔赛评，所以主笔直接走赛评管线：
+                        # 下载音频 → 转写 → 提取思路流 → 逐局复盘 → 总评。
+                        # 旧的多解说分析（analyze_collection 那套 300 次调用）不再需要，
+                        # 它产出的碎片化观点前台已经不展示了。
+                        if caster == FEATURED_CASTER:
+                            if not ensure_transcripts(bvid, pages):
+                                log(f"  {caster} 转写失败，跳过")
+                                continue
+                            if make_featured(g.match_id, caster, bvid, pages):
+                                ok_count += 1
+                                done_casters.append(caster)
+                                save_state(state)
+                            continue
+
+                        # 非主笔：当前不处理（保留分支以便日后启用备选主笔）
+                        log(f"  跳过 {caster}（前台只出主笔赛评）")
 
                     if ok_count > 0:
                         state["processed_bvids"].append(bvid)

@@ -1,0 +1,382 @@
+{
+ "bvid": "BV1dC3j6TEZx",
+ "pages": [
+  13,
+  14,
+  15
+ ],
+ "caster": "北笙",
+ "match_id": "2026072601",
+ "games": [
+  {
+   "game_no": 2,
+   "page": 14,
+   "bp": {
+    "headline": "WST配合eStarBP谜题",
+    "rating": 2,
+    "points": [
+     "WST未ban元流之子，阵容缺乏前排控制",
+     "eStarPro教练组BP像在玩猜谜",
+     "WST阵容偏后期发育，成型后拉扯能力强",
+     "eStarPro使用四保一射合加强开团变种"
+    ],
+    "predictions": [],
+    "risk": 3
+   },
+   "flow": {
+    "early": "WST阵容前期弱势，需要发育时间",
+    "mid": "WST集全队之力杀沈梦溪但技能交完无后续",
+    "late": "WST后期拉扯能力极强，大司命成为eStar短板",
+    "turning_points": [
+     {
+      "desc": "WST集全队之力杀沈梦溪但技能交完",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "WST后期阵容碾压eStar",
+    "points": [
+     "WST依靠马超和大司命机动性打拉扯",
+     "eStarPro教练组BP谜题被WST配合解答",
+     "大司命成为eStar阵容短板无法处理"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "后期阵容拉扯能力极强",
+     "points": [
+      "阵容偏后期发育，成型后拉扯能力强",
+      "马超和大司命利用机动性打拉扯",
+      "全队配合集火关键目标"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "BP谜题无法解答",
+     "points": [
+      "教练组BP像在跟观众玩猜谜",
+      "阵容缺乏处理大司命的能力",
+      "四保一射合加强开团变种效果不佳"
+     ],
+     "quotes": [
+      {
+       "text": "e星大的教练组像是在跟观众玩猜谜，谜面是我们这把要怎么输",
+       "start_ms": 1642330,
+       "speaker": "up",
+       "raw_text": "e斯大的教练组像是在跟观众玩猜谜，谜面是我们这把要怎么输"
+      }
+     ],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "安澜",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "马超表现有实力",
+     "points": [
+      "马超找到赤甲，对WST造成很大压力",
+      "操作展示出高水平"
+     ],
+     "highlight": "马超找到赤甲",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "马超以后找到了这只赤甲安澜的马超看着很有实力啊",
+       "start_ms": 752290,
+       "speaker": "up",
+       "raw_text": "马超以后找到了这只赤甲安澜的马超看着很有实力啊"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "百炼",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "大司命成为eStar短板",
+     "points": [
+      "大司命被eStarPro处理不了",
+      "成为eStar阵容的短板"
+     ],
+     "highlight": "大司命无法被处理",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "BP决策失误",
+    "main": [
+     {
+      "name": "WST教练组",
+      "reason": "未ban元流之子，阵容缺乏前排控制"
+     },
+     {
+      "name": "eStarPro教练组",
+      "reason": "BP谜题无法解答，阵容缺乏处理大司命能力"
+     }
+    ],
+    "risk": 4
+   },
+   "golden_quotes": [
+    {
+     "text": "e星大的教练组像是在跟观众玩猜谜，谜面是我们这把要怎么输",
+     "start_ms": 1642330,
+     "context": "BP评价",
+     "speaker": "up",
+     "raw_text": "e斯大的教练组像是在跟观众玩猜谜，谜面是我们这把要怎么输"
+    },
+    {
+     "text": "而WST非常配合的给出了标准答案",
+     "start_ms": 1649050,
+     "context": "BP评价",
+     "speaker": "up",
+     "raw_text": "而WST非常配合的给出了标准答案"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 15,
+   "bp": {
+    "headline": "WST BP博弈完胜",
+    "rating": 5,
+    "points": [
+     "WST放敖隐鲁班大师藏马超虞姬",
+     "eStar阵容缺稳定控制和爆发",
+     "WST第五手阿古朵克制eStar",
+     "eStar阵容强势期被无限延后"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "WST利用阵容优势进行拉扯，eStar难以找到输出环境",
+    "mid": "eStar阵容强势期被无限延后，需要完美配合才能打出效果",
+    "late": "11分钟结束战斗，WST'哪吒闹海'，eStar推不了一座塔",
+    "turning_points": [
+     {
+      "desc": "WST拉扯成功，eStar曹操被赵云收掉",
+      "quote": null
+     }
+    ],
+    "risk": 2
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "WST掌控全局，eStar溃败",
+    "points": [
+     "WST摆出铁桶阵，eStar难以突破",
+     "eStar展示冠军底蕴的另一面",
+     "WST把命运掌握在自己手中"
+    ],
+    "risk": 3
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "BP博弈完胜，团队配合默契",
+     "points": [
+      "阵容摆出铁桶阵，你打不进来我能拉死你",
+      "沈梦溪poke、张飞坦度、马超带线完美配合",
+      "团队团结，把命运掌握在自己手中"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容缺陷明显，缺乏稳定控制",
+     "points": [
+      "阵容既没有稳定控制衔接，又没有足够爆发",
+      "强势期被无限延后，需要完美配合才能打出效果",
+      "用一场溃败展示冠军底蕴的另一面"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "Fly",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "曹操发挥一般，难以带动局势",
+     "points": [
+      "特别喜欢用曹操网球皮肤，威慑力强",
+      "被赵云收掉，正面打赵云拿到大刀"
+     ],
+     "highlight": "曹操皮肤威慑力强",
+     "lowlight": "被赵云收掉",
+     "quotes": [
+      {
+       "text": "我发现 fly 特别喜欢用曹操这个坦克皮肤萨很娜压力嗯，威慑力很就原坦不怕被",
+       "start_ms": 784630,
+       "speaker": "up",
+       "raw_text": "我发现 fly 特别喜欢用曹操这个网球皮肤萨很娜压力嗯，威慑力很就原坦不怕被"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "亮宇",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "成长明显，但发挥受限",
+     "points": [
+      "这段记忆成长了很多",
+      "阵容操作不起来，输出环境太难找"
+     ],
+     "highlight": "成长明显",
+     "lowlight": "输出环境难找",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容缺陷导致难以发挥",
+    "main": [
+     {
+      "name": "eStar阵容",
+      "reason": "缺乏稳定控制和足够爆发，操作难度大"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "WST全面压制，eStar溃败",
+   "points": [
+    "WST两局不同战术完胜eStar",
+    "eStarBP决策失误导致阵容缺陷",
+    "WST团队配合默契，掌控全场节奏"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "WST后期阵容碾压，eStarBP谜题无法解答"
+   },
+   {
+    "game_no": 2,
+    "one_line": "WST铁桶阵完美配合，eStar阵容缺陷全面暴露"
+   }
+  ],
+  "teams": [
+   {
+    "name": "WST",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "战术多变，团队配合完美",
+    "points": [
+     "第一局后期拉扯能力极强",
+     "第二局铁桶阵难以突破",
+     "两局BP博弈完胜，掌控全场节奏"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "武汉eStarPro",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "BP决策失误，阵容缺陷明显",
+    "points": [
+     "第一局BP像在跟观众玩猜谜",
+     "第二局缺乏稳定控制和足够爆发",
+     "两局都未能找到有效应对策略"
+    ],
+    "risk": 4
+   }
+  ],
+  "players": [
+   {
+    "name": "安澜",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "马超表现稳定，操作出色",
+    "points": [
+     "第一局马超找到赤甲，对WST造成很大压力",
+     "操作展示出高水平，成为WST关键输出点"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "百炼",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "大司命成为eStar噩梦",
+    "points": [
+     "第一局大司命被eStarPro处理不了",
+     "成为eStar阵容的明显短板",
+     "两局都展现出英雄压制力"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "Fly",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "发挥一般，难以带动局势",
+    "points": [
+     "第一局曹操发挥一般，难以带动局势",
+     "被赵云收掉，正面打赵云拿到大刀",
+     "两局都未能找到有效突破口"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "亮宇",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "成长明显但发挥受限",
+    "points": [
+     "记忆成长了很多，个人能力提升",
+     "阵容操作不起来，输出环境太难找",
+     "两局都受到阵容限制未能发挥"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "BP决策失误导致阵容缺陷",
+   "main": [
+    {
+     "name": "eStarPro教练组",
+     "reason": "BP谜题无法解答，阵容缺乏处理关键英雄能力"
+    },
+    {
+     "name": "eStarPro整体",
+     "reason": "阵容缺陷明显，缺乏稳定控制和足够爆发"
+    }
+   ],
+   "risk": 4
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

@@ -1,0 +1,744 @@
+{
+ "bvid": "BV1Pxg96HEZJ",
+ "pages": [
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "caster": "时间",
+ "match_id": "2026072603",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 6,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 7,
+   "bp": {
+    "headline": "狼队双班控制足，Hero癞子中设计",
+    "rating": 4,
+    "points": [
+     "狼队搬猿辅，放鲁班大师，继续双班",
+     "Hero想选姜子牙癞子中，过前排",
+     "狼队中野辅控制足，进攻性强",
+     "狼队容错高，有太乙和龙",
+     "Hero控制稍差，进攻强度高"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "Hero前期频繁抓白起，狼队清清学一技能闪现二拿一血",
+    "mid": "白起成血包，Hero持续集火但打不死，狼队拉开经济差",
+    "late": "Hero不敢开团，狼队抓住机会团灭Hero拿下胜利",
+    "turning_points": [
+     {
+      "desc": "清清学一技能闪现二拿青青一血",
+      "quote": null
+     },
+     {
+      "desc": "白起成血包，Hero集火但打不死",
+      "quote": null
+     },
+     {
+      "desc": "Hero不敢跟狂铁开团，错失机会",
+      "quote": {
+       "text": "狂铁这一棒子敲两个挺关键的呀。你咋不跟呢？",
+       "start_ms": 1011510,
+       "speaker": "up",
+       "raw_text": "狂铁这一棒子敲两个挺关键的呀。你咋不跟呢？"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "狼队容错高，Hero不敢开团",
+    "points": [
+     "狼队中野辅控制足，容错高有优势",
+     "Hero前期频繁抓白起但效果不佳",
+     "Hero不敢跟团，错失关键机会",
+     "狼队抓住机会团灭Hero拿下胜利"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "容错高抓住机会，团战执行力强",
+     "points": [
+      "中野辅控制足，进攻性强",
+      "容错高有心理优势",
+      "团战执行力强，抓住关键机会",
+      "清清学一技能闪现二拿一血"
+     ],
+     "quotes": [
+      {
+       "text": "狼队中野辅这么这么霸道，hero中野辅也不赖",
+       "start_ms": 466280,
+       "speaker": "up",
+       "raw_text": "狼队中野辅这么这么霸道，hero中野辅也不赖"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "不敢开团，错失关键机会",
+     "points": [
+      "中野辅进攻强度高但控制不足",
+      "前期频繁抓白起但效果不佳",
+      "不敢跟团，错失关键机会",
+      "Silver开大不点人，为了不死"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "清清",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "学一技能闪现二拿一血，关键作用",
+     "points": [
+      "前期学一技能闪现二拿青青一血",
+      "学二青青包死，青青不想交闪",
+      "关羽拉回小乔，武则天大带走"
+     ],
+     "highlight": "学一技能闪现二拿一血",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "白清",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "白起成血包，被集火多次",
+     "points": [
+      "白起有点微胖，不肉也不肉",
+      "被集火多次，血掉得快",
+      "大招震紫幻被闪现躲过",
+      "被狂铁敲死，成血包"
+     ],
+     "highlight": "无",
+     "lowlight": "人形白起，被集火多次",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "落尘",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "不敢跟团，错失关键机会",
+     "points": [
+      "不敢跟狂铁开团",
+      "不能怯战，但实际不敢打",
+      "版本需要自信，但不敢打",
+      "团战不敢跟，错失机会"
+     ],
+     "highlight": "无",
+     "lowlight": "不敢跟团，错失关键机会",
+     "quotes": [],
+     "risk": 3
+    },
+    {
+     "name": "Silver",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "开大不点人，为了不死",
+     "points": [
+      "被倒仔打到一丝血，经济低",
+      "开大一攻都不点，为了不死",
+      "团战活不过十秒，自私",
+      "被白起倒计时，成突破口"
+     ],
+     "highlight": "无",
+     "lowlight": "开大不点人，为了不死",
+     "quotes": [],
+     "risk": 4
+    }
+   ],
+   "blame": {
+    "headline": "Hero不敢开团，错失关键机会",
+    "main": [
+     {
+      "name": "落尘",
+      "reason": "不敢跟狂铁开团，错失关键机会"
+     },
+     {
+      "name": "Silver",
+      "reason": "开大不点人，为了不死，团战活不过十秒"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "今朝有酒今朝醉来一醉方休，不要想等啊，团战能活过十秒，你都已经尽力了",
+     "start_ms": 1155430,
+     "context": "团战生存",
+     "speaker": "up",
+     "raw_text": "今朝有酒今朝醉来一醉方休，不要想等啊，团战能活过十秒，你都已经尽力了"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 8,
+   "bp": {
+    "headline": "狼队朴素阵容，Hero全面但容错低",
+    "rating": 3,
+    "points": [
+     "狼队ban关羽，Hero久竞ban戈娅",
+     "Hero久竞ban大司命，狼队拿鲁班大师加夏洛特",
+     "狼队阵容朴素，不接康博",
+     "Hero久竞需选能守住野区的英雄"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "狼队拿一血，Hero久竞前期没稳住",
+    "mid": "Hero久险些翻盘，狼队稳住局势",
+    "late": "狼队凭借容错率高的阵容拿下比赛",
+    "turning_points": [
+     {
+      "desc": "Hero险些翻盘，落尘杨戬抓到信",
+      "quote": {
+       "text": "感觉这把hero要翻盘啊，一波绝佳的一个机会啊，落尘的杨戬这一波狗到了一个信",
+       "start_ms": 1198290,
+       "speaker": "up",
+       "raw_text": "感觉这把hero要翻盘啊，一波绝佳的一个机会啊，落尘的杨戬这一波狗到了一个信"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "狼队容错率高，Hero上限高但失误多",
+    "points": [
+     "狼队阵容容错率高但上限低",
+     "Hero久容错率低但上限高",
+     "Hero久阵容接近但前期没稳住"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "稳扎稳打，凭借容错率高的阵容拿下胜利",
+     "points": [
+      "阵容容错率高，上限低",
+      "清清经济领先，表现出色",
+      "稳住了局势，没有给Hero翻盘机会"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容接近但失误多，翻盘机会把握不住",
+     "points": [
+      "阵容全面但容错率低",
+      "前期没稳住，被拿一血",
+      "玖熙操作失误，多次葬送机会"
+     ],
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "players": [
+    {
+     "name": "清清",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "经济领先，稳定发挥",
+     "points": [
+      "经济领先，表现出色",
+      "夏洛特发挥稳定，没有听到不好打的故事"
+     ],
+     "highlight": "经济领先，稳定发挥",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "玖熙",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "操作失误，葬送多次机会",
+     "points": [
+      "海月拉人时还在往前走",
+      "被拉进塔下导致一血",
+      "多次低级失误，葬送翻盘机会"
+     ],
+     "highlight": "无",
+     "lowlight": "智商低，操作失误",
+     "quotes": [],
+     "risk": 4
+    },
+    {
+     "name": "道崽",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "输出低，表现不如预期",
+     "points": [
+      "输出低，表现不如预期",
+      "公孙离没画面，输出低"
+     ],
+     "highlight": "无",
+     "lowlight": "输出低，不道崽",
+     "quotes": [
+      {
+       "text": "这把刀崽的输出这么低啊，才打了这么一点点，这很不道崽啊",
+       "start_ms": 1483130,
+       "speaker": "up",
+       "raw_text": "这把刀崽的输出这么低啊，才打了这么一点点，这很不道崽啊"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "信",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "没有开人，表现不佳",
+     "points": [
+      "没有开人，表现不佳",
+      "关键团战没有发挥作用"
+     ],
+     "highlight": "无",
+     "lowlight": "没开人，表现不佳",
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "blame": {
+    "headline": "Hero前期失误多，翻盘机会把握不住",
+    "main": [
+     {
+      "name": "玖熙",
+      "reason": "操作失误，被拉进塔下导致一血"
+     },
+     {
+      "name": "Hero久竞团队",
+      "reason": "前期没稳住，被拿一血"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "玖熙你俩智商加起来有鲁班七号高吗？帮满了直接拉回还在往前走",
+     "start_ms": 887920,
+     "context": "调侃操作失误",
+     "speaker": "up",
+     "raw_text": "玖熙你俩智商加起来有鲁班七号高吗？帮满了直接拉回还在往前走"
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "page": 9,
+   "bp": {
+    "headline": "狼队攻守兼备，Hero偏发育",
+    "rating": 4,
+    "points": [
+     "Hero ban海月小鹿拿少司缘，狼队搬敖隐",
+     "狼队拿钟馗，Hero拿关羽",
+     "狼队ban武则天，Hero拿女娲",
+     "Hero阵容太贪婪，压力太大"
+    ],
+    "predictions": [],
+    "risk": 2
+   },
+   "flow": {
+    "early": "狼队控制多但缺乏主动性，打法偏软",
+    "mid": "清清关羽表现出色，多次救场",
+    "late": "Hero女娲最后一波一穿二，翻盘获胜",
+    "turning_points": [
+     {
+      "desc": "清清关羽隔墙推三人救场",
+      "quote": null
+     },
+     {
+      "desc": "Hero女娲一穿二终结比赛",
+      "quote": {
+       "text": "女娲最后一波一穿二大招给钟馗加那个后羿一起穿死了",
+       "start_ms": 1532560,
+       "speaker": "up",
+       "raw_text": "女娲最后一波一穿二大招给钟馗加那个后羿一起穿死了"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "狼队优势未转化，Hero绝地翻盘",
+    "points": [
+     "狼队阵容优势但缺乏主动性",
+     "Hero女娲虽被动但后期发挥出色",
+     "关键团战决定胜负走向"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "重庆狼队",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "优势阵容未能转化为胜势",
+     "points": [
+      "阵容攻守兼备但打法太软",
+      "缺乏节奏，不敢开团",
+      "关键时刻决策失误"
+     ],
+     "quotes": [
+      {
+       "text": "狼队这边接下来刀太乙没了，然后他选定了张飞吧，信玩张飞应该的赢四保一得了",
+       "start_ms": 1377650,
+       "speaker": "up",
+       "raw_text": "狼队这边接下来刀太乙没了，然后他选定了张飞吧，信玩张飞应该的赢四保一得了"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "后期发力，关键团战制胜",
+     "points": [
+      "女娲虽被动但后期发挥出色",
+      "团战执行力强，抓住机会",
+      "关键一穿二奠定胜局"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "信",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "钟馗表现犹豫，关键失误",
+     "points": [
+      "钩子太犹豫，多次空钩",
+      "缺乏自信，操作保守",
+      "关键时刻未能发挥作用"
+     ],
+     "highlight": "无",
+     "lowlight": "钟馗多次空钩",
+     "quotes": [
+      {
+       "text": "信的问题不是他太膨胀了，是他不自信，知道吧？他跟其他的还是有区别的，他是不自信啊",
+       "start_ms": 739560,
+       "speaker": "up",
+       "raw_text": "信的问题不是他太膨胀了，是他不自信，知道吧？他跟其他的还是有区别的，他是不自信啊"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "清清",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "关羽发挥出色，多次救场",
+     "points": [
+      "前期表现稳定",
+      "关羽多次精准推人",
+      "关键团战发挥出色"
+     ],
+     "highlight": "关羽隔墙推三人",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "道崽",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "剑法精准，输出稳定",
+     "points": [
+      "前期输出精准",
+      "多次精准命中关键目标",
+      "为团队提供稳定伤害"
+     ],
+     "highlight": "剑法精准",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "紫幻",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "安琪拉表现一般",
+     "points": [
+      "技能命中率不高",
+      "未能打出预期伤害",
+      "表现中规中矩"
+     ],
+     "highlight": "无",
+     "lowlight": "技能命中率低",
+     "quotes": [
+      {
+       "text": "安琪拉其实这英雄以技能准的也挺厉害的，好吧，看后面能不能准一点，就不需要打不好吧",
+       "start_ms": 812050,
+       "speaker": "up",
+       "raw_text": "安琪拉其实这英雄以技能准的也挺厉害的，好吧，看后面能不能准一点，就不需要打不好吧"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "狼队未能把握优势，关键决策失误",
+    "main": [
+     {
+      "name": "重庆狼队",
+      "reason": "阵容优势但缺乏主动性，关键时刻不敢开团"
+     }
+    ],
+    "risk": 2
+   },
+   "golden_quotes": [
+    {
+     "text": "以后钟馗想ID得得加个清字啊，实在拼加个马好吧，牛头马面锁锁魂系列好吧",
+     "start_ms": 684110,
+     "context": "调侃信的钟馗",
+     "speaker": "up",
+     "raw_text": "以后钟馗想ID得得加个清字啊，实在拼加个马好吧，牛头马面锁锁魂系列好吧"
+    },
+    {
+     "text": "婉婉可以跟那个刘明打克隆去啊，你想打克隆啊，KPL六二大乱斗",
+     "start_ms": 1133800,
+     "context": "调侃婉婉和刘明",
+     "speaker": "up",
+     "raw_text": "婉婉可以跟那个刘明打克隆去啊，你想打克隆啊，KPL六二大乱斗"
+    },
+    {
+     "text": "兄弟下有考虑来狼队打职业吗？兄弟，钟馗跟道崽走一条直线，兄弟啊",
+     "start_ms": 1340110,
+     "context": "调侃道崽的剑法",
+     "speaker": "up",
+     "raw_text": "兄弟下有考虑来狼队打职业吗？兄弟，钟馗跟道崽走一条直线，兄弟啊"
+    }
+   ]
+  },
+  {
+   "game_no": 5,
+   "page": 10,
+   "bp": null,
+   "flow": null,
+   "overall": null,
+   "teams": [],
+   "players": [],
+   "blame": null,
+   "golden_quotes": []
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 3,
+   "headline": "狼队容错高但Hero上限更高",
+   "points": [
+    "狼队前两局控制足容错高，Hero不敢开团",
+    "Hero第三局失误多，第四局后期发力",
+    "决胜局狼队关键决策失误，Hero把握机会",
+    "两队各有优势，Hero最终险胜"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "狼队中野辅控制足，Hero不敢开团"
+   },
+   {
+    "game_no": 2,
+    "one_line": "狼队容错高，Hero前期抓白起无效"
+   },
+   {
+    "game_no": 3,
+    "one_line": "狼队稳扎稳打，Hero失误多"
+   },
+   {
+    "game_no": 4,
+    "one_line": "狼队优势未转化，Hero绝地翻盘"
+   },
+   {
+    "game_no": 5,
+    "one_line": "关键团战决定胜负走向"
+   }
+  ],
+  "teams": [
+   {
+    "name": "重庆狼队",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "容错率高但关键时刻决策失误",
+    "points": [
+     "前两局控制足容错高，团战执行力强",
+     "第三局稳扎稳打，第四局优势未转化",
+     "决胜局关键决策失误，错失机会"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "南通Hero久竞",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "上限高但前期失误多",
+    "points": [
+     "前两局不敢开团，错失关键机会",
+     "第三局失误多但后期发力",
+     "第四局关键团战制胜，险胜"
+    ],
+    "risk": 2
+   }
+  ],
+  "players": [
+   {
+    "name": "清清",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "稳定发挥，关键局表现突出",
+    "points": [
+     "第二局学一技能闪现二拿一血",
+     "第三局经济领先，夏洛特发挥稳定",
+     "第四局关羽多次精准推人救场"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "信",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "表现起伏大，关键局失误",
+    "points": [
+     "第二局张飞发挥正常",
+     "第三局未能开人，表现不佳",
+     "第四局钟馗犹豫，多次空钩"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "道崽",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "输出不稳定，关键局表现一般",
+    "points": [
+     "第二局输出低，表现不如预期",
+     "第三局公孙离没画面",
+     "第四局剑法精准，输出稳定"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "紫幻",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现中规中矩，缺乏亮点",
+    "points": [
+     "第二局安琪拉技能命中率不高",
+     "第三局武则天表现一般",
+     "第四局安琪拉技能命中率低"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "落尘",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "不敢开团，错失关键机会",
+    "points": [
+     "第二局不敢跟狂铁开团",
+     "第三局表现一般",
+     "第四局未能发挥优势"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "白清",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "被集火多次，成为突破口",
+    "points": [
+     "第二局白起成血包，被集火多次",
+     "第三局表现一般",
+     "第四局未能改善"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "玖熙",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "操作失误，多次葬送机会",
+    "points": [
+     "第三局海月拉人时往前走，导致一血",
+     "多次低级失误，葬翻盘机会",
+     "第四局未能改善"
+    ],
+    "risk": 4
+   },
+   {
+    "name": "Silver",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "自私保守，团战作用小",
+    "points": [
+     "第二局开大不点人，为了不死",
+     "团战活不过十秒，自私",
+     "第四局未能改善"
+    ],
+    "risk": 3
+   }
+  ],
+  "blame": {
+   "headline": "关键决策失误，错失机会",
+   "main": [
+    {
+     "name": "重庆狼队",
+     "reason": "第四局优势未转化，关键决策失误"
+    },
+    {
+     "name": "南通Hero久竞",
+     "reason": "前两局不敢开团，错失关键机会"
+    }
+   ],
+   "risk": 2
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}

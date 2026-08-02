@@ -1,0 +1,713 @@
+{
+ "bvid": "BV18iNd69Eoz",
+ "pages": [
+  4,
+  5,
+  6
+ ],
+ "caster": "时间",
+ "match_id": "2026071702",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 4,
+   "bp": {
+    "headline": "LGD针对性强但阵容后期疲软",
+    "rating": 3,
+    "points": [
+     "LGD搬小乔加盾山，放出海月",
+     "WB选择关羽、钟馗、戈娅、后羿",
+     "WB阵容拿捏视野、中轴和团战",
+     "猪八戒选得相当不错"
+    ],
+    "predictions": [
+     {
+      "text": "这微博这个中单清线比较慢的情况下，他这把一血的概率真不高",
+      "start_ms": 467890,
+      "verdict": "打脸",
+      "note": "WB前期取得优势",
+      "speaker": "up",
+      "raw_text": "这微博这个中单清线比较慢的情况下，他这把一血的概率真不高"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "WB前期取得优势，梓墨关羽支援迅速",
+    "mid": "LGD小久艾琳三件套成型，输出充足",
+    "late": "WB后期阵容强势，零换五拿下第一局",
+    "turning_points": [
+     {
+      "desc": "梓墨关羽支援快，将LGD打回原形",
+      "quote": {
+       "text": "梓墨这一波直接把杭州LGD.NBW打回原形了呀，真是服了呀",
+       "start_ms": 656590,
+       "speaker": "up",
+       "raw_text": "梓墨这一波直接把老干爹打回原形了呀，真是服了呀"
+      }
+     },
+     {
+      "desc": "九尾武则天绕后开团，一闪接大四个",
+      "quote": {
+       "text": "武则天绕后开团一闪接大大四个，我去直接把微博打炸了",
+       "start_ms": 1257190,
+       "speaker": "up",
+       "raw_text": "武则天绕后开团一闪接大大四个，我去直接把微博打炸了"
+      }
+     },
+     {
+      "desc": "LGD高地团战失败，盾山二闪被空气",
+      "quote": {
+       "text": "盾山跟猪八戒都反应过来了，大招重叠了呀。姜纯瑞把钟馗框住，但李志威不是压力，盾山二闪被空气。",
+       "start_ms": 1804840,
+       "speaker": "up",
+       "raw_text": "盾山跟猪八戒都反应过来了，大招重叠了呀。姜纯瑞把钟馗框住，但李志威不是压力，盾山二闪被空气。"
+      }
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "LGD阵容后期疲软，WB零封取胜",
+    "points": [
+     "LGD阵容后期弱势，十五分钟后不好打",
+     "WB阵容后期强势，稳赢局面",
+     "米苏猪八戒表现亮眼但团队整体不足"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "杭州LGD.NBW",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容后期疲软，关键团战失利",
+     "points": [
+      "BP针对性强但阵容后期弱势",
+      "十五分钟后阵容不好打",
+      "高地团战失败，盾山二闪被空气"
+     ],
+     "quotes": [
+      {
+       "text": "反正我感觉十五分钟过后，老干爹这阵容就不好打了。",
+       "start_ms": 2009700,
+       "speaker": "up",
+       "raw_text": "反正我感觉十五分钟过后，老干爹这阵容就不好打了。"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "北京WB",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "后期阵容强势，零封取胜",
+     "points": [
+      "阵容拿捏视野、中轴和团战",
+      "后期阵容强势，稳赢局面",
+      "零换五拿下第一局"
+     ],
+     "quotes": [
+      {
+       "text": "微博的阵容本身后期就挺强的这老干爹后面出现了连续的掉点啊。",
+       "start_ms": 1771210,
+       "speaker": "up",
+       "raw_text": "微博的阵容本身后期就挺强的这老干爹后面出现了连续的掉点啊。"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "米苏",
+     "sentiment": "复杂",
+     "rating": 3,
+     "verdict": "猪八戒表现亮眼但关羽操作失误",
+     "points": [
+      "猪八戒熟练度极高，细节处理出色",
+      "关羽操作失误，上头被抓",
+      "关键时刻没能做到，真等死了"
+     ],
+     "highlight": "猪八戒细节出色",
+     "lowlight": "关羽上头失误",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "梓墨",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "关羽支援迅速，帮助团队拉平局势",
+     "points": [
+      "关羽支援很快，直接将LGD打回原形",
+      "后期团战表现稳定"
+     ],
+     "highlight": "关羽支援迅速",
+     "lowlight": "切不死对手",
+     "quotes": [
+      {
+       "text": "梓墨这一波直接把杭州LGD.NBW打回原形了呀，真是服了呀",
+       "start_ms": 656590,
+       "speaker": "up",
+       "raw_text": "梓墨这一波直接把老干爹打回原形了呀，真是服了呀"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "小久",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "艾琳三件套成型，输出充足",
+     "points": [
+      "三件套已经成型，真棒",
+      "帮助团队顶住压力"
+     ],
+     "highlight": "三件套成型",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "你别说对小久这三件套已经成型了，真棒",
+       "start_ms": 1219650,
+       "speaker": "up",
+       "raw_text": "你别说对小久这三件套已经成型了，真棒"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "昭珏",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "夏侯惇操作失误，反应慢",
+     "points": [
+      "反应太慢，没有大招去应对",
+      "心态不稳定，情绪不稳定"
+     ],
+     "highlight": "",
+     "lowlight": "反应慢心态不稳",
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "blame": {
+    "headline": "阵容后期疲软，关键团战失利",
+    "main": [
+     {
+      "name": "杭州LGD.NBW",
+      "reason": "阵容后期弱势，高地团战失败"
+     },
+     {
+      "name": "米苏",
+      "reason": "关羽操作失误，上头被抓"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 5,
+   "bp": {
+    "headline": "WB BP有东西，LGD一般但玩得可以",
+    "rating": 3,
+    "points": [
+     "LGD BP一般但选手发挥不错",
+     "WB BP有东西，玩法看不透",
+     "WB阵容速率拉满，打正面强"
+    ],
+    "predictions": [
+     {
+      "text": "这把一血也是看好微博啊，微博这把阵容可以的",
+      "start_ms": 709780,
+      "verdict": "应验",
+      "note": "WB 3:0 获胜",
+      "speaker": "up",
+      "raw_text": "这把一血也是看好微博啊，微博这把阵容可以的"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "LGD运营思路清晰，但中路压力大，处理不够理智",
+    "mid": "WB速率拉满，正面能力强，LGD处理不够理智",
+    "late": "黄忠利用双抗坐下反杀，团战转折点",
+    "turning_points": [
+     {
+      "desc": "黄忠坐下反杀，团战转折点",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "中立",
+    "rating": 3,
+    "headline": "WB速率拉满，LGD处理不够理智",
+    "points": [
+     "WB速率拉满，打正面能力强",
+     "LGD阵容搭配怪异，前期没优势",
+     "黄忠双抗坐下是关键"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "北京WB",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "速率拉满，打正面能力强",
+     "points": [
+      "BP有东西，玩法看不透",
+      "速率拉满，打正面能力强",
+      "一笙鲁班大师表现完美"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "杭州LGD.NBW",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容搭配怪异，处理不够理智",
+     "points": [
+      "BP一般但选手发挥不错",
+      "阵容搭配怪异，前期没优势",
+      "处理不够理智"
+     ],
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "昭珏",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "黄忠玩得不错，经济稳得住",
+     "points": [
+      "黄忠应该像张飞一样坐下利用双抗",
+      "经济能稳得住，团战表现尚可"
+     ],
+     "highlight": "黄忠双抗反杀",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "昭珏这黄忠确实玩的不错吧",
+       "start_ms": 1729410,
+       "speaker": "up",
+       "raw_text": "昭觉这黄忠确实玩的不错吧"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "一笙",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "鲁班大师表现完美",
+     "points": [
+      "鲁班大师表现完美",
+      "数据出色，二杠零杠十三，一次没死"
+     ],
+     "highlight": "二杠零杠十三",
+     "lowlight": "无",
+     "quotes": [
+      {
+       "text": "因为罗大师比大家想象的更加完美。二杠零杠十三啊，还一次没死",
+       "start_ms": 1924530,
+       "speaker": "up",
+       "raw_text": "因为罗大师比大家想象的更加完美。二杠零杠十三啊，还一次没死"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "米苏",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "进场有问题，队友保护不足",
+     "points": [
+      "有几波进场，队友没有给到足够保护",
+      "哪吒进场有问题，没有接好赵怀真"
+     ],
+     "highlight": "用大招霸体规避控制",
+     "lowlight": "进场问题",
+     "quotes": [],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "LGD处理不够理智，阵容搭配怪异",
+    "main": [
+     {
+      "name": "米苏",
+      "reason": "哪吒进场有问题，没有接好赵怀真"
+     },
+     {
+      "name": "杭州LGD.NBW",
+      "reason": "阵容搭配怪异，前期没有优势，处理不够理智"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "彪悍的人生不需要解释已经被打残的情况下，想硬件向所有英雄宣战来坐下往前走",
+     "start_ms": 1611450,
+     "context": "团战",
+     "speaker": "up",
+     "raw_text": "彪悍的人生不需要解释已经被打残的情况下，想硬件向所有英雄宣战来坐下往前走"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 6,
+   "bp": {
+    "headline": "WB精准针对LGD.NBP",
+    "rating": 4,
+    "points": [
+     "WB禁猪八戒防阿古朵苏烈组合",
+     "LGD.NBW被迫选阿古朵阵容被动",
+     "WB限制LGD.NBW输出选择",
+     "LGD.NBP狂铁被ban选择受限"
+    ],
+    "predictions": [
+     {
+      "text": "感觉这一把微博的赢面还是要大一点啊",
+      "start_ms": 573480,
+      "verdict": "应验",
+      "note": "WB 3:0 胜出",
+      "speaker": "up",
+      "raw_text": "感觉这一把微博的赢面还是要大一点啊"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "WB野核战边组合节奏好，一血率高",
+    "mid": "LGD.NBP团战被动，需要主动开团",
+    "late": "WB团战配合默契，扩大优势终结比赛",
+    "turning_points": [
+     {
+      "desc": "海月拉人进团逆转局势",
+      "quote": null
+     },
+     {
+      "desc": "张飞开大全员跟进打掉关键点",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "WB碾压式胜利",
+    "points": [
+     "WB团队配合默契，团战执行力强",
+     "LGD.NBP阵容被动，难以找到突破口",
+     "WB前期节奏优势明显，掌控全场"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "北京WB",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "团队配合默契，碾压式胜利",
+     "points": [
+      "野核战边组合前期节奏好",
+      "一血率高，团战执行力强",
+      "全员跟进配合默契"
+     ],
+     "quotes": [
+      {
+       "text": "微博的一血率肯定是要高一点的",
+       "start_ms": 597770,
+       "speaker": "up",
+       "raw_text": "微博的一血率肯定是要高一点的"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "杭州LGD.NBW",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容被动，难以找到突破口",
+     "points": [
+      "阿古朵阵容不够舒服",
+      "团战被动，需要主动开团",
+      "难以应对WB的节奏压力"
+     ],
+     "quotes": [
+      {
+       "text": "团战这把老干爹还是很被动的",
+       "start_ms": 655970,
+       "speaker": "up",
+       "raw_text": "团战这把老干爹还是很被动的"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "小崽",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "压力巨大，难以应对",
+     "points": [
+      "苏烈选择压力大",
+      "需要快速做决定",
+      "容易被针对"
+     ],
+     "highlight": "辅助位尽力支撑",
+     "lowlight": "苏烈难以发挥作用",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "安凉",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "操作出色，关键作用",
+     "points": [
+      "张飞喷大守塔成功",
+      "帮助团队获得优势",
+      "操作精准"
+     ],
+     "highlight": "张飞喷大守塔",
+     "lowlight": "前期略显保守",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "阵容选择与团战执行力不足",
+    "main": [
+     {
+      "name": "LGD.NBP阵容",
+      "reason": "被动阵容难以找到突破口"
+     },
+     {
+      "name": "小崽",
+      "reason": "苏烈选择压力大，难以发挥作用"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "看司空震玩家恶趣趣位啊，总喜欢一起起飞",
+     "start_ms": 1192920,
+     "context": "操作习惯",
+     "speaker": "up",
+     "raw_text": "看司空震玩家恶趣趣位啊，总喜欢一起起飞"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "差评",
+   "rating": 2,
+   "headline": "LGD全面溃败，WB碾压式胜利",
+   "points": [
+    "LGD三局均处于被动，难以找到突破口",
+    "WB团队配合默契，团战执行力出色",
+    "决胜局展现碾压实力，零封对手"
+   ],
+   "risk": 2
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "LGD后期疲软，WB零封取胜"
+   },
+   {
+    "game_no": 2,
+    "one_line": "WB速率拉满，LGD处理不够理智"
+   },
+   {
+    "game_no": 3,
+    "one_line": "WB碾压式胜利，LGD被动难寻突破口"
+   }
+  ],
+  "teams": [
+   {
+    "name": "杭州LGD.NBW",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "三局均处被动，阵容选择与团战不足",
+    "points": [
+     "BP策略不当，后期阵容疲软",
+     "团战执行力不足，难以应对WB节奏",
+     "关键团战失利，缺乏有效应对"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "北京WB",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "三局均展现碾压实力，团队配合默契",
+    "points": [
+     "BP策略精准，后期阵容强势",
+     "团战执行力出色，全员跟进默契",
+     "前期节奏优势明显，掌控全场"
+    ],
+    "risk": 1
+   }
+  ],
+  "players": [
+   {
+    "name": "米苏",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "猪八戒亮眼但关羽失误，表现不稳定",
+    "points": [
+     "第一局猪八戒细节出色但关羽上头",
+     "第二局哪吒进场问题明显",
+     "第三局未能展现足够影响力"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小久",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "艾琳表现亮眼，稳定输出",
+    "points": [
+     "第二局三件套成型，输出充足",
+     "帮助团队顶住压力",
+     "整体表现稳定"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "小崽",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "压力巨大，难以发挥作用",
+    "points": [
+     "第三局苏烈选择压力大",
+     "需要快速做决定但效果不佳",
+     "难以应对WB的节奏压力"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "安凉",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "操作出色，关键作用",
+    "points": [
+     "第三局张飞喷大守塔成功",
+     "帮助团队获得优势",
+     "操作精准，表现稳定"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "昭珏",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现起伏，第二局亮眼",
+    "points": [
+     "第一局夏侯惇操作失误，反应慢",
+     "第二局黄双抗反杀表现不错",
+     "整体表现不够稳定"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "梓墨",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "支援迅速，帮助团队拉平局势",
+    "points": [
+     "第一局关羽支援迅速，打回LGD原形",
+     "后期团战表现稳定",
+     "整体贡献突出"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "听悦",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现稳定但不够亮眼",
+    "points": [
+     "女娲、嫦娥、海月均有发挥",
+     "未能展现决定性作用",
+     "整体表现中规中矩"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小落",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现稳定但不够突出",
+    "points": [
+     "司空震、夏洛特、影均有发挥",
+     "未能展现决定性作用",
+     "整体表现中规中矩"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "九尾",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "表现稳定但不够亮眼",
+    "points": [
+     "安琪拉、武则天、沈梦溪均有发挥",
+     "未能展现决定性作用",
+     "整体表现中规中矩"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "一笙",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "表现完美，第二局惊艳",
+    "points": [
+     "第二局鲁班大师二杠零杠十三",
+     "表现完美，一次未死",
+     "团队配合默契，贡献突出"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "阵容选择与团战执行力不足",
+   "main": [
+    {
+     "name": "杭州LGD.NBW",
+     "reason": "阵容后期疲软，团战被动，难以找到突破口"
+    },
+    {
+     "name": "米苏",
+     "reason": "关羽上头失误，哪吒进场问题明显"
+    },
+    {
+     "name": "小崽",
+     "reason": "苏烈选择压力大，难以应对WB节奏"
+    }
+   ],
+   "risk": 3
+  },
+  "risk": 2
+ },
+ "model": "glm-4.5-flash"
+}

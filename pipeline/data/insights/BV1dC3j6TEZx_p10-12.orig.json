@@ -1,0 +1,556 @@
+{
+ "bvid": "BV1dC3j6TEZx",
+ "pages": [
+  10,
+  11,
+  12
+ ],
+ "caster": "MrGemini",
+ "match_id": "2026072601",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 10,
+   "bp": {
+    "headline": "WST BP自拆野核，容错率低",
+    "rating": 2,
+    "points": [
+     "WST辅助一楼选盾山，不如苏烈稳。",
+     "WST不该拿元流之子(坦克)，该拿野核拼。",
+     "百炼野核比坦克型打野强，WST过早定掉。",
+     "eStar盾山艾琳组合在B组胜率高。"
+    ],
+    "predictions": [
+     {
+      "text": "这把我看好武汉eStarPro呀，小领先吧",
+      "start_ms": 925700,
+      "verdict": "打脸",
+      "note": "eStar 0:3 WST，预测失败",
+      "speaker": "up",
+      "raw_text": "这把我看好 ESTAR 呀，小领先吧"
+     },
+     {
+      "text": "现在B组说实话在B组大结局就在这一把。对，就是B组大结局就在这一把，伊斯拉获胜。第R季出现WST获胜，WAC出现打海月",
+      "start_ms": 141250,
+      "verdict": "打脸",
+      "note": "eStar 0:3 WST，预测错误",
+      "speaker": "up",
+      "raw_text": "现在 b 组说实话在 b 组大结局就在这一把。对，就是 b 组大结局就在这一把，一萨获胜。第 r 季出现 WST 获胜，WAC 出现打海月"
+     }
+    ],
+    "risk": 1
+   },
+   "flow": {
+    "early": "前期小乔二技能被艾琳躲掉，节奏变化；艾琳盾山追苏烈血赚变亏，二换二。",
+    "mid": "中期海月被小乔先手秒掉，龙团失误，eStar团战失利。",
+    "late": "后期苏烈开奔狼带人掉点，WST一波打炸，拿下胜利。",
+    "turning_points": [
+     {
+      "desc": "小乔二技能被艾琳朴实无华躲掉",
+      "quote": null
+     },
+     {
+      "desc": "艾琳盾山追苏烈，血赚变亏",
+      "quote": {
+       "text": "这波艾琳盾山就不该追这个线权，他这波他不追苏烈，没没有他钻大塔交闪，但追这个苏烈把韩韩这两个人死死艾拉盾盾哎呦，本来血赚打成，现在就亏了",
+       "start_ms": 769700,
+       "speaker": "up",
+       "raw_text": "这波艾琳盾山就不该追这个线权，他这波他不追苏烈，没没有他钻大塔交闪，但追这个苏烈把韩韩这两个人死死艾拉盾盾哎呦，本来血赚打成，现在就亏了"
+      }
+     },
+     {
+      "desc": "海月被小乔先手秒掉，龙团失利",
+      "quote": null
+     },
+     {
+      "desc": "苏烈开奔狼带人掉点，WST一波打炸",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "WST敢打敢拼，eStar失误连连",
+    "points": [
+     "WST非常敢打，抓住eStar失误拿下胜利。",
+     "eStar本局打得不够好，盾山操作失误多。"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "敢打敢拼，抓住机会赢下关键局",
+     "points": [
+      "WST非常敢打，阵容容错率低但执行力强。",
+      "拆掉自己野核体系，但靠团战发挥取胜。"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "本局打得不够好，失误葬送优势",
+     "points": [
+      "eStar本局打得不够好，盾山操作失误多。",
+      "海月被秒、龙团失误，团战决策差。"
+     ],
+     "quotes": [
+      {
+       "text": "这一把我觉得伊斯拉确实打的不够好",
+       "start_ms": 1418310,
+       "speaker": "up",
+       "raw_text": "这一把我觉得伊斯拉确实打的不够好"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "沉欢",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "小乔关键先手秒海月，扭转局势",
+     "points": [
+      "前期小乔二技能被躲，节奏受影响。",
+      "中期小乔先手秒掉海月，龙团立功。"
+     ],
+     "highlight": "小乔先手秒海月",
+     "lowlight": "二技能被艾琳躲掉",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "小A",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "盾山操作失误，守塔时机差",
+     "points": [
+      "盾山没交背技能，只交大招。",
+      "一技能进塔时机过早，守塔失败。"
+     ],
+     "highlight": "",
+     "lowlight": "盾山无作为，守塔失误",
+     "quotes": [
+      {
+       "text": "再跟小A在旁边像个无能的丈夫一样打掉",
+       "start_ms": 1351050,
+       "speaker": "up",
+       "raw_text": "再跟小a在旁边像个无能的丈夫一样打掉"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "eStar盾山失误与团战决策差",
+    "main": [
+     {
+      "name": "小A (盾山)",
+      "reason": "没交背技能，一技能进塔时机过早"
+     },
+     {
+      "name": "武汉eStarPro (团队)",
+      "reason": "海月被秒、龙团决策失误"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": [
+    {
+     "text": "伊斯拉输了对自己有好处吗？没有是吧？那为什么不赢赢赢赢了还能让自己开心",
+     "start_ms": 1616750,
+     "context": "毒奶调侃eStar",
+     "speaker": "up",
+     "raw_text": "伊斯塔输了对自己有好处吗？没有是吧？那为什么不赢赢赢赢了还能让自己开心"
+    },
+    {
+     "text": "你的妖姬现在埋了下半身了，再输一把，就是上半身只剩头了",
+     "start_ms": 1584690,
+     "context": "暴论调侃eStar",
+     "speaker": "up",
+     "raw_text": "你的妖鸡现在埋了下半身了，再输一把，就是上半身只剩头了"
+    }
+   ]
+  },
+  {
+   "game_no": 2,
+   "page": 11,
+   "bp": {
+    "headline": "鲁班大师换马超，WST早有准备",
+    "rating": 4,
+    "points": [
+     "WST一楼抢沈梦溪放鲁班大师，解说质疑这个选择",
+     "WST放马超给eStar，解说认为WST有备而来要用百炼的马超",
+     "解说认为eStar阵容能扛能打，但WST阵容也不差",
+     "解说看好eStar，因为不赢后面BP更难做"
+    ],
+    "predictions": [],
+    "risk": 0
+   },
+   "flow": {
+    "early": "马超收割一血并击杀阿古朵，形成一换三，比赛崩盘",
+    "mid": "马超连续击杀小A，经济差距拉大，eStar被正方形打野",
+    "late": "经济差距太大，eStar无力回天，WST二比零领先",
+    "turning_points": [
+     {
+      "desc": "马超收割一血并击杀阿古朵，一换三",
+      "quote": null
+     }
+    ],
+    "risk": 0
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "eStar前期崩盘，WST碾压取胜",
+    "points": [
+     "马超起飞后，eStar再无还手之力",
+     "WST实力更强，表现正常"
+    ],
+    "risk": 0
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "实力碾压，BP和操作都到位",
+     "points": [
+      "BP放马超给eStar，早有准备",
+      "马超收割一血后，比赛直接崩盘",
+      "经济碾压，正方形打野"
+     ],
+     "quotes": [
+      {
+       "text": "鲁班大师不要直接放马超，原来在这儿等着要用百炼的马超来打吗？",
+       "start_ms": 353450,
+       "speaker": "up",
+       "raw_text": "鲁班大师不要直接放马超，原来在这儿等着要用百刃的马超来打吗？"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "前期太崩，BP难做，无力回天",
+     "points": [
+      "前期被马超收割，一换三崩盘",
+      "正方形打野，经济差距太大",
+      "让二追三难度大"
+     ],
+     "quotes": [],
+     "risk": 0
+    }
+   ],
+   "players": [
+    {
+     "name": "安澜",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "马超起飞，直接carry比赛",
+     "points": [
+      "前期收割一血并击杀阿古朵，一换三",
+      "连续击杀小A，经济碾压",
+      "杀一次马超有机会翻盘，但eStar没做到"
+     ],
+     "highlight": "收割一血，击杀阿古朵，一换三",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "小A",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "被马超连续击杀，节奏崩盘",
+     "points": [
+      "前期被马超收割，一换三",
+      "中期被马超连续击杀"
+     ],
+     "highlight": "",
+     "lowlight": "被马超连续击杀",
+     "quotes": [],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "前期一换三崩盘，eStar节奏全无",
+    "main": [
+     {
+      "name": "小A",
+      "reason": "被马超收割一血，导致一换三"
+     }
+    ],
+    "risk": 0
+   },
+   "golden_quotes": [
+    {
+     "text": "每一波我很喜欢WST说的一句话，能够让二追三的队伍才是真正的强队发育起来呢。但有点难度好吗？",
+     "start_ms": 1530360,
+     "context": "解说引用eStar话",
+     "speaker": "up",
+     "raw_text": "每一波的我很喜欢伊斯r说的一句话，能够让二追三的队伍才是真正的强队发育起来呢。但有点难度好吗？"
+    }
+   ]
+  },
+  {
+   "game_no": 3,
+   "page": 12,
+   "bp": {
+    "headline": "WST BP完胜，eStar阵容难打",
+    "rating": 4,
+    "points": [
+     "WST放盾山拿小乔苏烈，BP很有排面",
+     "eStar一楼少司缘二楼武则天，阵容被吐槽",
+     "直言左边阵容会被打死"
+    ],
+    "predictions": [
+     {
+      "text": "我感觉三比零了。",
+      "start_ms": 450680,
+      "verdict": "应验",
+      "note": "WST 3:0 eStar",
+      "speaker": "up",
+      "raw_text": "我感觉三比零了。"
+     }
+    ],
+    "risk": 1
+   },
+   "flow": {
+    "early": "WST前期通过BP优势建立经济领先，eStar被动防守",
+    "mid": "WST持续压制，eStar难以找到突破口",
+    "late": "WST关键团战击杀eStar双C，11分钟不到终结比赛",
+    "turning_points": [
+     {
+      "desc": "关羽赵云配合击杀双C",
+      "quote": null
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "WST碾压eStar，三比零完胜",
+    "points": [
+     "WST从B组杀出，状态火热",
+     "eStar阵容被压制，毫无还手之力"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "从B组杀出，实力碾压",
+     "points": [
+      "BP设计精妙，放盾山拿强势组合",
+      "团战配合默契，关羽赵云致命一击",
+      "卡位赛大概率获胜"
+     ],
+     "quotes": [
+      {
+       "text": "你无法想象一支队伍从地狱杀出来太厉害。他在地狱经济三不一定打，受到了怎样的磨练，瞬间出来。",
+       "start_ms": 649740,
+       "speaker": "up",
+       "raw_text": "你无法想象一支队伍从地狱杀出来太厉害。他在地狱经济三不一定打，受到了怎样的磨练，瞬间出来。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "武汉eStarPro",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "BP和状态均不佳，赛季结束",
+     "points": [
+      "BP被压制，阵容难打",
+      "Fly曹操表现不佳，价格被打下来",
+      "关键团战失误导致崩盘"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "Fly",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "曹操表现不佳，价格被打下来",
+     "points": [
+      "曹操操作失误多，被调侃价格从48降到6",
+      "关键团战未能发挥作用"
+     ],
+     "highlight": "",
+     "lowlight": "曹操价格被打下来",
+     "quotes": [
+      {
+       "text": "所以说这把 Fly 价格已经被打下来了。你想想本身是多少钱，本身四十八块是不是四十八个皮肤碎片？本来四十八的我打这样打下来，直接只要六块钱。",
+       "start_ms": 913120,
+       "speaker": "up",
+       "raw_text": "所以说这把 fly 价格已经被打下来了。你想想本身是多少钱，本身四十八块是不是四十八个皮肤碎片？本来四十八的我打这样打下来，直接只要六块钱。"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "blame": {
+    "headline": "eStar BP和状态双重失误",
+    "main": [
+     {
+      "name": "教练组",
+      "reason": "BP被WST压制，阵容难以发挥"
+     },
+     {
+      "name": "Fly",
+      "reason": "曹操表现低迷，未能打出效果"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": [
+    {
+     "text": "那一次大分第二季R第二季好好的做个道别吧",
+     "start_ms": 1255950,
+     "context": "告别eStar",
+     "speaker": "up",
+     "raw_text": "那一次大分第二级r第二季好好的做个道别吧"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "好评",
+   "rating": 4,
+   "headline": "WST碾压式横扫，eStar状态低迷",
+   "points": [
+    "WST从B组杀出，状态火热，执行力强。",
+    "eStar失误连连，BP和团战均被压制。",
+    "三局比赛节奏一边倒，WST实力碾压。"
+   ],
+   "risk": 1
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "WST敢打敢拼，抓住eStar失误拿下首局。"
+   },
+   {
+    "game_no": 2,
+    "one_line": "马超起飞后，eStar前期崩盘，WST碾压取胜。"
+   },
+   {
+    "game_no": 3,
+    "one_line": "WST从BP到团战完胜，三比零横扫eStar。"
+   }
+  ],
+  "teams": [
+   {
+    "name": "WST",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "从B组杀出，状态火热，实力碾压",
+    "points": [
+     "BP设计精妙，放盾山拿强势组合，早有准备。",
+     "团战配合默契，马超、关羽、赵云致命一击。",
+     "三局比赛执行力强，失误极少。"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "武汉eStarPro",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "失误连连，BP和状态均不佳",
+    "points": [
+     "首局盾山操作失误，团战决策差。",
+     "第二局前期崩盘，马超收割后无力回天。",
+     "第三局BP被压制，Fly曹操表现低迷。"
+    ],
+    "risk": 1
+   }
+  ],
+  "players": [
+   {
+    "name": "沉欢",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "首局关键先手，后两局稳定发挥",
+    "points": [
+     "首局小乔先手秒海月，扭转局势。",
+     "后两局沈梦溪、海月节奏稳定，支援及时。",
+     "整体表现从前期波动到后期关键，决胜局权重高。"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "安澜",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "马超起飞carry，整场表现亮眼",
+    "points": [
+     "第二局马超收割一血，经济碾压，直接carry。",
+     "首局关羽和第三局马超均有高光表现。",
+     "跨局稳定，决胜局发挥出色。"
+    ],
+    "risk": 0
+   },
+   {
+    "name": "小A",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "首局盾山失误，后两局节奏崩盘",
+    "points": [
+     "首局盾山操作失误，守塔时机差。",
+     "第二局被马超连续击杀，节奏崩盘。",
+     "第三局鲁班大师未能扭转局势。"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "Fly",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "首局正常，后两局表现低迷",
+    "points": [
+     "首局曹操表现尚可，但团战失误。",
+     "第三局曹操操作失误多，被调侃价格下降。",
+     "跨局表现下滑，决胜局权重低。"
+    ],
+    "risk": 2
+   }
+  ],
+  "blame": {
+   "headline": "eStar失误连连，BP和状态双重不足",
+   "main": [
+    {
+     "name": "小A",
+     "reason": "首局盾山操作失误，后两局节奏崩盘"
+    },
+    {
+     "name": "Fly",
+     "reason": "第三局曹操表现低迷，未能打出效果"
+    },
+    {
+     "name": "教练组",
+     "reason": "BP被WST压制，阵容难以发挥"
+    }
+   ],
+   "risk": 1
+  },
+  "risk": 1
+ }
+}

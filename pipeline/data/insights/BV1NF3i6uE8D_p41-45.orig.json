@@ -1,0 +1,978 @@
+{
+ "bvid": "BV1NF3i6uE8D",
+ "pages": [
+  41,
+  42,
+  43,
+  44,
+  45
+ ],
+ "caster": "奶盖",
+ "match_id": "2026072801",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 41,
+   "bp": {
+    "headline": "Hero阵容被WST剑走偏锋克制",
+    "rating": 3,
+    "points": [
+     "Hero ban打野但不ban裴擒虎，选出来针对芈月很好用",
+     "WST ban海月难打的阿古朵、越塔英雄、武则天、少司缘",
+     "Hero小乔五楼留落尘抗头位，常藏澜",
+     "WST配镜低容错野核，阵容像磨薄的剑杀伤力强易折",
+     "Hero芈月分带正面缺视野，仓打团环境差",
+     "Hero拆火点少，海月带走凯后空空儿和镜威胁仓"
+    ],
+    "predictions": [],
+    "risk": 1
+   },
+   "flow": {
+    "early": "WST快准狠，镜直接冲后排打散Hero阵型，海月带走凯拿龙，掌控节奏",
+    "mid": "镜经济高，切后排如入无人之境，Hero团战画面完全没打出来",
+    "late": "Hero高地团战击杀百炼，坦然二连击破，落尘再收一人完成翻盘",
+    "turning_points": [
+     {
+      "desc": "镜不拼龙直接冲后排，打散Hero阵型",
+      "quote": null
+     },
+     {
+      "desc": "镜直接往前飞，夏洛特追击，导致Hero团灭",
+      "quote": {
+       "text": "MVP 进之龙直接往前飞落地，夏洛特还在追我兵线不要的话，直接要团，这波就济的团灭了嘛，就剩萌元了啊",
+       "start_ms": 923270,
+       "speaker": "up",
+       "raw_text": "MVP 进制龙直接往前飞落地，夏洛特还在追我并不要的话，直接要团，这波就济的团灭了嘛，就剩门源了啊"
+      }
+     },
+     {
+      "desc": "Hero团战击杀百炼，坦然二连击破翻盘",
+      "quote": {
+       "text": "坦然二连击破落尘再一下翻了，这也能翻，这也能翻。",
+       "start_ms": 1331910,
+       "speaker": "up",
+       "raw_text": "差然二连击破洛成再一下翻了，这也能翻，这也能翻。"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 4,
+    "headline": "WST浪输，Hero绝地翻盘",
+    "points": [
+     "WST阵容前期强势但容错低，后期被Hero抓住机会",
+     "镜神装后缺乏机动性，百炼没出疾跑鞋逃生慢",
+     "萌元敖隐无技能突然上前被开，导致团战崩盘"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "差评转好评",
+     "rating": 3,
+     "verdict": "前期崩盘，后期翻盘险胜",
+     "points": [
+      "阵容崩掉，逆风无容错，团战画面没打出来",
+      "关键团战击杀百炼完成翻盘"
+     ],
+     "quotes": [
+      {
+       "text": "南通Hero久竞这个阵容是有点崩掉了呀。前面讲过你让一把搏的这么快的剑在十分钟不是六位数吗？是很可能的哦",
+       "start_ms": 859390,
+       "speaker": "up",
+       "raw_text": "黑肉酒精这个阵容是有点崩掉了呀。前面讲过你让一把搏的这么快的剑在十分钟不是六位数吗？是很可能的哦"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "WST",
+     "sentiment": "好评转差评",
+     "rating": 3,
+     "verdict": "前期碾压，后期浪输",
+     "points": [
+      "快准狠，关键打击让Hero无法应对",
+      "镜经济高，切后排如入无人之境",
+      "后期安澜吕布该给进不给进，导致输掉"
+     ],
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "百炼",
+     "sentiment": "好评转差评",
+     "rating": 4,
+     "verdict": "前期无敌，后期浪输",
+     "points": [
+      "镜前期经济高，切后排如入无人之境",
+      "镜打凯跟打脆皮差不多，没有前排概念",
+      "镜没出疾跑鞋，神装后只能换复活甲，缺乏机动性"
+     ],
+     "highlight": "镜前期切后排无人能挡",
+     "lowlight": "镜没出疾跑鞋导致逃生慢",
+     "quotes": [
+      {
+       "text": "这个镜打铠跟打脆皮也差不多。是的，就现在在大家眼前没有钱拍这个说法",
+       "start_ms": 1017370,
+       "speaker": "up",
+       "raw_text": "这个镜打凯跟打脆皮也差不多。是的，就现在在大家眼前没有钱拍这个说法"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "萌元",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "关键失误导致团灭",
+     "points": [
+      "敖隐无技能突然上前，队友反应不及被开",
+      "前期利用勇秀箭回血隐身逃掉"
+     ],
+     "highlight": "勇秀箭回血隐身逃掉",
+     "lowlight": "敖隐无技能上前被开",
+     "quotes": [
+      {
+       "text": "我来看这波敖隐没什么技能，他突然间就上了，真的就是自己灵机一动，猝不及防，队友都反应不过来的。",
+       "start_ms": 1192150,
+       "speaker": "up",
+       "raw_text": "我来看这波敖隐没什么技能，他突然间就上了，真的就是自己灵机一动，猝不及防，队友都反应不过来的。"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "坦然",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "芈月分带，关键团战二连击破",
+     "points": [
+      "芈月本赛季三战全胜，但高位出容易被针对",
+      "关键团战二连击破完成翻盘"
+     ],
+     "highlight": "二连击破翻盘",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "坦然二连击破落尘再一下翻了，这也能翻，这也能翻。",
+       "start_ms": 1331910,
+       "speaker": "up",
+       "raw_text": "差然二连击破洛成再一下翻了，这也能翻，这也能翻。"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "WST浪输，安澜和萌元失误",
+    "main": [
+     {
+      "name": "安澜",
+      "reason": "吕布该给进不给进，导致团战失利"
+     },
+     {
+      "name": "萌元",
+      "reason": "敖隐无技能上前被开，导致团灭"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 2,
+   "page": 42,
+   "bp": {
+    "headline": "Hero悬铁重剑，WST被ban位锁死",
+    "rating": 4,
+    "points": [
+     "Hero禁鲁班大师和盾山，逼WST拿弱势辅助",
+     "WST ban位针对鲁班大师搭档，但效果有限",
+     "Hero阵容厚重如悬铁重剑，WST脆淡锋利",
+     "百炼拿镜进场机会多，但个人节奏易上头"
+    ],
+    "predictions": [
+     {
+      "text": "这把是有可能落成十分钟盾，这这会儿会拉开百炼五千左右",
+      "start_ms": 658470,
+      "verdict": "应验",
+      "note": "Hero 4:1 WST，落尘经济领先",
+      "speaker": "up",
+      "raw_text": "这把是有可能落成十分钟盾，这这会儿会拉开百炼五千左右"
+     }
+    ],
+    "risk": 1
+   },
+   "flow": {
+    "early": "WST一级被打残，上路狂铁送一血，Hero玖熙嬴政伤害爆炸",
+    "mid": "WST百炼夏侯惇刷野慢逆风，Hero落尘橘右京经济领先五千",
+    "late": "Silver戈娅五杀扭转战局，WST决策失误退水晶葬送优势",
+    "turning_points": [
+     {
+      "desc": "Silver戈娅五杀，Hero翻盘起点",
+      "quote": null
+     },
+     {
+      "desc": "WST退水晶决策失误，送掉比赛",
+      "quote": {
+       "text": "我真的觉得 WST 当时需要一个明确的站出来，告诉他这波就是补钱退，水晶退的快都不能退，只能那个位置一退就就就完蛋了",
+       "start_ms": 1141870,
+       "speaker": "up",
+       "raw_text": "我真的觉得 WST 当时需要一个明确的站出来，告诉他这波就是补钱退，水晶退的快都不能退，只能那个位置一退就就就完蛋了"
+      }
+     }
+    ],
+    "risk": 1
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "Hero险胜，WST莽撞葬送好局",
+    "points": [
+     "Hero阵容厚重但逆风难拖，靠五杀翻盘",
+     "WST优势时太莽，不把对面当回事"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "阵容厚重，逆风翻盘能力强",
+     "points": [
+      "BP阶段锁死WST辅助，拿到优势阵容",
+      "前期玖熙嬴政伤害爆炸，压制WST",
+      "后期Silver五杀终结比赛，韧性十足"
+     ],
+     "quotes": [
+      {
+       "text": "但两把阵容就完全不同上把就是说那种今年快捷好一点，脆淡锋利。这把有一种悬铁重剑的感觉",
+       "start_ms": 378900,
+       "speaker": "up",
+       "raw_text": "但两把阵容就完全不同上把就是说那种今年快捷好一点，脆淡锋利。这把有一种悬铁重剑的感觉"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "优势浪输，决策失误致命",
+     "points": [
+      "百炼个人节奏凌驾团队，镜进场太莽",
+      "优势时退水晶决策失误，葬送好局",
+      "一级被打残，前期节奏崩盘"
+     ],
+     "quotes": [
+      {
+       "text": "感觉 WST 一上来就疯了",
+       "start_ms": 593370,
+       "speaker": "up",
+       "raw_text": "感觉 WSD 一上来就疯了"
+      }
+     ],
+     "risk": 1
+    }
+   ],
+   "players": [
+    {
+     "name": "Silver",
+     "sentiment": "好评",
+     "rating": 5,
+     "verdict": "五杀戈娅，进攻性如妖刀",
+     "points": [
+      "前期稳健发育，团战输出爆炸",
+      "五杀翻盘，关键先生",
+      "进攻性极强，像妖刀一样犀利"
+     ],
+     "highlight": "戈娅五杀翻盘",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "Silver 这个进攻性非常妖刀妖刀的夏天结束了",
+       "start_ms": 1016110,
+       "speaker": "up",
+       "raw_text": "silver 这个进攻性非常妖刀妖刀的夏天结束了"
+      }
+     ],
+     "risk": 1
+    },
+    {
+     "name": "百炼",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "个人节奏凌驾团队，葬送优势",
+     "points": [
+      "进攻性太强，看到机会就上，不顾团队",
+      "夏侯惇刷野慢，逆风越来越难",
+      "镜进场机会多，但上头送节奏"
+     ],
+     "highlight": "",
+     "lowlight": "多次上头送节奏",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "落尘",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "橘右京经济碾压，节奏压制",
+     "points": [
+      "前期刷野快，十分钟领先百炼五千",
+      "团战输出稳定，带动节奏"
+     ],
+     "highlight": "经济领先五千",
+     "lowlight": "",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "WST决策失误，退水晶葬送好局",
+    "main": [
+     {
+      "name": "WST全队",
+      "reason": "优势时退水晶决策不明确，被Hero翻盘"
+     },
+     {
+      "name": "百炼",
+      "reason": "个人节奏上头，多次送机会"
+     }
+    ],
+    "risk": 1
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 43,
+   "bp": null,
+   "flow": {
+    "early": "WST击杀武则天拿到一血，解说预测应验。",
+    "mid": "WST百炼收掉Hero玖熙，局势向WST倾斜。",
+    "late": "Hero团战推塔后获胜，解说恭喜南通Hero。",
+    "turning_points": [
+     {
+      "desc": "WST击杀武则天拿到一血",
+      "quote": null
+     },
+     {
+      "desc": "WST百炼收掉Hero玖熙",
+      "quote": null
+     },
+     {
+      "desc": "Hero白清被动没逼出来，大司命被推",
+      "quote": null
+     }
+    ],
+    "risk": 0
+   },
+   "overall": {
+    "sentiment": "复杂",
+    "rating": 3,
+    "headline": "WST一血预测应验，但Hero最终获胜",
+    "points": [
+     "WST前期一血预测准确，但Hero后期翻盘。",
+     "解说调侃百炼又装又菜，落尘被标记为弱者。",
+     "Hero团战推塔后获胜，解说恭喜南通Hero。"
+    ],
+    "risk": 1
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期优势但未能转化为胜利",
+     "points": [
+      "WST拿到一血，但后期团战失利。",
+      "百炼被评价为又装又菜，表现不佳。"
+     ],
+     "quotes": [
+      {
+       "text": "这个百炼是又装又菜",
+       "start_ms": 1051690,
+       "speaker": "up",
+       "raw_text": "这个百炼是又装又菜"
+      }
+     ],
+     "risk": 2
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "后期团战翻盘，成功获胜",
+     "points": [
+      "Hero白清被动没逼出但奶了一口，稳住局势。",
+      "Hero团战推塔后获胜，解说恭喜。"
+     ],
+     "quotes": [],
+     "risk": 0
+    }
+   ],
+   "players": [
+    {
+     "name": "百炼",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "又装又菜，表现糟糕",
+     "points": [
+      "前期收掉Hero玖熙，但后续被批评。",
+      "解说直接评价又装又菜。"
+     ],
+     "highlight": "收掉Hero玖熙",
+     "lowlight": "被评价又装又菜",
+     "quotes": [
+      {
+       "text": "这个百炼是又装又菜",
+       "start_ms": 1051690,
+       "speaker": "up",
+       "raw_text": "这个百炼是又装又菜"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "落尘",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "被标记为弱者，表现不佳",
+     "points": [
+      "落尘被标记为弱者，解说指出。"
+     ],
+     "highlight": "",
+     "lowlight": "被标记为弱者",
+     "quotes": [
+      {
+       "text": "特别扎堆落尘被标记为弱者了",
+       "start_ms": 1232010,
+       "speaker": "up",
+       "raw_text": "特别扎堆落尘被标记为弱者了"
+      }
+     ],
+     "risk": 3
+    }
+   ],
+   "blame": null,
+   "golden_quotes": [
+    {
+     "text": "这个百炼是又装又菜",
+     "start_ms": 1051690,
+     "context": "评价百炼表现",
+     "speaker": "up",
+     "raw_text": "这个百炼是又装又菜"
+    }
+   ]
+  },
+  {
+   "game_no": 4,
+   "page": 44,
+   "bp": {
+    "headline": "BP无亮点，双方阵容常规",
+    "rating": 3,
+    "points": [
+     "WST阵容偏后期，前期缺乏压制力",
+     "Hero阵容更均衡，前中后期都有发力点"
+    ],
+    "predictions": [],
+    "risk": 0
+   },
+   "flow": {
+    "early": "百炼拿一血后装被抓，WST前期小劣",
+    "mid": "WST抢龙团灭Hero，但随后被海诺双杀反打",
+    "late": "WST纪律性差，上野脱节，Hero稳扎稳打拿下",
+    "turning_points": [
+     {
+      "desc": "WST抢龙团灭Hero，局势逆转",
+      "quote": null
+     },
+     {
+      "desc": "海诺双杀，Hero反打成功",
+      "quote": null
+     }
+    ],
+    "risk": 0
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "WST纪律性差，Hero轻松拿下",
+    "points": [
+     "WST上野脱节，配合跟不上",
+     "Hero虽有小失误，但整体碾压"
+    ],
+    "risk": 0
+   },
+   "teams": [
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "纪律性差，半死不活，被零封在即",
+     "points": [
+      "上野一人来一下，毫无纪律性",
+      "打得半死不活，缺乏血性"
+     ],
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "虽有小失误，但整体碾压WST",
+     "points": [
+      "海诺双杀关键反打",
+      "坦然为救队友牺牲自己"
+     ],
+     "quotes": [
+      {
+       "text": "那你们坦然为了救海诺把自己埋了，手断了，摸不到吸一波对面的注意力，那都要被扎死的。",
+       "start_ms": 1292810,
+       "speaker": "up",
+       "raw_text": "那你们坦然为了救韩诺把自己埋了，手断了，摸不到吸一波对面的注意力，那都要被扎死的。"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "players": [
+    {
+     "name": "百炼",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "装过头，拿一血后被抓掉点",
+     "points": [
+      "前期拿一血后装，被抓掉点",
+      "后续又装，再次被抓"
+     ],
+     "highlight": "拿下一血",
+     "lowlight": "两次装被抓掉点",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "沉欢",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "猫咪操作失误，导致团战劣势",
+     "points": [
+      "关键时刻猫咪操作失误"
+     ],
+     "highlight": "",
+     "lowlight": "操作失误导致阵型崩溃",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "白清",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "纪律性差，拖累团队",
+     "points": [
+      "纪律性差，多次掉点"
+     ],
+     "highlight": "",
+     "lowlight": "纪律性差",
+     "quotes": [
+      {
+       "text": "白清不仅纪律性差",
+       "start_ms": 1100660,
+       "speaker": "up",
+       "raw_text": "白清不仅纪律性差"
+      }
+     ],
+     "risk": 0
+    },
+    {
+     "name": "坦然",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "为救队友牺牲自己，团队精神",
+     "points": [
+      "为救海诺牺牲自己，吸引火力"
+     ],
+     "highlight": "牺牲救队友",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "那你们坦然为了救海诺把自己埋了，手断了，摸不到吸一波对面的注意力，那都要被扎死的。",
+       "start_ms": 1292810,
+       "speaker": "up",
+       "raw_text": "那你们坦然为了救韩诺把自己埋了，手断了，摸不到吸一波对面的注意力，那都要被扎死的。"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "WST上野纪律性差，配合脱节",
+    "main": [
+     {
+      "name": "百炼",
+      "reason": "拿一血后装，两次被抓掉点"
+     },
+     {
+      "name": "沉欢",
+      "reason": "猫咪操作失误，导致团战劣势"
+     }
+    ],
+    "risk": 0
+   },
+   "golden_quotes": [
+    {
+     "text": "四分钟你别看我在网上跟个跟个跟着个畜生一样，天天骂我。在线下的时候也是独立为主的，太远了，而且线下就是贴脸了，贴脸就不要骂了三中，除非你打的特别特别特别特别的狗屎。",
+     "start_ms": 680910,
+     "context": "解说自嘲线下鼓励选手",
+     "speaker": "up",
+     "raw_text": "四分钟你别看我在网上跟个跟个跟着个畜生一样，天天骂我。在线下的时候也是独立为主的，太远了，而且线下就是贴脸了，贴脸就不要骂了三中，除非你打的特别特别特别特别的狗屎。"
+    },
+    {
+     "text": "不可能让三追死的让三追四，我给黑肉出歌，脸都不要了，被k甲让他追后安澜的。",
+     "start_ms": 1651060,
+     "context": "毒奶称不可能让三追四",
+     "speaker": "up",
+     "raw_text": "不可能让三最死的让三追四，我给黑肉出歌，脸都不要了，被k甲让他追后安澜的。"
+    }
+   ]
+  },
+  {
+   "game_no": 5,
+   "page": 45,
+   "bp": null,
+   "flow": {
+    "early": "落尘被击杀，Hero前期劣势，但WST未能扩大优势。",
+    "mid": "安澜吕布跳大砸中两人，但被拉扯；玖熙小乔找到机会击杀，Hero稳住局势。",
+    "late": "WST持续掉点，Hero推进一波，吕布被击杀后Hero直接结束比赛。",
+    "turning_points": [
+     {
+      "desc": "玖熙小乔击杀WST关键C位，Hero逆转劣势",
+      "quote": {
+       "text": "我去玖熙这站位给小乔找到一波机会呀",
+       "start_ms": 1116670,
+       "speaker": "up",
+       "raw_text": "我去九七这站位给小乔找到一波机会呀"
+      }
+     },
+     {
+      "desc": "WST持续掉点，Hero一波推进",
+      "quote": null
+     },
+     {
+      "desc": "吕布被击杀，Hero终结比赛",
+      "quote": null
+     }
+    ],
+    "risk": 0
+   },
+   "overall": {
+    "sentiment": "好评",
+    "rating": 4,
+    "headline": "Hero韧性拉满，4:1拿下卡位赛",
+    "points": [
+     "Hero前期劣势但通过团战翻盘，展现强队韧性",
+     "玖熙小乔关键击杀成为转折点",
+     "WST后期持续掉点，葬送好局"
+    ],
+    "risk": 0
+   },
+   "teams": [
+    {
+     "name": "南通Hero久竞",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "逆风翻盘，4:1获胜",
+     "points": [
+      "前期落尘被击杀，但团队稳住节奏",
+      "玖熙小乔找到机会，Hero逆转局势",
+      "后期一波推进，干净利落结束比赛"
+     ],
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "WST",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期优势但后期掉点，被翻盘",
+     "points": [
+      "安澜吕布跳大砸中两人，但被拉扯",
+      "后期持续掉点，无法终结比赛",
+      "吕布被击杀后直接输掉比赛"
+     ],
+     "quotes": [],
+     "risk": 0
+    }
+   ],
+   "players": [
+    {
+     "name": "落尘",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "前期被击杀，导致Hero劣势",
+     "points": [
+      "前期被击杀，Hero陷入被动",
+      "后期团战表现一般，未打出亮眼操作"
+     ],
+     "highlight": "",
+     "lowlight": "前期被击杀，局势不利",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "安澜",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "吕布跳大亮眼但被拉扯，后期被击杀",
+     "points": [
+      "吕布跳大砸中两人，但被三人拉扯",
+      "后期被击杀，导致WST输掉比赛"
+     ],
+     "highlight": "吕布跳大砸中两人",
+     "lowlight": "后期被击杀，葬送比赛",
+     "quotes": [],
+     "risk": 0
+    },
+    {
+     "name": "玖熙",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "小乔找到机会击杀，逆转局势",
+     "points": [
+      "小乔站位找到机会，击杀WST关键C位",
+      "帮助Hero稳住局势，最终获胜"
+     ],
+     "highlight": "小乔找到机会击杀",
+     "lowlight": "",
+     "quotes": [
+      {
+       "text": "我去玖熙这站位给小乔找到一波机会呀",
+       "start_ms": 1116670,
+       "speaker": "up",
+       "raw_text": "我去九七这站位给小乔找到一波机会呀"
+      }
+     ],
+     "risk": 0
+    }
+   ],
+   "blame": {
+    "headline": "WST后期掉点，葬送优势",
+    "main": [
+     {
+      "name": "安澜",
+      "reason": "吕布被击杀，导致WST被一波"
+     }
+    ],
+    "risk": 0
+   },
+   "golden_quotes": [
+    {
+     "text": "好不容易想体验一下轻薄本，买个机械革命给我难受死了",
+     "start_ms": 891890,
+     "context": "解说吐槽笔记本售后",
+     "speaker": "up",
+     "raw_text": "好不容易想体验一下轻薄本，买个机械革命给我难受死了"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "复杂",
+   "rating": 4,
+   "headline": "Hero韧性拉满，4:1拿下卡位赛",
+   "points": [
+    "Hero前期屡陷劣势，但靠团战翻盘展现强队韧性",
+    "WST前两局浪输葬送好局，后三局纪律性崩盘",
+    "决胜局玖熙小乔关键击杀，Hero干净利落终结"
+   ],
+   "risk": 1
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "WST浪输，Hero绝地翻盘险胜"
+   },
+   {
+    "game_no": 2,
+    "one_line": "Hero险胜，WST莽撞葬送好局"
+   },
+   {
+    "game_no": 3,
+    "one_line": "WST一血预测应验，但Hero后期翻盘获胜"
+   },
+   {
+    "game_no": 4,
+    "one_line": "WST纪律性差，Hero轻松碾压拿下"
+   },
+   {
+    "game_no": 5,
+    "one_line": "Hero韧性拉满，4:1拿下卡位赛"
+   }
+  ],
+  "teams": [
+   {
+    "name": "南通Hero久竞",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "逆风翻盘，4:1获胜",
+    "points": [
+     "前期屡陷劣势，但团战翻盘能力极强",
+     "Silver五杀戈娅、玖熙小乔关键击杀成转折",
+     "决胜局干净利落，展现强队韧性"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "WST",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "前期优势，后期浪输葬送好局",
+    "points": [
+     "前两局浪输，后三局纪律性崩盘",
+     "百炼个人节奏凌驾团队，多次上头送节奏",
+     "后期持续掉点，无法终结比赛"
+    ],
+    "risk": 1
+   }
+  ],
+  "players": [
+   {
+    "name": "百炼",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "前期无敌，后期浪输葬送好局",
+    "points": [
+     "第一局镜前期切后排无人能挡，但后期没出疾跑鞋逃生慢",
+     "第二局夏侯惇个人节奏上头，多次送节奏",
+     "第三、四局被评价又装又菜，多次被抓掉点",
+     "整场表现高开低走，关键局拖累团队"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "落尘",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "前期被标记弱者，后期表现一般",
+    "points": [
+     "第二局橘右京经济碾压，节奏压制亮眼",
+     "第三局被标记为弱者，表现不佳",
+     "第五局前期被击杀，导致Hero劣势",
+     "整场表现起伏大，关键局未能挺身而出"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "Silver",
+    "sentiment": "好评",
+    "rating": 5,
+    "verdict": "五杀戈娅翻盘，进攻性如妖刀",
+    "points": [
+     "第二局戈娅五杀翻盘，关键先生",
+     "前期稳健发育，团战输出爆炸",
+     "整场表现稳定，是Hero获胜核心"
+    ],
+    "risk": 0
+   },
+   {
+    "name": "坦然",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "芈月分带翻盘，牺牲精神亮眼",
+    "points": [
+     "第一局芈月关键团战二连击破翻盘",
+     "第四局为救队友牺牲自己，团队精神",
+     "整场表现稳定，多次关键操作"
+    ],
+    "risk": 0
+   },
+   {
+    "name": "萌元",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "关键失误导致团灭，整场低迷",
+    "points": [
+     "第一局敖隐无技能上前被开，导致团灭",
+     "后续局表现平平，未能弥补失误",
+     "整场缺乏稳定输出，拖累团队"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "安澜",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "吕布跳大亮眼，但后期被击杀葬送比赛",
+    "points": [
+     "第一局吕布该给进不给进，导致团战失利",
+     "第五局吕布跳大砸中两人，但被拉扯后击杀",
+     "整场表现高开低走，关键局失误致命"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "玖熙",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "小乔关键击杀逆转局势",
+    "points": [
+     "第二局嬴政前期伤害爆炸，压制WST",
+     "第五局小乔找到机会击杀，逆转局势",
+     "整场表现稳定，关键局挺身而出"
+    ],
+    "risk": 0
+   },
+   {
+    "name": "白清",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "纪律性差，多次掉点拖累团队",
+    "points": [
+     "第四局纪律性差，多次掉点",
+     "整场表现不稳定，未能提供稳定辅助"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "沉欢",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "猫咪操作失误，导致团战劣势",
+    "points": [
+     "第四局猫咪关键时刻操作失误",
+     "整场表现低迷，未能打出应有作用"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "WST浪输与纪律性差葬送好局",
+   "main": [
+    {
+     "name": "百炼",
+     "reason": "个人节奏上头，多次送节奏"
+    },
+    {
+     "name": "萌元",
+     "reason": "关键失误导致团灭"
+    },
+    {
+     "name": "安澜",
+     "reason": "后期被击杀，葬送比赛"
+    }
+   ],
+   "risk": 1
+  },
+  "risk": 1
+ },
+ "model": "deepseek-chat"
+}

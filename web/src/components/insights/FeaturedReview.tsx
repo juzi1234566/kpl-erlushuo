@@ -31,7 +31,7 @@ export default function FeaturedReview({
   review: FR;
   gameStats?: Record<number, GameStats>;
 }) {
-  const { payload: p, cross, caster, bvid, page_start: page } = review;
+  const { payload: p, caster, bvid, page_start: page } = review;
   const preds = p.prediction_check || [];
   const hit = preds.filter((x) => x.verdict === "应验").length;
 
@@ -168,39 +168,6 @@ export default function FeaturedReview({
         </section>
       )}
 
-      {/* 交叉验证：主笔的判断不是孤证 */}
-      {((cross?.supports || []).length > 0 || (cross?.counters || []).length > 0) && (
-        <section className="plate px-6 py-7 md:px-10 md:py-8">
-          <h3 className="mb-2 text-lg tracking-wide">其他解说怎么看</h3>
-          <p className="mb-5 text-xs text-faint">同场其他二路解说的独立结论，用于印证或对照</p>
-          {(cross?.supports || []).length > 0 && (
-            <div className="mb-5">
-              <p className="tag tag--accent mb-3">观点一致</p>
-              <div className="space-y-2.5">
-                {cross!.supports!.map((s, i) => (
-                  <p key={i} className="text-sm leading-relaxed">
-                    <span className="font-medium">{s.caster}</span>
-                    <span className="ml-2 text-muted">{s.point}</span>
-                  </p>
-                ))}
-              </div>
-            </div>
-          )}
-          {(cross?.counters || []).length > 0 && (
-            <div>
-              <p className="tag text-seal mb-3">看法不同</p>
-              <div className="space-y-2.5">
-                {cross!.counters!.map((s, i) => (
-                  <p key={i} className="text-sm leading-relaxed">
-                    <span className="font-medium">{s.caster}</span>
-                    <span className="ml-2 text-muted">{s.point}</span>
-                  </p>
-                ))}
-              </div>
-            </div>
-          )}
-        </section>
-      )}
     </article>
   );
 }

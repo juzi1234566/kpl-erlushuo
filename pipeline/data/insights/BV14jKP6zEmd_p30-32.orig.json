@@ -1,0 +1,504 @@
+{
+ "bvid": "BV14jKP6zEmd",
+ "pages": [
+  30,
+  31,
+  32
+ ],
+ "caster": "时间",
+ "match_id": "2026071802",
+ "games": [
+  {
+   "game_no": 1,
+   "page": 30,
+   "bp": {
+    "headline": "DYG阵容智取型，应避战",
+    "rating": 3,
+    "points": [
+     "DYG阵容是智取型，应有逃跑姿态",
+     "正面硬刚不符合阵容特性"
+    ],
+    "predictions": [
+     {
+      "text": "DYG不会被零封",
+      "start_ms": 2416440,
+      "verdict": "打脸",
+      "note": "实际比分3:0",
+      "speaker": "up",
+      "raw_text": "DYG不会被零封"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "前期DYG操作混乱，缺乏凝聚力",
+    "mid": "射辅尽力，中期表现不错",
+    "late": "DYG心态崩盘，RNG.M轻松取胜",
+    "turning_points": [
+     {
+      "desc": "小乐激进操作丢龙王",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "DYG心态崩盘，RNG.M完胜",
+    "points": [
+     "DYG队伍氛围不对，缺乏凝聚力",
+     "不相信队友导致节奏散乱",
+     "操作过于激进，多次致命失误"
+    ],
+    "risk": 3
+   },
+   "teams": [
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "射辅尽力，团队配合默契",
+     "points": [
+      "射辅中期表现出色",
+      "团队配合默契，抓住DYG失误"
+     ],
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "深圳DYG",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "心态崩盘，操作混乱，毫无凝聚力",
+     "points": [
+      "队伍氛围不对，缺乏凝聚力",
+      "不相信队友，节奏散乱",
+      "操作激进，多次致命失误"
+     ],
+     "quotes": [
+      {
+       "text": "这DYG现在氛围真不对。这队伍真是绝望了，而且打出了一点凝聚力都没有了。",
+       "start_ms": 1724570,
+       "speaker": "up",
+       "raw_text": "这DYG现在氛围真不对。这队伍真是绝望了，而且打出了一点凝聚力都没有了。"
+      }
+     ],
+     "risk": 4
+    }
+   ],
+   "players": [
+    {
+     "name": "落空",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "盾山操作出色，拆塔关键",
+     "points": [
+      "盾山开智操作很好",
+      "拆塔也很关键"
+     ],
+     "highlight": "盾山开智操作出色",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "方羽",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "站位问题，过于激进",
+     "points": [
+      "站位过于靠后，缺乏谨慎",
+      "操作不够稳定"
+     ],
+     "highlight": "无",
+     "lowlight": "站位激进",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "小乐",
+     "sentiment": "差评",
+     "rating": 1,
+     "verdict": "操作激进，多次失误",
+     "points": [
+      "激进操作导致被单杀",
+      "多次失误丢掉关键资源"
+     ],
+     "highlight": "无",
+     "lowlight": "激进丢龙王",
+     "quotes": [],
+     "risk": 3
+    }
+   ],
+   "blame": {
+    "headline": "DYG心态与操作双重崩盘",
+    "main": [
+     {
+      "name": "小乐",
+      "reason": "激进操作导致丢掉关键资源"
+     },
+     {
+      "name": "DYG团队",
+      "reason": "缺乏凝聚力，不相信队友"
+     }
+    ],
+    "risk": 4
+   },
+   "golden_quotes": []
+  },
+  {
+   "game_no": 3,
+   "page": 32,
+   "bp": {
+    "headline": "DYG阵容贪婪，RNG.M标准",
+    "rating": 3,
+    "points": [
+     "DYG阵容既要带线又要打正面，中路线权不足",
+     "RNG.M选马超打正面，补坦边，张飞保镖",
+     "嬴政清线快，虞姬自保，阵容标准"
+    ],
+    "predictions": [
+     {
+      "text": "DYG这把能赢我吃啊",
+      "start_ms": 441440,
+      "verdict": "打脸",
+      "note": "RNG.M 3:0 胜",
+      "speaker": "up",
+      "raw_text": "DYG这把能赢我吃啊"
+     },
+     {
+      "text": "这把DYG有希望可以准备下一把了，感觉这把基本上基本上稳了啊",
+      "start_ms": 1043440,
+      "verdict": "打脸",
+      "note": "RNG.M 3:0 胜",
+      "speaker": "up",
+      "raw_text": "这把DYG有希望可以准备下一把了，感觉这把基本上基本上稳了啊"
+     }
+    ],
+    "risk": 2
+   },
+   "flow": {
+    "early": "RNG.M经济领先，但操之过急想击杀关键目标",
+    "mid": "壶神狂铁激进想杀项羽，伤害不够被反杀",
+    "late": "极光虞姬抢红龙，航航马超一枪戳死老虎",
+    "turning_points": [
+     {
+      "desc": "壶神狂铁想杀项羽被反杀",
+      "quote": {
+       "text": "狂铁老想杀这个项羽壶神，你怎么回事？是不是忘记初心了？壶神壶神壶神又没血了",
+       "start_ms": 888480,
+       "speaker": "up",
+       "raw_text": "狂铁老想杀这个项羽壶神，你怎么回事？是不是忘记初心了？壶神壶神壶神又没血了"
+      }
+     },
+     {
+      "desc": "极光虞姬抢到红龙形成夹击",
+      "quote": null
+     }
+    ],
+    "risk": 3
+   },
+   "overall": {
+    "sentiment": "差评",
+    "rating": 2,
+    "headline": "DYG急躁失误，RNG.M稳扎稳打",
+    "points": [
+     "DYG团战不等人，过于急躁",
+     "RNG.M替补联盟配合默契",
+     "壶神激进操作多次失误"
+    ],
+    "risk": 2
+   },
+   "teams": [
+    {
+     "name": "深圳DYG",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "阵容贪婪，团战急躁，输在细节",
+     "points": [
+      "阵容既要带线又要打正面，中路线权不足",
+      "团战不等人，过于急躁",
+      "运营不错，但关键时刻失误"
+     ],
+     "quotes": [],
+     "risk": 3
+    },
+    {
+     "name": "上海RNG.M",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "替补联盟发挥稳定，抓住机会",
+     "points": [
+      "阵容标准，马超打正面，补坦边",
+      "经济领先时稳扎稳打",
+      "抓住DYG急躁失误扩大优势"
+     ],
+     "quotes": [
+      {
+       "text": "他们这个五人组确实是失忆者联盟啊，都是替补替补联盟啊。他们这个五人组的话有点夸张了",
+       "start_ms": 1725530,
+       "speaker": "up",
+       "raw_text": "他们这个五人组确实是失忆者联盟啊，都是替补替补联盟啊。他们这个五人组的话有点夸张了"
+      }
+     ],
+     "risk": 2
+    }
+   ],
+   "players": [
+    {
+     "name": "壶神",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "激进操作导致多次失误",
+     "points": [
+      "节奏带的一般，立功心切",
+      "狂铁想杀项羽但伤害不够",
+      "多次激进操作被击杀"
+     ],
+     "highlight": "狂铁开团尝试",
+     "lowlight": "激进操作多次被杀",
+     "quotes": [
+      {
+       "text": "狂铁老想杀这个项羽壶神，你怎么回事？是不是忘记初心了？壶神壶神壶神又没血了",
+       "start_ms": 888480,
+       "speaker": "up",
+       "raw_text": "狂铁老想杀这个项羽壶神，你怎么回事？是不是忘记初心了？壶神壶神壶神又没血了"
+      }
+     ],
+     "risk": 3
+    },
+    {
+     "name": "落空",
+     "sentiment": "差评",
+     "rating": 2,
+     "verdict": "赵怀真操作太贪，把自己吸死",
+     "points": [
+      "赵怀真大招太贪",
+      "想吸三个人的输出",
+      "结果把自己吸死"
+     ],
+     "highlight": "大招吸收敌方输出",
+     "lowlight": "贪心把自己吸死",
+     "quotes": [],
+     "risk": 2
+    },
+    {
+     "name": "方羽",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "马超表现亮眼，是捕虎人",
+     "points": [
+      "马超表现不错",
+      "团战输出稳定",
+      "是捕虎人"
+     ],
+     "highlight": "马超一枪戳死老虎",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "极光",
+     "sentiment": "好评",
+     "rating": 4,
+     "verdict": "虞姬抢红龙，形成夹击",
+     "points": [
+      "虞姬抢到红龙",
+      "经济持平",
+      "与龙人交换形成夹击"
+     ],
+     "highlight": "抢到红龙形成夹击",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    },
+    {
+     "name": "航航",
+     "sentiment": "中立",
+     "rating": 3,
+     "verdict": "马超表现稳定",
+     "points": [
+      "马超表现稳定",
+      "赤诚的替补",
+      "团战输出不错"
+     ],
+     "highlight": "马超一枪戳死老虎",
+     "lowlight": "无",
+     "quotes": [],
+     "risk": 1
+    }
+   ],
+   "blame": {
+    "headline": "DYG急躁失误导致失利",
+    "main": [
+     {
+      "name": "落空",
+      "reason": "赵怀真操作太贪，想吸三个人的输出结果把自己吸死"
+     },
+     {
+      "name": "壶神",
+      "reason": "狂铁激进想杀项羽但伤害不够，导致自己被击杀"
+     },
+     {
+      "name": "DYG团队",
+      "reason": "团战不等人，过于急躁，没有等姜子牙有血就开团"
+     }
+    ],
+    "risk": 3
+   },
+   "golden_quotes": [
+    {
+     "text": "所以我建议有些有些教练不要闭门造车了啊，平时多看一下比赛好吧，不行，兼职一下二路嘛",
+     "start_ms": 715640,
+     "context": "调侃教练",
+     "speaker": "up",
+     "raw_text": "所以我建议有些有些教练不要闭门造车了啊，平时多看一下比赛好吧，不行，兼职一下二路嘛"
+    },
+    {
+     "text": "赵怀真大招就是一个真龙，知道吧？可以吸收飞行物，飞行物就是柴火是吧？柴火把蒸笼里面的小笼包",
+     "start_ms": 854320,
+     "context": "调侃赵怀真",
+     "speaker": "up",
+     "raw_text": "赵怀真大招就是一个真龙，知道吧？可以吸收飞行物，飞行物就是柴火是吧？柴火把蒸笼里面的小笼包"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "overall": {
+   "sentiment": "差评",
+   "rating": 2,
+   "headline": "DYG全面溃败，RNG.M完胜",
+   "points": [
+    "DYG心态与操作双重崩盘",
+    "RNG.M射辅稳定发挥",
+    "DYG急躁失误频发",
+    "RNG.M抓住机会扩大优势"
+   ],
+   "risk": 3
+  },
+  "games_brief": [
+   {
+    "game_no": 1,
+    "one_line": "DYG心态崩盘，RNG.M完胜"
+   },
+   {
+    "game_no": 3,
+    "one_line": "DYG急躁失误，RNG.M稳扎稳打"
+   }
+  ],
+  "teams": [
+   {
+    "name": "上海RNG.M",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "射辅稳定，团队配合默契",
+    "points": [
+     "射辅中期表现出色，团战稳定",
+     "替补联盟发挥超预期，抓住机会"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "深圳DYG",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "心态崩盘，操作混乱，毫无凝聚力",
+    "points": [
+     "队伍氛围不对，缺乏凝聚力",
+     "团战急躁，不相信队友，多次致命失误"
+    ],
+    "risk": 4
+   }
+  ],
+  "players": [
+   {
+    "name": "落空",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "盾山出色，赵怀真失误",
+    "points": [
+     "盾山开智操作出色，拆塔关键",
+     "赵怀真操作太贪，把自己吸死"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "方羽",
+    "sentiment": "复杂",
+    "rating": 3,
+    "verdict": "马超亮眼但整体不稳",
+    "points": [
+     "马超表现不错，团战输出稳定",
+     "站位过于靠后，缺乏谨慎"
+    ],
+    "risk": 2
+   },
+   {
+    "name": "小乐",
+    "sentiment": "差评",
+    "rating": 1,
+    "verdict": "激进操作，多次致命失误",
+    "points": [
+     "激进操作导致被单杀",
+     "多次失误丢掉关键资源"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "壶神",
+    "sentiment": "差评",
+    "rating": 2,
+    "verdict": "激进操作导致多次失误",
+    "points": [
+     "节奏带的一般，立功心切",
+     "狂铁想杀项羽但伤害不够"
+    ],
+    "risk": 3
+   },
+   {
+    "name": "极光",
+    "sentiment": "好评",
+    "rating": 4,
+    "verdict": "虞姬抢红龙，形成夹击",
+    "points": [
+     "虞姬抢到红龙，经济持平",
+     "与龙人交换形成夹击"
+    ],
+    "risk": 1
+   },
+   {
+    "name": "航航",
+    "sentiment": "中立",
+    "rating": 3,
+    "verdict": "马超表现稳定",
+    "points": [
+     "马超表现稳定，团战输出不错",
+     "赤诚的替补，表现中规中矩"
+    ],
+    "risk": 1
+   }
+  ],
+  "blame": {
+   "headline": "DYG心态与操作双重崩盘",
+   "main": [
+    {
+     "name": "小乐",
+     "reason": "激进操作导致丢掉关键资源"
+    },
+    {
+     "name": "落空",
+     "reason": "赵怀真操作太贪，想吸三个人的输出结果把自己吸死"
+    },
+    {
+     "name": "DYG团队",
+     "reason": "缺乏凝聚力，不相信队友，团战急躁"
+    }
+   ],
+   "risk": 4
+  },
+  "risk": 3
+ },
+ "model": "glm-4.5-flash"
+}
