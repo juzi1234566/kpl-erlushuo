@@ -8,13 +8,14 @@ import Ornament from "@/components/Ornament";
 import FeedbackWidget from "@/components/FeedbackWidget";
 
 export const metadata: Metadata = {
-  title: "KPL二路说 · 二路解说观点聚合",
+  title: "KPL二路说 · 每场比赛一篇敢下判断的复盘",
   description:
-    "比赛打得怎么样，听二路解说怎么说。AI 自动聚合各家二路视频观点：BP 点评、选手评价、赛后复盘、金句时刻（非官方粉丝站）。",
+    "把二路解说直播里的判断整理成能读的赛评：BP 思路、逐局转折、胜负手与预测对账，每条原话可跳回原视频（非官方粉丝站）。",
 };
 
 const NAV = [
-  { href: "/matches", label: "赛程与观点" },
+  { href: "/matches", label: "全部赛评" },
+  { href: "/casters/%E6%97%B6%E9%97%B4", label: "时间" },
   { href: "/about", label: "关于" },
 ];
 
