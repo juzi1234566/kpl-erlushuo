@@ -187,6 +187,64 @@ export async function fetchFeaturedReview(matchId: string): Promise<FeaturedRevi
   }
 }
 
+export type CasterReviewItem = {
+  match_id: string;
+  verdict: string;
+  start_time: string | null;
+  team1: string;
+  team2: string;
+  score1: number | null;
+  score2: number | null;
+  games: number;
+};
+
+/** 某位主笔的全部赛评（作品集页用） */
+export async function fetchCasterReviews(caster: string): Promise<CasterReviewItem[]> {
+  const sb = getSupabase();
+  if (!sb) return [];
+  try {
+    const { data: rows } = await sb
+      .from("featured_reviews")
+      .select("match_id,payload")
+      .eq("caster", caster)
+      .eq("status", "approved")
+      .limit(500);
+    if (!rows?.length) return [];
+
+    const ids = rows.map((r) => r.match_id);
+    const { data: matches } = await sb
+      .from("matches")
+      .select("id,start_time,team1_id,team2_id,score1,score2")
+      .in("id", ids);
+    const teamIds = [
+      ...new Set((matches || []).flatMap((m) => [m.team1_id, m.team2_id]).filter(Boolean)),
+    ] as string[];
+    const { data: teamRows } = await sb.from("teams").select("id,name").in("id", teamIds);
+    const names: Record<string, string> = {};
+    for (const t of teamRows || []) names[t.id] = t.name;
+    const matchOf = new Map((matches || []).map((m) => [m.id, m]));
+
+    return rows
+      .map((r) => {
+        const m = matchOf.get(r.match_id);
+        const p = (r.payload || {}) as FeaturedPayload;
+        return {
+          match_id: r.match_id,
+          verdict: (p.verdict || "").replace(/\*\*/g, ""),
+          start_time: m?.start_time ?? null,
+          team1: (m?.team1_id && names[m.team1_id]) || "待定",
+          team2: (m?.team2_id && names[m.team2_id]) || "待定",
+          score1: m?.score1 ?? null,
+          score2: m?.score2 ?? null,
+          games: (p.games || []).length,
+        };
+      })
+      .sort((a, b) => (b.start_time || "").localeCompare(a.start_time || ""));
+  } catch {
+    return [];
+  }
+}
+
 /** 本地产出兜底（表还没建 / 还没上云时也能预览） */
 export async function fetchLocalFeatured(matchId: string): Promise<FeaturedReview | null> {
   try {

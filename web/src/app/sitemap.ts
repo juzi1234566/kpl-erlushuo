@@ -59,7 +59,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }));
 
-    return [...base, ...matchUrls, ...playerUrls];
+    // 解说合集页：直接发给解说本人看的作品集，也是长期入口
+    const { data: casterRows } = await sb
+      .from("featured_reviews")
+      .select("caster")
+      .eq("status", "approved")
+      .limit(500);
+    const casters = [...new Set((casterRows || []).map((r) => r.caster).filter(Boolean))];
+    const casterUrls: MetadataRoute.Sitemap = casters.map((c) => ({
+      url: `${SITE}/casters/${encodeURIComponent(c)}`,
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    }));
+
+    return [...base, ...casterUrls, ...matchUrls, ...playerUrls];
   } catch {
     return base;
   }

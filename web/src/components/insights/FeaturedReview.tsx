@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { FeaturedReview as FR, GameStats } from "@/lib/insights";
 import GameReviews from "./GameReviews";
 import { biliUrl } from "@/lib/insights";
@@ -42,7 +43,14 @@ export default function FeaturedReview({
         <div className="mb-5 flex flex-wrap items-center gap-3">
           <span className="tag tag--accent">本场赛评</span>
           <span className="text-[15px]">
-            以 <span className="text-lg font-semibold tracking-wide">{caster}</span> 的视角
+            以{" "}
+            <Link
+              href={`/casters/${encodeURIComponent(caster)}`}
+              className="text-lg font-semibold tracking-wide underline-offset-4 hover:underline"
+            >
+              {caster}
+            </Link>{" "}
+            的视角
           </span>
           {bvid && (
             <a
