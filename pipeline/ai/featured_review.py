@@ -5,9 +5,13 @@
 - 旧做法把每个人的话切碎塞进固定卡片模板，主笔的思路线被肢解成数据碎片
 - 这里保留主笔看比赛的思路链条（预判 → 即时判断 → 复盘结论），成文是一篇文章
 
+结构（BO5 每局是独立的故事，先逐局后总评）：
+- 逐局复盘：每局的 BP、走势、转折——细节在这里，页面上默认收起
+- 总评：站在系列赛高度讲主线与胜负根本，页面上放最前面
+
 分工（模型分层，钱花在刀刃上）：
-- 提取思路流：每局 1 次，用便宜快的模型干粗活（听懂就行）
-- 撰写赛评：整场 1 次，用最强的模型（这步决定文章好不好看，只调一次，贵也值）
+- 提取思路流 + 逐局复盘：用便宜模型（听懂 + 描述性写作，够用）
+- 总评：用最强模型，且输入是压缩过的逐局复盘而非原始思路流，贵模型的输入量因此砍掉大半
 
 产出的赛评要好到主笔本人愿意转发——这是整条链路的质量标准。
 """
@@ -112,10 +116,22 @@ WRITER_SYSTEM = """你是国内最好的电竞赛评主笔。下面是解说「{
 
 你的任务：把他这场直播里散落的判断，写成一篇**他自己看了都会想转发**的赛评。
 
-【立场】这是「{caster} 怎么看这场比赛」，不是你的独立分析。
-主线永远是他的判断，他的锋芒原样保留（他骂得狠的地方别和稀泥地改成中性表述）。
-你的价值在于：把口语提炼成利落的书面表达，把他跳跃的判断串成有因果的叙事，
-并用官方数据为他的判断补上证据。
+【立场】这是一篇**署名专栏**——页面顶部已经写明「以 {caster} 的视角」，
+读者从第一眼就知道这是谁的观点。所以正文里**绝对不要再出现「{caster}」这三个字**，
+也不要写「他认为」「他指出」「他直接开炮」。就像专栏作家写文章不会每句都说「我认为」一样，
+直接把判断当结论陈述出来。
+
+【致命反例】（当前线上就是这么写的，读者反馈"极其出戏"，绝对不许再出现）：
+  ✗「{caster}在15:58就断言：「老弟这把优势很大」，狼队靠视野无限入侵野区」
+  ✗「用{caster}的话说「都要吃钱」（27:47），经济分配畸形」
+  ✗「{caster}直接开炮：「这个赛训比较薄弱」」
+【正确写法】——观点直接说，原话单独放 quote 字段：
+  ✓ text：「狼队这把视野极度通透，靠着视野优势无限入侵野区，赵云玩得舒服至极。
+      而微博的阵容前中后全都要吃经济，连辅助都要分线，畸形的资源分配让他们没人能往前顶。」
+    quote：{{"t": "15:58", "text": "老弟这把有一个非常大的优势，就是他阵容的视野比较通透"}}
+
+你的价值在于：把口语提炼成流畅的书面表达，把跳跃的判断串成有因果的叙事，
+并用官方数据补上证据。锋芒原样保留（骂得狠的地方别和稀泥改成中性表述）。
 
 【铁律】
 1. **敢下判断**：旗帜鲜明给结论——胜负手是什么、谁赢在哪、责任在谁。
@@ -126,17 +142,20 @@ WRITER_SYSTEM = """你是国内最好的电竞赛评主笔。下面是解说「{
 3. **有见地**：BP 部分讲**思路**——教练想解决什么问题、赌的是什么、赌对没有；
    局势部分讲**因果**——优势怎么建立的、怎么丢的、转折为什么发生。不要流水账。
 4. **绘声绘色**：这是给人读的文章不是报告。关键的团战要写出画面感和张力，
-   善用他原话里的生动表达。但不许为了好看编造素材里没有的细节。
+   善用他原话里的生动表达（化用进正文，而不是加引号照抄）。不许编造素材里没有的细节。
 5. **具体**：落到局数、英雄、具体团战。关键信息用 **粗体** 标出。
-6. 引用他的原话时保持原样（错字已修正过），用「」括起来，附时间点。
-7. 段落之间要有推进感，不要每段都是「他认为…他还认为…」的并列。
+6. **正文里不要出现引号原话、不要出现时间戳**——原话统一放各段的 quote 字段，
+   页面会把它渲染成独立的引用块。正文必须是连贯的叙述，不能被引号切断。
+7. 段落之间要有推进感，是一篇文章不是几段并列的摘录。
 
 输出 JSON（字段值内可用 **粗体**）：
 {{
-  "verdict": "他对这场比赛的核心判断，一句话下死结论，25-45字",
+  "verdict": "这场比赛的核心判断，一句话下死结论，25-45字",
   "lede": "开篇导语，60-100字：这场比赛的本质，一句话抓住读者",
   "sections": [
-    {{"title": "小标题，≤12字", "text": "正文 150-280 字"}}
+    {{"title": "小标题，≤12字",
+      "text": "正文 150-280 字。直接陈述判断，不写「他说」，不带引号原话，不带时间戳",
+      "quote": {{"t": "mm:ss", "text": "本段最有代表性的一句原话（没有合适的就省略 quote 字段）"}}}}
   ],
   "prediction_check": [
     {{"t": "mm:ss", "said": "他的预测原话", "verdict": "应验|打脸", "note": "结果如何，≤30字"}}
@@ -146,6 +165,64 @@ WRITER_SYSTEM = """你是国内最好的电竞赛评主笔。下面是解说「{
 }}
 sections 写 4-6 段，按这个顺序推进：
 BP 与赛前预判 → 局势演变（可分 2-3 段，讲清优势易手的因果）→ 胜负手 → 他的归因/分锅"""
+
+
+GAME_SYSTEM = """你是电竞赛评编辑。下面是解说「{caster}」解说某一局比赛时的判断（思路流），
+以及这一局的官方战绩。写出这一局的复盘。
+
+【立场】页面已经署名「以 {caster} 的视角」，所以正文里**绝对不要出现「{caster}」这三个字**，
+也不要写「他认为」「他指出」。直接把判断当结论陈述。
+
+【铁律】
+1. 具体：落到英雄、时间点、具体那一波团。关键信息用 **粗体**。
+2. 敢下判断：这局赢/输在哪，旗帜鲜明地说。禁止「双方各有亮点」式和稀泥。
+3. 讲因果：优势怎么建立、怎么丢、哪一波定的胜负——不要流水账。
+4. 正文里不带引号原话、不带时间戳，原话统一放 quote 字段。
+5. 事实以官方战绩为准，口误以战绩为准，素材里没有的不许编。
+6. 立场客观：分析决策与执行的问题，不做人身评判、不用嘲讽词。
+
+输出 JSON（字段值内可用 **粗体**）：
+{{
+  "headline": "这一局的一句话定性，20-35字，要有胜负手信息",
+  "bp": "这局双方 BP 想干什么、谁占了便宜，60-120字（BP 素材少就写简短些）",
+  "flow": "这局怎么走的：优势如何建立与易手，120-220字",
+  "turning_point": "决定这一局的那一波，讲清怎么发生的、结果如何，60-120字",
+  "quote": {{"t": "mm:ss", "text": "本局最有代表性的一句原话"}}
+}}"""
+
+
+SERIES_SYSTEM = """你是国内最好的电竞赛评主笔。下面是解说「{caster}」对一场 BO 系列赛
+**每一局的复盘**（已经整理好），以及官方战绩。现在写这场系列赛的**总评**。
+
+【立场】页面已署名「以 {caster} 的视角」，正文里**绝对不要出现「{caster}」这三个字**，
+不要写「他认为」。直接陈述判断。
+
+【总评写什么】总评是站在整个系列赛的高度看问题，不要复述每一局的细节（细节读者会去看逐局复盘）：
+- 这场比赛的本质是什么，为什么是这个结果
+- 贯穿整个系列赛的主线：BP 层面的博弈、双方的调整能力、状态与心态的走向
+- 胜负的根本原因
+
+【铁律】
+1. 敢下判断，旗帜鲜明，禁止和稀泥。
+2. 有见地：讲思路与因果，不是罗列。
+3. 具体：可以点到局数与关键英雄，但重在提炼规律。关键信息用 **粗体**。
+4. 正文不带引号原话与时间戳。
+5. 客观：分析问题不做人身评判、不用嘲讽词。
+
+输出 JSON（字段值内可用 **粗体**）：
+{{
+  "verdict": "这场比赛的核心判断，一句话下死结论，25-45字",
+  "lede": "开篇导语，60-100字：这场比赛的本质，抓住读者",
+  "sections": [
+    {{"title": "小标题，≤12字", "text": "正文 150-260 字"}}
+  ],
+  "review": "复盘：失利方的问题出在哪，120-200字。分析 BP、决策、执行层面的问题，客观有据，不带审判口吻",
+  "prediction_check": [
+    {{"t": "mm:ss", "said": "他的预测原话", "verdict": "应验|打脸", "note": "结果如何，≤30字"}}
+  ],
+  "takeaway": "读完这场该记住什么，50-80字"
+}}
+sections 写 2-3 段即可（逐局细节另有版面），聚焦系列赛层面的主线。"""
 
 
 CROSS_SYSTEM = """你是编辑。主笔的核心判断在下面，另附同场其他解说的独立结论。
@@ -164,16 +241,50 @@ QUOTE_FIX_SYSTEM = """你是电竞转写校对员。下面的引用来自语音�
 输出 JSON：{"quotes": ["修正后文本", ...]}，长度与顺序必须与输入一致。"""
 
 
+DELEAK_SYSTEM = """你是编辑。下面这段赛评正文里混进了作者自己的名字和转述腔
+（「XX在15:58断言：…」「用XX的话说…」），页面顶部已经署名，正文这样写会让读者出戏。
+
+改写要求：
+- 删掉作者名与「他认为/他指出/他直接开炮」这类转述框架，把观点直接陈述出来
+- 删掉正文里的引号原话与时间戳（原话另有专门的展示位置），
+  但原话表达的意思要融进正文，信息不能丢
+- 其余内容、判断、粗体标记全部保留，不要新增任何素材
+只输出 JSON：{"text": "改写后的正文"}"""
+
+
+def _rewrite_leaked_sections(client: DeepSeekClient, review: dict, caster: str, log) -> dict:
+    for s in review.get("sections") or []:
+        if not (isinstance(s, dict) and caster in str(s.get("text") or "")):
+            continue
+        try:
+            text, _ = client.chat(
+                system=DELEAK_SYSTEM,
+                user=f"【作者名】{caster}\n【正文】\n{s.get('text')}",
+                temperature=0.3,
+            )
+            fixed = parse_json_lenient(text)
+            new_text = (fixed or {}).get("text") if isinstance(fixed, dict) else None
+            if isinstance(new_text, str) and len(new_text) > 40 and caster not in new_text:
+                s["text"] = new_text
+        except Exception:  # noqa: BLE001
+            pass
+    return review
+
+
 @dataclass
 class FeaturedResult:
     caster: str = ""
     match_id: str = ""
-    review: dict[str, Any] = field(default_factory=dict)
+    review: dict[str, Any] = field(default_factory=dict)   # 总评
+    games: list[dict] = field(default_factory=list)        # 逐局复盘
     cross: dict[str, Any] = field(default_factory=dict)
     flows: list[dict] = field(default_factory=list)
     speaker_stats: list[dict] = field(default_factory=list)
     prompt_tokens: int = 0
     completion_tokens: int = 0
+    # 便宜模型与贵模型的用量分开记，便于核算真实成本
+    writer_prompt_tokens: int = 0
+    writer_completion_tokens: int = 0
     error: Optional[str] = None
 
 
@@ -221,8 +332,8 @@ def fix_quotes(client: DeepSeekClient, quotes: list[str], roster: str) -> list[s
     return quotes
 
 
-def _walk_quotes(review: dict, apply: Optional[list[str]] = None) -> list[str]:
-    """收集/回填 review 里所有引用文本（顺序稳定）。"""
+def _walk_quotes(review: dict, apply: Optional[list[str]] = None, games: Optional[list[dict]] = None) -> list[str]:
+    """收集/回填所有引用文本（顺序稳定）。引用是主笔本人会逐字盯的地方。"""
     collected: list[str] = []
     idx = [0]
 
@@ -237,6 +348,12 @@ def _walk_quotes(review: dict, apply: Optional[list[str]] = None) -> list[str]:
                 container[key] = apply[idx[0]]
             idx[0] += 1
 
+    for g in games or []:
+        if isinstance(g, dict) and isinstance(g.get("quote"), dict):
+            handle(g["quote"], "text")
+    for sec in review.get("sections") or []:
+        if isinstance(sec, dict) and isinstance(sec.get("quote"), dict):
+            handle(sec["quote"], "text")
     for q in review.get("quotes") or []:
         if isinstance(q, dict):
             handle(q, "text")
@@ -287,36 +404,83 @@ def generate(
             res.error = "未提取到任何判断"
             return res
 
-        # 2) 撰写赛评（唯一一次强模型调用）
-        # 输出是一篇长文，偶尔会因为截断或格式跑偏导致 JSON 解析失败——
-        # 这一步的产出就是整条链路的成果，值得多试两次
+        # 2) 逐局复盘——BO5 每局是独立的故事，压进几个主题段会把转折稀释掉。
+        #    这步是描述性写作，用便宜模型足够，省下的预算留给总评。
+        fact_lines = facts.splitlines()
+        for item in res.flows:
+            i = item["game"]
+            if not item["flow"]:
+                continue
+            text, usage = extractor.chat(
+                system=GAME_SYSTEM.format(caster=caster),
+                user=f"【本局战绩（事实以此为准）】{fact_lines[i-1] if i <= len(fact_lines) else ''}\n"
+                     f"【选手对照表】{roster}\n【本局思路流】\n"
+                     + json.dumps(item["flow"], ensure_ascii=False),
+                temperature=0.5,
+            )
+            res.prompt_tokens += int(usage.get("prompt_tokens") or 0)
+            res.completion_tokens += int(usage.get("completion_tokens") or 0)
+            g = parse_json_lenient(text)
+            if isinstance(g, dict) and g.get("headline"):
+                g["game_no"] = i
+                res.games.append(g)
+                log(f"  第{i}局 复盘完成")
+            else:
+                log(f"  第{i}局 复盘输出无效，跳过")
+
+        if not res.games:
+            res.error = "逐局复盘全部失败"
+            return res
+
+        # 3) 总评（唯一一次强模型调用）。
+        #    输入用已压缩的逐局复盘而非原始思路流——贵模型的输入量因此砍掉一大半。
+        digest = [
+            {"局": g.get("game_no"), "定性": g.get("headline"),
+             "BP": g.get("bp"), "走势": g.get("flow"), "转折": g.get("turning_point")}
+            for g in res.games
+        ]
+        preds = [
+            {"t": f.get("t"), "said": f.get("quote"), "judgment": f.get("judgment")}
+            for item in res.flows for f in item["flow"]
+            if isinstance(f, dict) and f.get("kind") == "预判"
+        ][:12]
         user = (
-            f"【比赛】{match_id}\n【官方战绩（事实以此为准）】\n{facts}\n"
-            f"【选手对照表】{roster}\n\n【{caster} 的逐局思路流】\n"
-            + json.dumps(res.flows, ensure_ascii=False)
+            f"【比赛】{match_id}\n【官方战绩（事实以此为准）】\n{facts}\n\n"
+            f"【逐局复盘】\n{json.dumps(digest, ensure_ascii=False)}\n\n"
+            f"【他赛前/局初的预测（用于对账）】\n{json.dumps(preds, ensure_ascii=False)}"
         )
         review = None
         for attempt in range(3):
             text, usage = writer.chat(
-                system=WRITER_SYSTEM.format(caster=caster),
+                system=SERIES_SYSTEM.format(caster=caster),
                 user=user,
                 temperature=0.6 if attempt == 0 else 0.4,  # 重试时降温，输出更规整
             )
-            res.prompt_tokens += int(usage.get("prompt_tokens") or 0)
-            res.completion_tokens += int(usage.get("completion_tokens") or 0)
+            res.writer_prompt_tokens += int(usage.get("prompt_tokens") or 0)
+            res.writer_completion_tokens += int(usage.get("completion_tokens") or 0)
             parsed = parse_json_lenient(text)
             if isinstance(parsed, dict) and parsed.get("sections"):
                 review = parsed
                 break
-            log(f"  赛评输出无效，重试（第 {attempt + 2} 次）")
+            log(f"  总评输出无效，重试（第 {attempt + 2} 次）")
         if not isinstance(review, dict):
-            res.error = "赛评输出无效（已重试 3 次）"
+            res.error = "总评输出无效（已重试 3 次）"
             return res
 
-        # 3) 引用校对
-        quotes = _walk_quotes(review)
+        # 4) 兜底：模型偶尔仍会把主笔名字写进正文（「时间在15:58断言…」），
+        #    而「时间」这个名字本身有歧义，读者会以为是时刻，极其出戏。
+        leaked = sum(
+            1 for s in (review.get("sections") or [])
+            if isinstance(s, dict) and caster in str(s.get("text") or "")
+        )
+        if leaked:
+            log(f"  ⚠️ {leaked} 段正文仍出现主笔名，重写这些段落")
+            review = _rewrite_leaked_sections(extractor, review, caster, log)
+
+        # 4) 引用校对
+        quotes = _walk_quotes(review, games=res.games)
         if quotes:
-            _walk_quotes(review, fix_quotes(extractor, quotes, roster))
+            _walk_quotes(review, fix_quotes(extractor, quotes, roster), games=res.games)
             log(f"  引用校对 {len(quotes)} 条")
         res.review = review
 
@@ -350,15 +514,27 @@ def render_text(res: FeaturedResult) -> str:
         out += [r["lede"], ""]
     for s in r.get("sections") or []:
         out += [f"── {s.get('title')} ──", str(s.get("text")), ""]
+    if r.get("review"):
+        out += ["── 复盘：问题出在哪 ──", str(r["review"]), ""]
+    if res.games:
+        out.append("═══ 逐局复盘 ═══")
+        for g in res.games:
+            out.append("")
+            out.append(f"【第{g.get('game_no')}局】{g.get('headline')}")
+            if g.get("bp"):
+                out.append(f"  BP：{g['bp']}")
+            if g.get("flow"):
+                out.append(f"  走势：{g['flow']}")
+            if g.get("turning_point"):
+                out.append(f"  转折：{g['turning_point']}")
+            q = g.get("quote")
+            if isinstance(q, dict) and q.get("text"):
+                out.append(f"  原话[{q.get('t')}]「{q['text']}」")
+        out.append("")
     if r.get("prediction_check"):
         out.append("【预测对账】")
         for p in r["prediction_check"]:
             out.append(f"  [{p.get('t')}]「{p.get('said')}」→ {p.get('verdict')}　{p.get('note','')}")
-        out.append("")
-    if r.get("quotes"):
-        out.append("【原声】")
-        for q in r["quotes"]:
-            out.append(f"  [{q.get('t')}]「{q.get('text')}」")
         out.append("")
     if r.get("takeaway"):
         out += [f"【记住这些】{r['takeaway']}", ""]

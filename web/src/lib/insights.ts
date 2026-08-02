@@ -1,5 +1,8 @@
 import { getSupabase } from "./supabase";
 
+// 纯工具函数放在 lib/bili.ts（客户端组件也要用，不能碰 fs）
+export { biliUrl, fmtTimestamp, tsToSeconds } from "./bili";
+
 export type DbMatch = {
   id: string;
   team1_id: string | null;
@@ -120,14 +123,26 @@ export type GameStats = {
 
 // ---------- 主笔赛评（新主角）----------
 
-export type FeaturedSection = { title: string; text: string };
+export type FeaturedSection = { title: string; text: string; quote?: FeaturedQuote };
 export type FeaturedPrediction = { t: string; said: string; verdict: string; note?: string };
 export type FeaturedQuote = { t: string; text: string };
+
+export type FeaturedGame = {
+  game_no: number;
+  headline: string;
+  bp?: string;
+  flow?: string;
+  turning_point?: string;
+  quote?: FeaturedQuote;
+};
 
 export type FeaturedPayload = {
   verdict?: string;
   lede?: string;
   sections?: FeaturedSection[];
+  /** 复盘：失利方的问题出在哪（原「分锅」，改为分析立场） */
+  review?: string;
+  games?: FeaturedGame[];
   prediction_check?: FeaturedPrediction[];
   quotes?: FeaturedQuote[];
   takeaway?: string;
@@ -185,7 +200,8 @@ export async function fetchLocalFeatured(matchId: string): Promise<FeaturedRevie
       caster: d.caster,
       bvid: d.bvid ?? null,
       page_start: Array.isArray(d.pages) ? d.pages[0] : null,
-      payload: d.review,
+      // 本地是 review / games 分开存的，云端上传时已合并——这里保持一致
+      payload: { ...d.review, games: d.games ?? [] },
       cross: d.cross ?? null,
     };
   } catch {
@@ -591,20 +607,6 @@ export function aggregatePlayerRatings(
     .sort((a, b) => b.avg - a.avg);
 }
 
-export function biliUrl(bvid: string, startMs?: number, page?: number | null): string {
-  const t = startMs ? Math.max(0, Math.floor(startMs / 1000)) : 0;
-  const params: string[] = [];
-  if (page && page > 1) params.push(`p=${page}`);
-  if (t) params.push(`t=${t}`);
-  return `https://www.bilibili.com/video/${bvid}${params.length ? `?${params.join("&")}` : ""}`;
-}
-
-export function fmtTimestamp(ms: number): string {
-  const s = Math.floor(ms / 1000);
-  const m = Math.floor(s / 60);
-  const sec = s % 60;
-  return `${m}:${String(sec).padStart(2, "0")}`;
-}
 
 // ---------- 选手档案 ----------
 

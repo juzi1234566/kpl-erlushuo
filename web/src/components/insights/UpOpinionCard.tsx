@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { track } from "@vercel/analytics";
 import type { CasterOpinion, DbCommentaryInsight, GameStats, InsightQuote } from "@/lib/insights";
-import { biliUrl, fmtTimestamp } from "@/lib/insights";
+import { biliUrl, fmtTimestamp } from "@/lib/bili";
 import GameStatsBoard from "./GameStatsBoard";
 import RichText from "./RichText";
 

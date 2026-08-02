@@ -92,7 +92,7 @@ export default async function MatchDetailPage({
       <section className="enter-2">
         {featured ? (
           <>
-            <FeaturedReview review={featured} />
+            <FeaturedReview review={featured} gameStats={gameStats} />
             <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-loose text-faint">
               本文由 AI 依据 {featured.caster} 的公开解说内容整理成文，观点归属原作者，
               点时间戳可跳转原视频对应位置。AI 转述可能有偏差，以原视频为准。
@@ -114,8 +114,8 @@ export default async function MatchDetailPage({
         )}
       </section>
 
-      {/* 官方战绩：参考资料，放在赛评之后 */}
-      {Object.keys(gameStats).length > 0 && (
+      {/* 没有赛评时才单独列战绩；有赛评的话战绩已并入逐局复盘，避免页面上出现两个「第N局」 */}
+      {!featured && Object.keys(gameStats).length > 0 && (
         <section className="enter-3">
           <div className="mb-6 text-center">
             <p className="tag tag--accent mb-3">官方战绩</p>
@@ -125,6 +125,7 @@ export default async function MatchDetailPage({
           <GameStatsSection gameStats={gameStats} />
         </section>
       )}
+
     </div>
   );
 }

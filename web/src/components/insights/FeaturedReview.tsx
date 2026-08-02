@@ -1,4 +1,5 @@
-import type { FeaturedReview as FR } from "@/lib/insights";
+import type { FeaturedReview as FR, GameStats } from "@/lib/insights";
+import GameReviews from "./GameReviews";
 import { biliUrl } from "@/lib/insights";
 import RichText from "./RichText";
 
@@ -23,7 +24,13 @@ function TsLink({ bvid, page, t }: { bvid?: string | null; page?: number | null;
   );
 }
 
-export default function FeaturedReview({ review }: { review: FR }) {
+export default function FeaturedReview({
+  review,
+  gameStats = {},
+}: {
+  review: FR;
+  gameStats?: Record<number, GameStats>;
+}) {
   const { payload: p, cross, caster, bvid, page_start: page } = review;
   const preds = p.prediction_check || [];
   const hit = preds.filter((x) => x.verdict === "应验").length;
@@ -68,8 +75,40 @@ export default function FeaturedReview({ review }: { review: FR }) {
           <p className="text-[15px] leading-[2.05]">
             <RichText text={s.text} />
           </p>
+          {/* 原话独立成块，不挤进正文——嵌在句子里会把叙述切碎，读着出戏 */}
+          {s.quote?.text && (
+            <figure className="mt-5 border-l-2 border-accent/40 py-1 pl-4">
+              <blockquote className="text-[15px] leading-relaxed text-muted">
+                「{s.quote.text}」
+              </blockquote>
+              <figcaption className="mt-1.5 text-xs text-faint">
+                原话
+                <TsLink bvid={bvid} page={page} t={s.quote.t} />
+              </figcaption>
+            </figure>
+          )}
         </section>
       ))}
+
+      {/* 复盘：失利方的问题（分析立场，不做审判） */}
+      {p.review && (
+        <section className="plate px-6 py-7 md:px-10 md:py-8">
+          <h3 className="mb-4 text-lg tracking-wide">复盘：问题出在哪</h3>
+          <p className="text-[15px] leading-[2.05]">
+            <RichText text={p.review} />
+          </p>
+        </section>
+      )}
+
+      {/* 逐局复盘：细节在这里，默认收起 */}
+      {(p.games || []).length > 0 && (
+        <GameReviews
+          games={p.games!}
+          bvid={bvid}
+          pageStart={page}
+          gameStats={gameStats}
+        />
+      )}
 
       {/* 预测对账：敢下判断的人才有这一栏 */}
       {preds.length > 0 && (

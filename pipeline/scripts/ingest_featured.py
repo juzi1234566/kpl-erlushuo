@@ -48,7 +48,7 @@ def main() -> None:
                 "caster": p["caster"],
                 "bvid": p.get("bvid"),
                 "page_start": pages[0] if pages else None,
-                "payload": p.get("review") or {},
+                "payload": {**(p.get("review") or {}), "games": p.get("games") or []},
                 "cross_refs": p.get("cross") or {},
                 "status": "approved",
             }

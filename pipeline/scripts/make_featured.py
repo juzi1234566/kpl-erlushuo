@@ -86,11 +86,12 @@ def main() -> None:
         log(f"失败：{res.error}")
         sys.exit(1)
 
-    # DeepSeek V4 计价：按官方定价估算，仅供观察成本量级
-    cost = res.prompt_tokens / 1e6 * 2 + res.completion_tokens / 1e6 * 8
+    # 分模型核算：便宜模型干粗活、贵模型只写总评，看清钱花在哪
     log(
-        f"完成 耗时 {time.time()-t0:.0f}s | tokens {res.prompt_tokens}+{res.completion_tokens}"
-        f" | 约 {cost:.2f} 元"
+        f"完成 耗时 {time.time()-t0:.0f}s | "
+        f"提取+逐局(flash) {res.prompt_tokens}+{res.completion_tokens} | "
+        f"总评(pro) {res.writer_prompt_tokens}+{res.writer_completion_tokens} | "
+        f"逐局复盘 {len(res.games)} 篇"
     )
 
     text = fr.render_text(res)
@@ -108,6 +109,7 @@ def main() -> None:
         "bvid": args.bvid,
         "pages": pages,
         "review": res.review,
+        "games": res.games,
         "cross": res.cross,
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
         "tokens": [res.prompt_tokens, res.completion_tokens],
