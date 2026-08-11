@@ -67,6 +67,30 @@ class TranscribeBacklogTest(unittest.TestCase):
             )
             self.assertEqual(current, original)
 
+    def test_discover_jobs_can_filter_exact_physical_pages(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(
+            backlog, "ROOT", Path(tmp)
+        ):
+            root = Path(tmp)
+            (root / "data" / "raw").mkdir(parents=True)
+            (root / "data" / "raw" / "bili_view_BV1test.json").write_text(
+                json.dumps(
+                    {
+                        "bvid": "BV1test",
+                        "title": "二路测试",
+                        "pages": [
+                            {"page": 7, "cid": 77, "part": "时间 1", "duration": 60},
+                            {"page": 8, "cid": 88, "part": "时间 2", "duration": 60},
+                        ],
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            jobs = backlog.discover_jobs(caster="时间", bvids={"BV1test"}, pages={8})
+
+            self.assertEqual([job.key for job in jobs], ["BV1test_p8-8"])
+
     def test_complete_transcript_rejects_partial_or_invalid_json(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "transcript.json"

@@ -8,7 +8,7 @@
 用法：
   python -m scripts.transcribe_backlog --dry-run
   python -m scripts.transcribe_backlog --caster 时间 --threads 8
-  python -m scripts.transcribe_backlog --bvid BV1xxxx --limit 1
+  python -m scripts.transcribe_backlog --bvid BV1xxxx --page 7 --page 8
 """
 
 from __future__ import annotations
@@ -221,7 +221,11 @@ def select_shard(
 
 
 def discover_jobs(
-    *, caster: str, bvids: set[str] | None = None, from_date: str | None = None
+    *,
+    caster: str,
+    bvids: set[str] | None = None,
+    pages: set[int] | None = None,
+    from_date: str | None = None,
 ) -> list[BacklogJob]:
     """从缓存的视频详情中找出该主播尚无 JSON 的真实分P。"""
     found: dict[tuple[str, int], BacklogJob] = {}
@@ -252,6 +256,8 @@ def discover_jobs(
             page = int(page_info.get("page") or 0)
             cid = int(page_info.get("cid") or 0)
             if page <= 0 or cid <= 0:
+                continue
+            if pages and page not in pages:
                 continue
             job = BacklogJob(
                 bvid=bvid,
@@ -439,6 +445,9 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--caster", default="时间")
     parser.add_argument("--bvid", action="append", help="只跑指定 BV，可重复传入")
+    parser.add_argument(
+        "--page", action="append", type=int, help="只跑指定物理分P，可重复传入"
+    )
     parser.add_argument("--from-date", help="只处理该日期及以后，格式 YYYY-MM-DD")
     parser.add_argument("--engine", default="paraformer", choices=["paraformer", "sensevoice"])
     parser.add_argument("--threads", type=int, default=8, help="本进程最多使用的 CPU 线程")
@@ -479,6 +488,7 @@ def main() -> None:
     jobs = discover_jobs(
         caster=args.caster,
         bvids=set(args.bvid or []) or None,
+        pages=set(args.page or []) or None,
         from_date=args.from_date,
     )
     jobs = select_shard(
