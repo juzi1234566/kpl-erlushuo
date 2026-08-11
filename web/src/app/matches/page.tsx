@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { resolveMatchCardPresentation } from "@/lib/presentation";
 import { getSupabase } from "@/lib/supabase";
 
 type Row = {
@@ -231,9 +232,12 @@ export default async function MatchesPage({
               const hasStatsOnly = m.status === 2 && !hasOpinions && statsFlags.has(m.id);
               const clickable = m.status === 2;
 
-              const hook =
-                fr?.verdict || headlines[m.id] || (m.status === 2 ? scoreHook(m.score1, m.score2) : null);
-              const hookIsAi = Boolean(fr?.verdict || headlines[m.id]);
+              const { hook, showAiLabel } = resolveMatchCardPresentation({
+                hasFeatured: Boolean(fr),
+                featuredVerdict: fr?.verdict,
+                aggregateHeadline: headlines[m.id],
+                fallbackHook: m.status === 2 ? scoreHook(m.score1, m.score2) : null,
+              });
 
               const row = (
                 <>
@@ -263,9 +267,9 @@ export default async function MatchesPage({
                       )}
                     </div>
                   </div>
-                  {hook && (
+                  {(hook || showAiLabel) && (
                     <p className="mt-2 text-[13px] leading-relaxed text-muted sm:pl-[7.75rem]">
-                      {hookIsAi && <span className="seal-ai mr-2">AI 整理</span>}
+                      {showAiLabel && <span className="seal-ai mr-2">AI 整理</span>}
                       {hook}
                     </p>
                   )}

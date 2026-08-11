@@ -28,6 +28,11 @@ def attach_prediction_locations(review: dict, sources: list[dict]) -> dict:
         if not isinstance(prediction, dict):
             continue
 
+        # page/game_no 只能来自提取阶段的可信来源。writer 即使自行输出了位置，
+        # 在完成来源核验前也不能保留，否则未匹配内容会被前端误链。
+        prediction.pop("page", None)
+        prediction.pop("game_no", None)
+
         source = None
         source_entry = by_id.get(str(prediction.get("source_id") or ""))
         if source_entry is not None:

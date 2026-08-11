@@ -16,11 +16,6 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from dotenv import load_dotenv
-
-load_dotenv(ROOT / ".env")
-
-
 def build_game(b: dict, game_no: int) -> dict:
     camps = {1: b.get("camp1") or {}, 2: b.get("camp2") or {}}
     win_camp = b.get("win_camp")
@@ -107,6 +102,10 @@ def main() -> None:
 
     if not args.no_upload:
         try:
+            # 只有明确要求上传时才读取 Supabase 配置；--no-upload 保持零凭据。
+            from dotenv import load_dotenv
+
+            load_dotenv(ROOT / ".env")
             from db.supabase_client import SupabaseRest
 
             db = SupabaseRest()

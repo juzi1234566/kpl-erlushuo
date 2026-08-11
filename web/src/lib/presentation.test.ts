@@ -5,6 +5,7 @@ import {
   formatRatioPercent,
   mergeGameNumbers,
   pageForGame,
+  resolveMatchCardPresentation,
   resolveSourcePage,
 } from "./presentation.ts";
 
@@ -28,5 +29,38 @@ test("旧预测没有来源字段时不生成猜测链接", () => {
   assert.equal(
     resolveSourcePage({ note: "EDG.M第五局并未选关羽" } as { page?: number }, 49),
     null,
+  );
+});
+
+test("已有 featured 时 verdict 为空也显示 AI 整理", () => {
+  assert.deepEqual(
+    resolveMatchCardPresentation({
+      hasFeatured: true,
+      featuredVerdict: "",
+      fallbackHook: "一边倒零封",
+    }),
+    { hook: "一边倒零封", showAiLabel: true },
+  );
+  assert.deepEqual(
+    resolveMatchCardPresentation({ hasFeatured: true, featuredVerdict: "   " }),
+    { hook: null, showAiLabel: true },
+  );
+});
+
+test("AI 标签与兜底比分文案来源保持区分", () => {
+  assert.deepEqual(
+    resolveMatchCardPresentation({
+      hasFeatured: false,
+      aggregateHeadline: "让二追三完成翻盘",
+      fallbackHook: "打满决胜局的鏖战",
+    }),
+    { hook: "让二追三完成翻盘", showAiLabel: true },
+  );
+  assert.deepEqual(
+    resolveMatchCardPresentation({
+      hasFeatured: false,
+      fallbackHook: "打满决胜局的鏖战",
+    }),
+    { hook: "打满决胜局的鏖战", showAiLabel: false },
   );
 });

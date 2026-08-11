@@ -3,6 +3,37 @@ type SourceLocation = {
   game_no?: number | null;
 };
 
+type MatchCardPresentationInput = {
+  hasFeatured: boolean;
+  featuredVerdict?: string | null;
+  aggregateHeadline?: string | null;
+  fallbackHook?: string | null;
+};
+
+type MatchCardPresentation = {
+  hook: string | null;
+  showAiLabel: boolean;
+};
+
+/**
+ * 赛程卡的 AI 标识描述的是「这场已有 AI 整理」，不能依赖 verdict 是否有字。
+ * headline 同样来自 AI 聚合；只有官方比分兜底文案时才不显示 AI 标识。
+ */
+export function resolveMatchCardPresentation({
+  hasFeatured,
+  featuredVerdict,
+  aggregateHeadline,
+  fallbackHook,
+}: MatchCardPresentationInput): MatchCardPresentation {
+  const verdict = featuredVerdict?.trim() || "";
+  const headline = aggregateHeadline?.trim() || "";
+  const fallback = fallbackHook?.trim() || "";
+  return {
+    hook: verdict || headline || fallback || null,
+    showAiLabel: hasFeatured || Boolean(verdict || headline),
+  };
+}
+
 export function formatRatioPercent(value: number | null | undefined): string {
   if (value == null) return "—";
   return `${Math.round(value * 100)}%`;

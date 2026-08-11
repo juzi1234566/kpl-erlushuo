@@ -8,6 +8,8 @@
 from __future__ import annotations
 
 import os
+import time
+import wave
 from pathlib import Path
 from typing import Optional
 
@@ -20,6 +22,32 @@ MAX_DURATION_S_DEFAULT = 3 * 3600
 
 class SkipVideo(RuntimeError):
     """视频不适合处理（超长/多P等），非失败。"""
+
+
+def _valid_wav(path: Path, *, expected_duration_s: int = 0) -> bool:
+    """拒绝把中断留下的空文件或半成品当成可续跑缓存。"""
+    try:
+        if not path.is_file() or path.stat().st_size <= 44:
+            return False
+        with wave.open(str(path), "rb") as wav:
+            rate = wav.getframerate()
+            frames = wav.getnframes()
+            if rate != 16000 or wav.getnchannels() != 1 or wav.getsampwidth() != 2:
+                return False
+            if frames <= 0:
+                return False
+            # B站缓存时长取整到秒，给转码头尾留 10%/5 秒余量。
+            if expected_duration_s:
+                minimum_s = max(1.0, expected_duration_s * 0.9 - 5.0)
+                if frames / rate < minimum_s:
+                    return False
+            return True
+    except (OSError, EOFError, wave.Error):
+        return False
+
+
+def _media_temp_path(out_dir: Path, part_key: str, suffix: str) -> Path:
+    return out_dir / f".{part_key}.{os.getpid()}.{time.time_ns()}.tmp{suffix}"
 
 
 def audio_key(bvid: str, pages: Optional[list[int]] = None) -> str:
@@ -44,8 +72,9 @@ def download_audio(
     out_dir.mkdir(parents=True, exist_ok=True)
     key = audio_key(bvid, pages)
     wav_path = out_dir / f"{key}.wav"
-    if wav_path.exists() and wav_path.stat().st_size > 0:
+    if _valid_wav(wav_path):
         return wav_path
+    wav_path.unlink(missing_ok=True)
 
     page_list = pages or [None]  # None = 整条（单P视频）
     part_paths: list[Path] = []
@@ -53,13 +82,14 @@ def download_audio(
     for p in page_list:
         part_key = f"{bvid}_part{p}" if p else bvid
         part_wav = out_dir / f"{part_key}.wav"
-        if not (part_wav.exists() and part_wav.stat().st_size > 0):
+        if not _valid_wav(part_wav):
+            part_wav.unlink(missing_ok=True)
             duration = _download_one(bvid, out_dir, part_key, page=p, sessdata=sessdata)
             total_duration += duration
             if total_duration > max_duration_s:
                 raise SkipVideo(f"{key} 累计时长超过上限 {max_duration_s}s")
-        if not part_wav.exists():
-            raise RuntimeError(f"{bvid} P{p} 下载后未找到 wav")
+        if not _valid_wav(part_wav):
+            raise RuntimeError(f"{bvid} P{p} 下载后未生成有效的 16k 单声道 wav")
         part_paths.append(part_wav)
 
     if len(part_paths) == 1:
@@ -70,6 +100,35 @@ def download_audio(
     _concat_wavs(part_paths, wav_path)
     for p in part_paths:
         p.unlink(missing_ok=True)
+    return wav_path
+
+
+def download_cached_page_audio(
+    bvid: str,
+    out_dir: Path,
+    *,
+    page: int,
+    cid: int,
+    duration: int = 0,
+    sessdata: Optional[str] = None,
+) -> Path:
+    """用已缓存的分P ``cid`` 匿名下载音频，避免重复请求易触发风控的 view 接口。"""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    key = audio_key(bvid, [page])
+    wav_path = out_dir / f"{key}.wav"
+    if _valid_wav(wav_path, expected_duration_s=duration):
+        return wav_path
+    wav_path.unlink(missing_ok=True)
+    _download_cid_audio(
+        bvid,
+        out_dir,
+        key,
+        cid=cid,
+        duration=duration,
+        sessdata=sessdata or "",
+    )
+    if not _valid_wav(wav_path, expected_duration_s=duration):
+        raise RuntimeError(f"{bvid} P{page} 下载后未生成有效的 16k 单声道 wav")
     return wav_path
 
 
@@ -89,10 +148,27 @@ def _bili_headers(sessdata: str) -> dict:
 def _api_json(url: str, params: dict, sessdata: str) -> dict:
     import httpx
 
-    with httpx.Client(trust_env=False, timeout=30) as cli:  # B站直连，绝不走代理
-        resp = cli.get(url, params=params, headers=_bili_headers(sessdata))
-        resp.raise_for_status()
-        data = resp.json()
+    last_error: Exception | None = None
+    for attempt in range(3):
+        try:
+            with httpx.Client(trust_env=False, timeout=30) as cli:  # B站直连，绝不走代理
+                resp = cli.get(url, params=params, headers=_bili_headers(sessdata))
+                resp.raise_for_status()
+                data = resp.json()
+            break
+        except httpx.HTTPStatusError as exc:
+            # 只重试限流和服务端故障；4xx 参数/权限错误应立即暴露。
+            status = exc.response.status_code
+            if status != 429 and status < 500:
+                raise
+            last_error = exc
+        except (httpx.RequestError, ValueError) as exc:
+            last_error = exc
+        if attempt < 2:
+            time.sleep(2 * (attempt + 1))
+    else:
+        assert last_error is not None
+        raise last_error
     if data.get("code") != 0:
         raise RuntimeError(f"B站 API {url} code={data.get('code')} {data.get('message')}")
     return data["data"]
@@ -126,10 +202,6 @@ def _download_one_api(
     page: Optional[int],
     sessdata: str,
 ) -> int:
-    import subprocess
-
-    import httpx
-
     view = _api_json(
         "https://api.bilibili.com/x/web-interface/view", {"bvid": bvid}, sessdata
     )
@@ -144,6 +216,30 @@ def _download_one_api(
     cid = entry["cid"]
     duration = int(entry.get("duration") or 0)
 
+    return _download_cid_audio(
+        bvid,
+        out_dir,
+        part_key,
+        cid=cid,
+        duration=duration,
+        sessdata=sessdata,
+    )
+
+
+def _download_cid_audio(
+    bvid: str,
+    out_dir: Path,
+    part_key: str,
+    *,
+    cid: int,
+    duration: int,
+    sessdata: str,
+) -> int:
+    """已知 cid 时直接取 playurl/CDN，成功后返回分P时长。"""
+    import subprocess
+
+    import httpx
+
     play = _api_json(
         "https://api.bilibili.com/x/player/playurl",
         {"bvid": bvid, "cid": cid, "fnval": 16},
@@ -151,15 +247,16 @@ def _download_one_api(
     )
     audios = (play.get("dash") or {}).get("audio") or []
     if not audios:
-        raise RuntimeError(f"{bvid} P{page} 无 DASH 音频流")
+        raise RuntimeError(f"{bvid} {part_key} 无 DASH 音频流")
     best = max(audios, key=lambda a: a.get("bandwidth") or 0)
     urls = [best.get("baseUrl")] + list(best.get("backupUrl") or [])
 
-    import time
-
-    m4s_path = out_dir / f"{part_key}.m4s"
+    m4s_path = _media_temp_path(out_dir, part_key, ".m4s")
     last_err: Exception | None = None
-    for u in [u for u in urls if u]:
+    usable_urls = [u for u in urls if u]
+    if not usable_urls:
+        raise RuntimeError(f"{bvid} {part_key} 没有可用的音频下载地址")
+    for u in usable_urls:
         for attempt in range(3):
             try:
                 with httpx.Client(trust_env=False, timeout=60) as cli:
@@ -182,14 +279,29 @@ def _download_one_api(
         raise last_err
 
     wav_path = out_dir / f"{part_key}.wav"
+    temporary_wav = _media_temp_path(out_dir, part_key, ".wav")
     try:
         subprocess.run(
-            ["ffmpeg", "-y", "-i", str(m4s_path), "-ar", "16000", "-ac", "1", str(wav_path)],
+            [
+                "ffmpeg",
+                "-y",
+                "-i",
+                str(m4s_path),
+                "-ar",
+                "16000",
+                "-ac",
+                "1",
+                str(temporary_wav),
+            ],
             check=True,
             capture_output=True,
         )
+        if not _valid_wav(temporary_wav):
+            raise RuntimeError(f"{bvid} {part_key} ffmpeg 未生成有效的 16k 单声道 wav")
+        temporary_wav.replace(wav_path)
     finally:
         m4s_path.unlink(missing_ok=True)
+        temporary_wav.unlink(missing_ok=True)
     return duration
 
 
