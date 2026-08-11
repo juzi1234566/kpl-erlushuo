@@ -140,6 +140,35 @@ class TranscribeBacklogTest(unittest.TestCase):
             )
             self.assertTrue(backlog._is_complete_transcript(path))
 
+    def test_complete_transcript_rejects_metadata_for_another_job(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "transcript.json"
+            path.write_text(
+                json.dumps(
+                    {
+                        "segments": [
+                            {
+                                "start_ms": 0,
+                                "end_ms": 100,
+                                "speaker": "spk0",
+                                "text": "有效文本",
+                            }
+                        ],
+                        "meta": {
+                            "speaker_map": {"spk0": "up"},
+                            "page": 8,
+                            "game_no": 1,
+                            "bvid": "BV1test",
+                            "caster": "时间",
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            self.assertTrue(backlog._is_complete_transcript(path))
+            self.assertFalse(backlog._is_complete_transcript(path, expected=_job(7)))
+
     def test_complete_transcript_rejects_damaged_metadata(self) -> None:
         valid_meta = {
             "speaker_map": {"spk0": "up"},

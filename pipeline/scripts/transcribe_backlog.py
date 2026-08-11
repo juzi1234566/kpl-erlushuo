@@ -100,7 +100,9 @@ def _view_payload(path: Path) -> dict:
     return obj
 
 
-def _is_complete_transcript(path: Path) -> bool:
+def _is_complete_transcript(
+    path: Path, *, expected: BacklogJob | None = None
+) -> bool:
     """只有可解析且包含完整文本段与归属元数据的 JSON 才算已完成。"""
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
@@ -142,6 +144,16 @@ def _is_complete_transcript(path: Path) -> bool:
         value = meta.get(key)
         if not isinstance(value, str) or not value.strip():
             return False
+    if expected is not None and any(
+        meta.get(key) != value
+        for key, value in (
+            ("bvid", expected.bvid),
+            ("page", expected.page),
+            ("caster", expected.caster),
+            ("game_no", expected.game_no),
+        )
+    ):
+        return False
     return True
 
 
@@ -270,7 +282,7 @@ def discover_jobs(
                 pubdate=pubdate,
                 video_title=title,
             )
-            if not _is_complete_transcript(job.out_path):
+            if not _is_complete_transcript(job.out_path, expected=job):
                 found[(bvid, page)] = job
 
     return sorted(found.values(), key=lambda j: (j.pubdate, j.bvid, j.page))
