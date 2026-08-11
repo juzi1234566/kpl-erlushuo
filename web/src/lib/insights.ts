@@ -124,11 +124,19 @@ export type GameStats = {
 // ---------- 主笔赛评（新主角）----------
 
 export type FeaturedSection = { title: string; text: string; quote?: FeaturedQuote };
-export type FeaturedPrediction = { t: string; said: string; verdict: string; note?: string };
-export type FeaturedQuote = { t: string; text: string };
+export type FeaturedPrediction = {
+  t: string;
+  said: string;
+  verdict: string;
+  note?: string;
+  game_no?: number;
+  page?: number;
+};
+export type FeaturedQuote = { t: string; text: string; game_no?: number; page?: number };
 
 export type FeaturedGame = {
   game_no: number;
+  page?: number;
   headline: string;
   bp?: string;
   flow?: string;
@@ -137,6 +145,8 @@ export type FeaturedGame = {
 };
 
 export type FeaturedPayload = {
+  /** 主笔各局在合集中的真实分P；不连续时不能只靠 page_start 推算。 */
+  pages?: number[];
   verdict?: string;
   lede?: string;
   sections?: FeaturedSection[];
@@ -259,7 +269,7 @@ export async function fetchLocalFeatured(matchId: string): Promise<FeaturedRevie
       bvid: d.bvid ?? null,
       page_start: Array.isArray(d.pages) ? d.pages[0] : null,
       // 本地是 review / games 分开存的，云端上传时已合并——这里保持一致
-      payload: { ...d.review, games: d.games ?? [] },
+      payload: { ...d.review, games: d.games ?? [], pages: d.pages ?? [] },
       cross: d.cross ?? null,
     };
   } catch {
@@ -446,8 +456,10 @@ async function fetchLocalOpinions(matchId: string): Promise<CasterOpinion[]> {
     return [];
   }
 }
-/* eslint-disable-next-line @typescript-eslint/no-explicit-any */
-async function fetchGameStats(sb: any, matchId: string): Promise<Record<number, GameStats>> {
+async function fetchGameStats(
+  sb: ReturnType<typeof getSupabase>,
+  matchId: string,
+): Promise<Record<number, GameStats>> {
   const out: Record<number, GameStats> = {};
   // 云端优先
   if (sb) {
@@ -754,4 +766,3 @@ export async function fetchPlayerReviews(name: string): Promise<PlayerReview[]> 
     return [];
   }
 }
-

@@ -1,18 +1,14 @@
 import Link from "next/link";
 import type { FeaturedReview as FR, GameStats } from "@/lib/insights";
 import GameReviews from "./GameReviews";
-import { biliUrl } from "@/lib/insights";
+import { biliUrl, tsToSeconds } from "@/lib/bili";
+import { resolveSourcePage } from "@/lib/presentation";
 import RichText from "./RichText";
-
-function tsToSeconds(t: string): number {
-  const m = t.match(/^(\d{1,2}):(\d{2})$/);
-  return m ? Number(m[1]) * 60 + Number(m[2]) : 0;
-}
 
 /** 时间戳直接跳回主笔原视频对应位置——这是给主笔导流，也是观点可溯源的凭据 */
 function TsLink({ bvid, page, t }: { bvid?: string | null; page?: number | null; t?: string }) {
   if (!t) return null;
-  if (!bvid) return <span className="no ml-1 text-xs">[{t}]</span>;
+  if (!bvid || !page) return <span className="no ml-1 text-xs">[{t}]</span>;
   return (
     <a
       href={biliUrl(bvid, tsToSeconds(t) * 1000, page ?? null)}
@@ -42,6 +38,7 @@ export default function FeaturedReview({
       <header className="plate px-6 py-8 md:px-10 md:py-10">
         <div className="mb-5 flex flex-wrap items-center gap-3">
           <span className="tag tag--accent">本场赛评</span>
+          <span className="seal-ai">AI 整理</span>
           <span className="text-[15px]">
             以{" "}
             <Link
@@ -91,7 +88,11 @@ export default function FeaturedReview({
               </blockquote>
               <figcaption className="mt-1.5 text-xs text-faint">
                 原话
-                <TsLink bvid={bvid} page={page} t={s.quote.t} />
+                <TsLink
+                  bvid={bvid}
+                  page={resolveSourcePage(s.quote, page, p.pages)}
+                  t={s.quote.t}
+                />
               </figcaption>
             </figure>
           )}
@@ -109,11 +110,12 @@ export default function FeaturedReview({
       )}
 
       {/* 逐局复盘：细节在这里，默认收起 */}
-      {(p.games || []).length > 0 && (
+      {((p.games || []).length > 0 || Object.keys(gameStats).length > 0) && (
         <GameReviews
-          games={p.games!}
+          games={p.games || []}
           bvid={bvid}
           pageStart={page}
+          pages={p.pages}
           gameStats={gameStats}
         />
       )}
@@ -131,14 +133,18 @@ export default function FeaturedReview({
             {preds.map((x, i) => (
               <div key={i} className="flex flex-wrap items-start gap-3">
                 <span
-                  className={x.verdict === "应验" ? "tag tag--accent shrink-0" : "seal-ai shrink-0"}
+                  className={x.verdict === "应验" ? "tag tag--accent shrink-0" : "tag shrink-0 text-seal"}
                 >
                   {x.verdict === "应验" ? "应验" : "打脸"}
                 </span>
                 <div className="flex-1 text-sm leading-relaxed">
                   <span className="text-muted">
                     「{x.said}」
-                    <TsLink bvid={bvid} page={page} t={x.t} />
+                    <TsLink
+                      bvid={bvid}
+                      page={resolveSourcePage(x, page, p.pages)}
+                      t={x.t}
+                    />
                   </span>
                   {x.note && <span className="ml-2 text-xs text-faint">{x.note}</span>}
                 </div>
@@ -159,7 +165,11 @@ export default function FeaturedReview({
                 className="border-l-2 border-accent/30 pl-4 text-[15px] leading-relaxed text-muted"
               >
                 「{q.text}」
-                <TsLink bvid={bvid} page={page} t={q.t} />
+                <TsLink
+                  bvid={bvid}
+                  page={resolveSourcePage(q, page, p.pages)}
+                  t={q.t}
+                />
               </p>
             ))}
           </div>

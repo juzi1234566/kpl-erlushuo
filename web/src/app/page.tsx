@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Ornament from "@/components/Ornament";
 import { getSupabase } from "@/lib/supabase";
-import { fetchMatchInsights } from "@/lib/insights";
 
 export const dynamic = "force-dynamic";
 
@@ -92,7 +91,10 @@ export default async function HomePage() {
           href={`/matches/${featured.id}`}
           className="plate enter-1 block px-8 py-14 text-center transition-colors duration-500 md:px-16 md:py-20"
         >
-          <p className="tag tag--accent mb-6">最新赛评 · 以「{featured.caster}」的视角</p>
+          <p className="tag tag--accent mb-6">
+            最新赛评 · 以「{featured.caster}」的视角
+            <span className="seal-ai ml-3">AI 整理</span>
+          </p>
           {/* 队名不能被拆行（「重庆狼队」断成「重庆狼/队」），
               手机窄屏放不下就整体缩小字号并收紧字距 */}
           <div className="flex items-center justify-center gap-3 sm:gap-6 md:gap-10">

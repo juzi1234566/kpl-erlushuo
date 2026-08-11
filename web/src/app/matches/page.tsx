@@ -233,6 +233,7 @@ export default async function MatchesPage({
 
               const hook =
                 fr?.verdict || headlines[m.id] || (m.status === 2 ? scoreHook(m.score1, m.score2) : null);
+              const hookIsAi = Boolean(fr?.verdict || headlines[m.id]);
 
               const row = (
                 <>
@@ -264,6 +265,7 @@ export default async function MatchesPage({
                   </div>
                   {hook && (
                     <p className="mt-2 text-[13px] leading-relaxed text-muted sm:pl-[7.75rem]">
+                      {hookIsAi && <span className="seal-ai mr-2">AI 整理</span>}
                       {hook}
                     </p>
                   )}

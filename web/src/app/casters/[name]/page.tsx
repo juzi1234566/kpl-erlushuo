@@ -38,6 +38,7 @@ export default async function CasterPage({
       {/* 头部：这是谁的合集 */}
       <header className="enter text-center">
         <p className="tag tag--accent mb-4">二路解说赛评合集</p>
+        <p className="mb-4"><span className="seal-ai">AI 整理</span></p>
         <h1 className="text-3xl tracking-[0.15em] md:text-4xl">{name}</h1>
         <p className="mx-auto mt-5 max-w-lg text-[15px] leading-loose text-muted">
           把每场直播里的判断整理成文字复盘，看不了直播的人也能读到

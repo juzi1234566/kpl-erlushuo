@@ -1,9 +1,5 @@
 import type { GameStats } from "@/lib/insights";
-
-function pct(v: number | null | undefined): string {
-  if (v == null) return "—";
-  return `${Math.round(v * 100)}%`;
-}
+import { formatPercentage, formatRatioPercent } from "@/lib/presentation";
 
 function goldK(v: number | null | undefined): string {
   if (v == null) return "—";
@@ -84,7 +80,7 @@ export default function GameStatsBoard({ stats }: { stats: GameStats }) {
                   >
                     <td className="px-4 py-1.5">
                       <span className="font-medium">{p.player}</span>
-                      {p.mvp && <span className="seal-ai ml-1.5">MVP</span>}
+                      {p.mvp && <span className="tag tag--accent ml-1.5">MVP</span>}
                     </td>
                     <td className="py-1.5">
                       <span className="flex items-center gap-1.5">
@@ -103,8 +99,12 @@ export default function GameStatsBoard({ stats }: { stats: GameStats }) {
                       {p.k}/{p.d}/{p.a}
                     </td>
                     <td className="py-1.5 text-right font-mono">{goldK(p.gold)}</td>
-                    <td className="py-1.5 text-right font-mono">{pct(p.hurt_rate)}</td>
-                    <td className="py-1.5 pr-4 text-right font-mono">{pct(p.participation)}</td>
+                    <td className="py-1.5 text-right font-mono">
+                      {formatRatioPercent(p.hurt_rate)}
+                    </td>
+                    <td className="py-1.5 pr-4 text-right font-mono">
+                      {formatPercentage(p.participation)}
+                    </td>
                   </tr>
                 )),
             )}

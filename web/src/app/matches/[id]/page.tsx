@@ -29,9 +29,14 @@ export async function generateMetadata({
       : `${t1} ${score} ${t2}｜逐局战绩 · KPL二路说`;
     const plain = (featured?.payload.verdict || "").replace(/\*\*/g, "");
     const description = featured
-      ? `${date} KPL ${t1} vs ${t2} ${score}。${plain} —— 以二路解说 ${featured.caster} 的视角复盘：BP 思路、局势因果、胜负手与预测对账，附原话时间戳可跳转原视频。`
+      ? `${date} KPL ${t1} vs ${t2} ${score}。${plain} —— AI 依据二路解说 ${featured.caster} 的公开直播整理：BP 思路、局势因果、胜负手与预测对账，附原话时间戳可跳转原视频。`
       : `${date} KPL ${t1} vs ${t2} ${score} 官方逐局战绩：阵容、KDA、经济与 MVP。`;
-    return { title, description, openGraph: { title, description, type: "article" } };
+    return {
+      title,
+      description,
+      openGraph: { title, description, type: "article" },
+      twitter: { card: "summary", title, description },
+    };
   } catch {
     return { title: "比赛详情 · KPL二路说" };
   }

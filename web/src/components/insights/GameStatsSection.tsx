@@ -58,7 +58,7 @@ export default function GameStatsSection({
               <span className="flex flex-wrap items-center gap-3">
                 {mvp && (
                   <span className="text-sm">
-                    <span className="seal-ai mr-2">MVP</span>
+                    <span className="tag tag--accent mr-2">MVP</span>
                     <span className="font-semibold">{mvp.player}</span>
                     <span className="ml-1.5 text-muted">{mvp.hero}</span>
                   </span>

@@ -26,6 +26,7 @@ from pathlib import Path
 from typing import Any, Optional
 
 from ai.deepseek_client import DeepSeekClient, parse_json_lenient
+from ai.source_pages import attach_prediction_locations
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -158,7 +159,8 @@ WRITER_SYSTEM = """你是国内最好的电竞赛评主笔。下面是解说「{
       "quote": {{"t": "mm:ss", "text": "本段最有代表性的一句原话（没有合适的就省略 quote 字段）"}}}}
   ],
   "prediction_check": [
-    {{"t": "mm:ss", "said": "他的预测原话", "verdict": "应验|打脸", "note": "结果如何，≤30字"}}
+    {{"source_id": "原样复制输入中的预测ID", "t": "mm:ss", "said": "他的预测原话",
+      "verdict": "应验|打脸", "note": "结果如何，≤30字"}}
   ],
   "quotes": [{{"t": "mm:ss", "text": "最值得单独留下的原话"}}],
   "takeaway": "读完这场该记住什么，50-80字"
@@ -397,7 +399,7 @@ def generate(
             res.completion_tokens += int(usage.get("completion_tokens") or 0)
             data = parse_json_lenient(text)
             flow = data if isinstance(data, list) else []
-            res.flows.append({"game": i, "flow": flow})
+            res.flows.append({"game": i, "page": page, "flow": flow})
             log(f"  第{i}局 思路流 {len(flow)} 条（主声道 {stats['kept']}/{stats['total_segments']} 段）")
 
         if not any(f["flow"] for f in res.flows):
@@ -411,22 +413,33 @@ def generate(
             i = item["game"]
             if not item["flow"]:
                 continue
-            text, usage = extractor.chat(
-                system=GAME_SYSTEM.format(caster=caster),
-                user=f"【本局战绩（事实以此为准）】{fact_lines[i-1] if i <= len(fact_lines) else ''}\n"
-                     f"【选手对照表】{roster}\n【本局思路流】\n"
-                     + json.dumps(item["flow"], ensure_ascii=False),
-                temperature=0.5,
-            )
-            res.prompt_tokens += int(usage.get("prompt_tokens") or 0)
-            res.completion_tokens += int(usage.get("completion_tokens") or 0)
-            g = parse_json_lenient(text)
+            g = None
+            for attempt in range(3):
+                text, usage = extractor.chat(
+                    system=GAME_SYSTEM.format(caster=caster),
+                    user=f"【本局战绩（事实以此为准）】{fact_lines[i-1] if i <= len(fact_lines) else ''}\n"
+                         f"【选手对照表】{roster}\n【本局思路流】\n"
+                         + json.dumps(item["flow"], ensure_ascii=False),
+                    temperature=0.5 if attempt == 0 else 0.3,
+                )
+                res.prompt_tokens += int(usage.get("prompt_tokens") or 0)
+                res.completion_tokens += int(usage.get("completion_tokens") or 0)
+                parsed_game = parse_json_lenient(text)
+                if isinstance(parsed_game, dict) and parsed_game.get("headline"):
+                    g = parsed_game
+                    break
+                if attempt < 2:
+                    log(f"  第{i}局 复盘输出无效，重试（第 {attempt + 2} 次）")
             if isinstance(g, dict) and g.get("headline"):
                 g["game_no"] = i
+                g["page"] = item.get("page")
+                if isinstance(g.get("quote"), dict):
+                    g["quote"]["game_no"] = i
+                    g["quote"]["page"] = item.get("page")
                 res.games.append(g)
                 log(f"  第{i}局 复盘完成")
             else:
-                log(f"  第{i}局 复盘输出无效，跳过")
+                log(f"  ⚠️ 第{i}局 复盘连续 3 次输出无效，仅发布官方战绩")
 
         if not res.games:
             res.error = "逐局复盘全部失败"
@@ -439,11 +452,22 @@ def generate(
              "BP": g.get("bp"), "走势": g.get("flow"), "转折": g.get("turning_point")}
             for g in res.games
         ]
-        preds = [
-            {"t": f.get("t"), "said": f.get("quote"), "judgment": f.get("judgment")}
-            for item in res.flows for f in item["flow"]
-            if isinstance(f, dict) and f.get("kind") == "预判"
-        ][:12]
+        preds = []
+        for item in res.flows:
+            for index, flow in enumerate(item["flow"]):
+                if not (isinstance(flow, dict) and flow.get("kind") == "预判"):
+                    continue
+                preds.append(
+                    {
+                        "source_id": f"g{item['game']}-p{item['page']}-n{index}",
+                        "game_no": item["game"],
+                        "page": item["page"],
+                        "t": flow.get("t"),
+                        "said": flow.get("quote"),
+                        "judgment": flow.get("judgment"),
+                    }
+                )
+        preds = preds[:12]
         user = (
             f"【比赛】{match_id}\n【官方战绩（事实以此为准）】\n{facts}\n\n"
             f"【逐局复盘】\n{json.dumps(digest, ensure_ascii=False)}\n\n"
@@ -466,6 +490,7 @@ def generate(
         if not isinstance(review, dict):
             res.error = "总评输出无效（已重试 3 次）"
             return res
+        review = attach_prediction_locations(review, preds)
 
         # 4) 兜底：模型偶尔仍会把主笔名字写进正文（「时间在15:58断言…」），
         #    而「时间」这个名字本身有歧义，读者会以为是时刻，极其出戏。

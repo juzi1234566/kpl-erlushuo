@@ -4,6 +4,7 @@ import { useState } from "react";
 import { track } from "@vercel/analytics";
 import type { FeaturedGame, GameStats } from "@/lib/insights";
 import { biliUrl, tsToSeconds } from "@/lib/bili";
+import { mergeGameNumbers, pageForGame } from "@/lib/presentation";
 import RichText from "./RichText";
 import GameStatsBoard from "./GameStatsBoard";
 
@@ -12,15 +13,29 @@ export default function GameReviews({
   games,
   bvid,
   pageStart,
+  pages,
   gameStats = {},
 }: {
   games: FeaturedGame[];
   bvid?: string | null;
   pageStart?: number | null;
+  pages?: number[];
   gameStats?: Record<number, GameStats>;
 }) {
   const [open, setOpen] = useState<number | null>(null);
-  if (!games.length) return null;
+  const byGame = new Map(games.map((game) => [game.game_no, game]));
+  const gameNumbers = mergeGameNumbers(
+    games.map((game) => game.game_no),
+    Object.keys(gameStats).map(Number),
+  );
+  const rows: FeaturedGame[] = gameNumbers.map(
+    (gameNo) =>
+      byGame.get(gameNo) || {
+        game_no: gameNo,
+        headline: "本局赛评未完整生成，先看官方战绩。",
+      },
+  );
+  if (!rows.length) return null;
 
   return (
     <section>
@@ -30,14 +45,18 @@ export default function GameReviews({
       </div>
 
       <div className="plate">
-        {games.map((g, i) => {
+        {rows.map((g, i) => {
           const isOpen = open === g.game_no;
           const stats = gameStats[g.game_no];
+          const hasReview = Boolean(g.bp || g.flow || g.turning_point || g.quote?.text);
           const winner = stats
             ? Object.values(stats.teams || {}).find((t) => t?.win)?.name
             : undefined;
-          // 主笔在合集里是连续分P，第 N 局对应 pageStart + N - 1
-          const page = pageStart ? pageStart + g.game_no - 1 : null;
+          // 新数据优先使用精确分 P；旧数据再按局号兼容推算。
+          const page =
+            g.quote?.page ??
+            g.page ??
+            pageForGame(g.quote?.game_no ?? g.game_no, pageStart, pages);
 
           return (
             <div key={g.game_no} className={i > 0 ? "border-t border-border/30" : ""}>
@@ -52,6 +71,7 @@ export default function GameReviews({
                 <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
                   <span className="no shrink-0">第{g.game_no}局</span>
                   {winner && <span className="tag tag--accent shrink-0">{winner} 胜</span>}
+                  {!hasReview && <span className="tag shrink-0">仅官方数据</span>}
                   <span className="tag ml-auto shrink-0">{isOpen ? "收起 ▲" : "展开 ▼"}</span>
                 </div>
                 <p className="mt-2 text-[15px] leading-relaxed">
@@ -99,7 +119,7 @@ export default function GameReviews({
                       </blockquote>
                       <figcaption className="mt-1.5 text-xs text-faint">
                         原话
-                        {bvid ? (
+                        {bvid && page ? (
                           <a
                             href={biliUrl(bvid, tsToSeconds(g.quote.t) * 1000, page)}
                             target="_blank"
