@@ -8,6 +8,7 @@ if str(PIPELINE) not in sys.path:
     sys.path.insert(0, str(PIPELINE))
 
 from ai.quote_pages import enrich_payload_pages, match_quote_page  # noqa: E402
+from scripts.backfill_featured_pages import complete_contiguous_pages, resolve_pages  # noqa: E402
 
 
 class QuotePageTest(unittest.TestCase):
@@ -32,6 +33,19 @@ class QuotePageTest(unittest.TestCase):
         self.assertEqual(payload["games"][0]["quote"]["page"], 8)
         self.assertEqual(payload["prediction_check"][0]["page"], 8)
         self.assertEqual(stats["unresolved"], 0)
+
+    def test_partial_review_uses_official_game_count_for_pages(self) -> None:
+        row = {
+            "match_id": "no-local-fixture",
+            "page_start": 4,
+            "payload": {"games": [{"game_no": 1}, {"game_no": 2}, {"game_no": 3}]},
+        }
+
+        self.assertEqual(resolve_pages(row, official_game_count=5), [4, 5, 6, 7, 8])
+
+    def test_incomplete_known_pages_extend_only_when_contiguous(self) -> None:
+        self.assertEqual(complete_contiguous_pages([49, 50, 51, 52, 53], 6), [49, 50, 51, 52, 53, 54])
+        self.assertEqual(complete_contiguous_pages([6, 9], 3), [6, 9])
 
 
 if __name__ == "__main__":
